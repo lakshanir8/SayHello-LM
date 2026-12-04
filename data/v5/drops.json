@@ -1,11 +1,11 @@
 {
  "drops": {
-  "too_long_for_tone": 4608,
-  "exclamation_not_allowed": 1863,
+  "too_long_for_tone": 6300,
+  "exclamation_not_allowed": 2032,
   "medical_advice": 20,
-  "length": 468,
+  "length": 288,
   "digit_or_clock": 84,
-  "wrong_day": 420,
+  "wrong_day": 252,
   "banned_word": 84,
   "severe_advice": 54
  },

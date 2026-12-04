@@ -91,13 +91,17 @@
 "Hello tonight",
 "Quiet night",
 "Late evening",
-"Hi tonight"
+"Hi tonight",
+"Tonight",
+"Good night"
 ],
 "lateNight": [
 "Night owl",
 "Late night",
 "Still up",
-"Still awake"
+"Still awake",
+"Hello",
+"Hi"
 ]
 },
 "ta": {
@@ -332,7 +336,12 @@
 "Go for it",
 "Nice to see you",
 "Take it easy",
-"Here we go"
+"Here we go",
+"Go time",
+"Enjoy",
+"Relax",
+"Be well",
+"Hello"
 ],
 "afternoon": [
 "Ready?",
@@ -344,7 +353,12 @@
 "Go for it",
 "Nice to see you",
 "Take it easy",
-"Here we go"
+"Here we go",
+"Go time",
+"Enjoy",
+"Relax",
+"Be well",
+"Hello"
 ],
 "evening": [
 "Ready?",
@@ -356,7 +370,12 @@
 "Go for it",
 "Nice to see you",
 "Take it easy",
-"Here we go"
+"Here we go",
+"Go time",
+"Enjoy",
+"Relax",
+"Be well",
+"Hello"
 ],
 "night": [
 "Ready?",
@@ -368,7 +387,12 @@
 "Go for it",
 "Nice to see you",
 "Take it easy",
-"Here we go"
+"Here we go",
+"Go time",
+"Enjoy",
+"Relax",
+"Be well",
+"Hello"
 ],
 "lateNight": [
 "Ready?",
@@ -380,7 +404,12 @@
 "Go for it",
 "Nice to see you",
 "Take it easy",
-"Here we go"
+"Here we go",
+"Go time",
+"Enjoy",
+"Relax",
+"Be well",
+"Hello"
 ]
 }
 },
@@ -3044,7 +3073,8 @@
 "forms": [
 "{L}, {name}",
 "{L}! {T}",
-"{L}, {name}. {T}"
+"{L}, {name}. {T}",
+"{L}. {T}"
 ],
 "T": [
 "$slot_bodies.short"
@@ -3294,7 +3324,8 @@
 "Your streak of {days} days is still going",
 "{days} days so far, nice and steady",
 "A short visit keeps your {days} days going",
-"Even a short session counts toward your {days} days"
+"A quick visit keeps {days} days alive",
+"{days} days and one tiny step away"
 ]
 },
 {
@@ -4067,9 +4098,10 @@
 ],
 "T": [
 "Still Tuesday, still you",
-"Tuesday: not a Monday",
+"Tuesday: a solid effort",
 "Tuesday is trying its best",
-"One day closer to the weekend"
+"One day closer to the weekend",
+"Tuesday is doing its thing"
 ]
 },
 {
@@ -4217,7 +4249,8 @@
 "Friday's cousin is here",
 "Thursday: the weekend's opening act",
 "The weekend is warming up",
-"Almost-weekend energy"
+"Almost-weekend energy",
+"Thursday brings good vibes"
 ]
 },
 {

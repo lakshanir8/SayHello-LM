@@ -53,7 +53,14 @@
 <morning> <generic> <timeOfDay> <formal> <gen> Welcome this morning, {name}. Your space is ready
 <morning> <generic> <timeOfDay> <formal> <gen> Welcome this morning. Wishing you a productive day, {name}
 <morning> <generic> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <generic> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <generic> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <generic> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <generic> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <generic> <timeOfDay> <short> <gen> Hello! All set
+<morning> <generic> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <generic> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <generic> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <productivity> <timeOfDay> <plain> <gen> Hey there, {name}. Small steps add up
 <morning> <productivity> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
 <morning> <productivity> <timeOfDay> <plain> <gen> Hey there, {name}! Time to check things off
@@ -109,7 +116,14 @@
 <morning> <productivity> <timeOfDay> <motivational> <gen> Rise and shine, {name}. Steady progress counts
 <morning> <productivity> <timeOfDay> <motivational> <gen> Hello this morning, {name}. Small wins add up
 <morning> <productivity> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <productivity> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <productivity> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <productivity> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <productivity> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <productivity> <timeOfDay> <short> <gen> Hello! All set
+<morning> <productivity> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <productivity> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <productivity> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <music> <timeOfDay> <plain> <gen> Hey there, {name}. Your tunes are waiting
 <morning> <music> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
 <morning> <music> <timeOfDay> <plain> <gen> Hello, {name}. Your playlist is ready
@@ -156,7 +170,14 @@
 <morning> <music> <timeOfDay> <humor> <gen> Rise and shine! Bass is loading, {name}
 <morning> <music> <timeOfDay> <humor> <gen> Fresh morning! Coffee first, then greatness, {name}
 <morning> <music> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <music> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <music> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <music> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <music> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <music> <timeOfDay> <short> <gen> Hello! All set
+<morning> <music> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <music> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <music> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <fitness> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
 <morning> <fitness> <timeOfDay> <plain> <gen> Hey there, {name}! Every rep counts
 <morning> <fitness> <timeOfDay> <plain> <gen> Hi, {name}. Every rep counts
@@ -216,7 +237,14 @@
 <morning> <fitness> <timeOfDay> <motivational> <gen> Rise and shine, {name}. Every rep builds strength
 <morning> <fitness> <timeOfDay> <motivational> <gen> Fresh morning, {name}. Show up for yourself
 <morning> <fitness> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <fitness> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <fitness> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <fitness> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <fitness> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <fitness> <timeOfDay> <short> <gen> Hello! All set
+<morning> <fitness> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <fitness> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <fitness> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <books> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
 <morning> <books> <timeOfDay> <plain> <gen> Hi, {name}. Your bookmark is waiting
 <morning> <books> <timeOfDay> <plain> <gen> Hi, {name}. Pick up your book
@@ -275,7 +303,14 @@
 <morning> <books> <timeOfDay> <motivational> <gen> Morning, {name}. A fresh chance to grow
 <morning> <books> <timeOfDay> <motivational> <gen> Rise and shine, {name}. A few pages go a long way
 <morning> <books> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <books> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <books> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <books> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <books> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <books> <timeOfDay> <short> <gen> Hello! All set
+<morning> <books> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <books> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <books> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <games> <timeOfDay> <plain> <gen> Hey there, {name}. Your high score awaits
 <morning> <games> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
 <morning> <games> <timeOfDay> <plain> <gen> Hey there, {name}! Ready for a round?
@@ -318,7 +353,14 @@
 <morning> <games> <timeOfDay> <humor> <gen> Fresh morning! Boss fights wait for no one, {name}
 <morning> <games> <timeOfDay> <humor> <gen> Fresh morning! Coffee first, then greatness, {name}
 <morning> <games> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <games> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <games> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <games> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <games> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <games> <timeOfDay> <short> <gen> Hello! All set
+<morning> <games> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <games> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <games> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <finance> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
 <morning> <finance> <timeOfDay> <plain> <gen> Hi, {name}. Your spending summary is in
 <morning> <finance> <timeOfDay> <plain> <gen> Hi, {name}. Check in on your goals
@@ -350,7 +392,14 @@
 <morning> <finance> <timeOfDay> <plain> <hi> Namaste, {name}! A new day, a clear list
 <morning> <finance> <timeOfDay> <formal> <gen> Welcome this morning. Wishing you a productive day, {name}
 <morning> <finance> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <finance> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <finance> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <finance> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <finance> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <finance> <timeOfDay> <short> <gen> Hello! All set
+<morning> <finance> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <finance> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <finance> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <food> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
 <morning> <food> <timeOfDay> <plain> <gen> Hello, {name}. What shall we cook?
 <morning> <food> <timeOfDay> <plain> <gen> Hello, {name}! Fresh recipes are in
@@ -396,7 +445,14 @@
 <morning> <food> <timeOfDay> <humor> <gen> Fresh morning! Snack radar is on, {name}
 <morning> <food> <timeOfDay> <humor> <gen> Fresh morning! Coffee first, then greatness, {name}
 <morning> <food> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <food> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <food> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <food> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <food> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <food> <timeOfDay> <short> <gen> Hello! All set
+<morning> <food> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <food> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <food> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <shopping> <timeOfDay> <plain> <gen> Hey there, {name}. New deals are in
 <morning> <shopping> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
 <morning> <shopping> <timeOfDay> <plain> <gen> Hey there, {name}! Find something you love
@@ -439,7 +495,14 @@
 <morning> <shopping> <timeOfDay> <humor> <gen> Fresh morning! Coffee first, then greatness, {name}
 <morning> <shopping> <timeOfDay> <humor> <gen> Hello this morning! Wallet, brace yourself, {name}
 <morning> <shopping> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <shopping> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <shopping> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <shopping> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <shopping> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <shopping> <timeOfDay> <short> <gen> Hello! All set
+<morning> <shopping> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <shopping> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <shopping> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <travel> <timeOfDay> <plain> <gen> Hey there, {name}. Your next trip awaits
 <morning> <travel> <timeOfDay> <plain> <gen> Hey there, {name}. New places to explore
 <morning> <travel> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
@@ -484,7 +547,14 @@
 <morning> <travel> <timeOfDay> <humor> <gen> Rise and shine! Your suitcase is restless, {name}
 <morning> <travel> <timeOfDay> <humor> <gen> Fresh morning! Coffee first, then greatness, {name}
 <morning> <travel> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <travel> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <travel> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <travel> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <travel> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <travel> <timeOfDay> <short> <gen> Hello! All set
+<morning> <travel> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <travel> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <travel> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <news> <timeOfDay> <plain> <gen> Hey there, {name}. Here's what's happening
 <morning> <news> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
 <morning> <news> <timeOfDay> <plain> <gen> Hi, {name}! Your briefing is ready
@@ -528,7 +598,14 @@
 <morning> <news> <timeOfDay> <formal> <gen> Welcome this morning. Your briefing is ready, {name}
 <morning> <news> <timeOfDay> <formal> <gen> Welcome this morning. Wishing you a productive day, {name}
 <morning> <news> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <news> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <news> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <news> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <news> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <news> <timeOfDay> <short> <gen> Hello! All set
+<morning> <news> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <news> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <news> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <learning> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
 <morning> <learning> <timeOfDay> <plain> <gen> Welcome, {name}. Your next lesson awaits
 <morning> <learning> <timeOfDay> <plain> <gen> Welcome, {name}! Keep your streak going
@@ -581,7 +658,14 @@
 <morning> <learning> <timeOfDay> <motivational> <gen> Rise and shine, {name}! Curiosity grows with you
 <morning> <learning> <timeOfDay> <motivational> <gen> Rise and shine, {name}! Keep learning, keep growing
 <morning> <learning> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <learning> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <learning> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <learning> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <learning> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <learning> <timeOfDay> <short> <gen> Hello! All set
+<morning> <learning> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <learning> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <learning> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <health> <timeOfDay> <plain> <gen> Hey there, {name}. Take a moment for yourself
 <morning> <health> <timeOfDay> <plain> <gen> Hey there, {name}. Welcome the day slowly
 <morning> <health> <timeOfDay> <plain> <gen> Hello, {name}. Your daily summary is ready
@@ -608,7 +692,14 @@
 <morning> <health> <timeOfDay> <formal> <gen> Welcome this morning. Take a moment for yourself, {name}
 <morning> <health> <timeOfDay> <formal> <gen> Welcome this morning. Wishing you a productive day, {name}
 <morning> <health> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <health> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <health> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <health> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <health> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <health> <timeOfDay> <short> <gen> Hello! All set
+<morning> <health> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <health> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <health> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <video> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
 <morning> <video> <timeOfDay> <plain> <gen> Hey there, {name}! Pick up where you paused
 <morning> <video> <timeOfDay> <plain> <gen> Hello, {name}. Your queue is ready
@@ -656,7 +747,14 @@
 <morning> <video> <timeOfDay> <humor> <gen> Fresh morning! Coffee first, then greatness, {name}
 <morning> <video> <timeOfDay> <humor> <gen> Hello this morning! Buffering excitement, {name}
 <morning> <video> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <video> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <video> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <video> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <video> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <video> <timeOfDay> <short> <gen> Hello! All set
+<morning> <video> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <video> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <video> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <social> <timeOfDay> <plain> <gen> Hey there, {name}. Your friends are around
 <morning> <social> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
 <morning> <social> <timeOfDay> <plain> <gen> Hi, {name}! Your friends are around
@@ -694,7 +792,14 @@
 <morning> <social> <timeOfDay> <humor> <gen> Morning! The group chat misses you, {name}
 <morning> <social> <timeOfDay> <humor> <gen> Fresh morning! Coffee first, then greatness, {name}
 <morning> <social> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <social> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <social> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <social> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <social> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <social> <timeOfDay> <short> <gen> Hello! All set
+<morning> <social> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <social> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <social> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <meditation> <timeOfDay> <plain> <gen> Hey there, {name}. Welcome the day slowly
 <morning> <meditation> <timeOfDay> <plain> <gen> Hello, {name}. Take a slow breath
 <morning> <meditation> <timeOfDay> <plain> <gen> Hi, {name}. Your calm space is ready
@@ -708,6 +813,12 @@
 <morning> <meditation> <timeOfDay> <plain> <ta> Kaalai vanakkam, {name}. Fresh start ahead
 <morning> <meditation> <timeOfDay> <plain> <ta> Vanakkam, {name}. Unwind at your own pace
 <morning> <meditation> <timeOfDay> <plain> <hi> Suprabhat, {name}. Let's plan your day
+<morning> <meditation> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <meditation> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <meditation> <timeOfDay> <short> <gen> Rise and shine. Ready?
+<morning> <meditation> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <meditation> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <meditation> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <notes> <timeOfDay> <plain> <gen> Hey there, {name}. A fresh page awaits
 <morning> <notes> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
 <morning> <notes> <timeOfDay> <plain> <gen> Hey there, {name}! Your ideas are saved
@@ -758,7 +869,14 @@
 <morning> <notes> <timeOfDay> <formal> <gen> Welcome this morning. Your lists are in order, {name}
 <morning> <notes> <timeOfDay> <formal> <gen> Welcome this morning. Wishing you a productive day, {name}
 <morning> <notes> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <notes> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <notes> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <notes> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <notes> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <notes> <timeOfDay> <short> <gen> Hello! All set
+<morning> <notes> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <notes> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <notes> <timeOfDay> <short> <gen> Hello. Take it easy
 <morning> <ride> <timeOfDay> <plain> <gen> Hey there, {name}. Fresh start ahead
 <morning> <ride> <timeOfDay> <plain> <gen> Welcome, {name}. Get where you're going
 <morning> <ride> <timeOfDay> <plain> <gen> Welcome, {name}! Your rides are ready
@@ -783,7 +901,14 @@
 <morning> <ride> <timeOfDay> <plain> <hi> Suprabhat, {name}! Fresh start ahead
 <morning> <ride> <timeOfDay> <plain> <hi> Namaste, {name}! A new day, a clear list
 <morning> <ride> <timeOfDay> <short> <gen> Good morning! Let's start
+<morning> <ride> <timeOfDay> <short> <gen> Good morning. All set
+<morning> <ride> <timeOfDay> <short> <gen> Good morning. Here we go
+<morning> <ride> <timeOfDay> <short> <gen> Rise and shine! Be well
+<morning> <ride> <timeOfDay> <short> <gen> Rise and shine. Ready?
 <morning> <ride> <timeOfDay> <short> <gen> Hello! All set
+<morning> <ride> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<morning> <ride> <timeOfDay> <short> <gen> Hello. Let's start
+<morning> <ride> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <generic> <timeOfDay> <plain> <gen> Hey there, {name}. Let's get going
 <afternoon> <generic> <timeOfDay> <plain> <gen> Hey there, {name}. Pick up where you left off
 <afternoon> <generic> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
@@ -824,11 +949,18 @@
 <afternoon> <generic> <timeOfDay> <formal> <gen> Hello this afternoon, {name}. Pick up where you left off
 <afternoon> <generic> <timeOfDay> <formal> <gen> Hello this afternoon. Your space is ready, {name}
 <afternoon> <generic> <timeOfDay> <formal> <gen> Hello this afternoon. Pick up where you left off, {name}
+<afternoon> <generic> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <generic> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <generic> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <generic> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <generic> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <generic> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <generic> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <generic> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <generic> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <generic> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <generic> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <generic> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <productivity> <timeOfDay> <plain> <gen> Hey there, {name}. Small steps add up
 <afternoon> <productivity> <timeOfDay> <plain> <gen> Hey there, {name}! Time to check things off
 <afternoon> <productivity> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
@@ -879,11 +1011,18 @@
 <afternoon> <productivity> <timeOfDay> <motivational> <gen> Hi this afternoon, {name}! Small wins add up
 <afternoon> <productivity> <timeOfDay> <motivational> <gen> Fresh afternoon, {name}. Keep your momentum
 <afternoon> <productivity> <timeOfDay> <motivational> <gen> Fresh afternoon, {name}. You're doing well
+<afternoon> <productivity> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <productivity> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <productivity> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <productivity> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <productivity> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <productivity> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <productivity> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <productivity> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <productivity> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <productivity> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <productivity> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <productivity> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <music> <timeOfDay> <plain> <gen> Hey there, {name}. Your tunes are waiting
 <afternoon> <music> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
 <afternoon> <music> <timeOfDay> <plain> <gen> Hello, {name}. Your playlist is ready
@@ -921,11 +1060,18 @@
 <afternoon> <music> <timeOfDay> <humor> <gen> Fresh afternoon, {name}! The speakers are warming up
 <afternoon> <music> <timeOfDay> <humor> <gen> Afternoon! Bass is loading, {name}
 <afternoon> <music> <timeOfDay> <humor> <gen> Fresh afternoon! Snack o'clock approaches, {name}
+<afternoon> <music> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <music> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <music> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <music> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <music> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <music> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <music> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <music> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <music> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <music> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <music> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <music> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <fitness> <timeOfDay> <plain> <gen> Hey there, {name}! Every rep counts
 <afternoon> <fitness> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
 <afternoon> <fitness> <timeOfDay> <plain> <gen> Hi, {name}. Every rep counts
@@ -970,11 +1116,18 @@
 <afternoon> <fitness> <timeOfDay> <motivational> <gen> Hi this afternoon, {name}! Show up for yourself
 <afternoon> <fitness> <timeOfDay> <motivational> <gen> Fresh afternoon, {name}. Keep your momentum
 <afternoon> <fitness> <timeOfDay> <motivational> <gen> Fresh afternoon, {name}. You're doing well
+<afternoon> <fitness> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <fitness> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <fitness> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <fitness> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <fitness> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <fitness> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <fitness> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <fitness> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <fitness> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <fitness> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <fitness> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <fitness> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <books> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
 <afternoon> <books> <timeOfDay> <plain> <gen> Hi, {name}. Your bookmark is waiting
 <afternoon> <books> <timeOfDay> <plain> <gen> Hi, {name}. Pick up your book
@@ -1024,11 +1177,18 @@
 <afternoon> <books> <timeOfDay> <motivational> <gen> Fresh afternoon, {name}. Keep your momentum
 <afternoon> <books> <timeOfDay> <motivational> <gen> Fresh afternoon, {name}. You're doing well
 <afternoon> <books> <timeOfDay> <motivational> <gen> Fresh afternoon, {name}! Every page builds a habit
+<afternoon> <books> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <books> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <books> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <books> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <books> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <books> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <books> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <books> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <books> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <books> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <books> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <books> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <games> <timeOfDay> <plain> <gen> Hey there, {name}. Your high score awaits
 <afternoon> <games> <timeOfDay> <plain> <gen> Hey there, {name}! Ready for a round?
 <afternoon> <games> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
@@ -1067,11 +1227,18 @@
 <afternoon> <games> <timeOfDay> <humor> <gen> Hi this afternoon, {name}! Snacks, check. Controller, check
 <afternoon> <games> <timeOfDay> <humor> <gen> Good afternoon! Snacks, check. Controller, check, {name}
 <afternoon> <games> <timeOfDay> <humor> <gen> Fresh afternoon! Snack o'clock approaches, {name}
+<afternoon> <games> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <games> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <games> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <games> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <games> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <games> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <games> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <games> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <games> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <games> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <games> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <games> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <finance> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
 <afternoon> <finance> <timeOfDay> <plain> <gen> Hi, {name}. Your spending summary is in
 <afternoon> <finance> <timeOfDay> <plain> <gen> Hi, {name}. Check in on your goals
@@ -1097,11 +1264,18 @@
 <afternoon> <finance> <timeOfDay> <plain> <hi> Dhanyavaad, {name}! Let's review your numbers
 <afternoon> <finance> <timeOfDay> <formal> <gen> Welcome this afternoon, {name}. Small savings add up
 <afternoon> <finance> <timeOfDay> <formal> <gen> Welcome this afternoon. Your budget is ready, {name}
+<afternoon> <finance> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <finance> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <finance> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <finance> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <finance> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <finance> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <finance> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <finance> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <finance> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <finance> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <finance> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <finance> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <food> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
 <afternoon> <food> <timeOfDay> <plain> <gen> Hello, {name}. What shall we cook?
 <afternoon> <food> <timeOfDay> <plain> <gen> Hello, {name}! Fresh recipes are in
@@ -1135,11 +1309,18 @@
 <afternoon> <food> <timeOfDay> <humor> <gen> Hi this afternoon! Your stomach called, {name}
 <afternoon> <food> <timeOfDay> <humor> <gen> Fresh afternoon! Calories do not count here, {name}
 <afternoon> <food> <timeOfDay> <humor> <gen> Fresh afternoon! Snack o'clock approaches, {name}
+<afternoon> <food> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <food> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <food> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <food> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <food> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <food> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <food> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <food> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <food> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <food> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <food> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <food> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <shopping> <timeOfDay> <plain> <gen> Hey there, {name}. New deals are in
 <afternoon> <shopping> <timeOfDay> <plain> <gen> Hey there, {name}! Find something you love
 <afternoon> <shopping> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
@@ -1174,11 +1355,18 @@
 <afternoon> <shopping> <timeOfDay> <humor> <gen> Afternoon, {name}! Post-lunch slump incoming
 <afternoon> <shopping> <timeOfDay> <humor> <gen> Fresh afternoon, {name}. Wallet, brace yourself
 <afternoon> <shopping> <timeOfDay> <humor> <gen> Fresh afternoon! Snack o'clock approaches, {name}
+<afternoon> <shopping> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <shopping> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <shopping> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <shopping> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <shopping> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <shopping> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <shopping> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <shopping> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <shopping> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <shopping> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <shopping> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <shopping> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <travel> <timeOfDay> <plain> <gen> Hey there, {name}. Your next trip awaits
 <afternoon> <travel> <timeOfDay> <plain> <gen> Hey there, {name}. New places to explore
 <afternoon> <travel> <timeOfDay> <plain> <gen> Hey there, {name}! Adventure is calling
@@ -1212,11 +1400,18 @@
 <afternoon> <travel> <timeOfDay> <humor> <gen> Afternoon, {name}. Post-lunch slump incoming
 <afternoon> <travel> <timeOfDay> <humor> <gen> Afternoon, {name}! Post-lunch slump incoming
 <afternoon> <travel> <timeOfDay> <humor> <gen> Fresh afternoon! Snack o'clock approaches, {name}
+<afternoon> <travel> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <travel> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <travel> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <travel> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <travel> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <travel> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <travel> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <travel> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <travel> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <travel> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <travel> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <travel> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <news> <timeOfDay> <plain> <gen> Hey there, {name}. Here's what's happening
 <afternoon> <news> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
 <afternoon> <news> <timeOfDay> <plain> <gen> Hi, {name}! Your briefing is ready
@@ -1254,11 +1449,18 @@
 <afternoon> <news> <timeOfDay> <humor> <gen> Fresh afternoon! Snack o'clock approaches, {name}
 <afternoon> <news> <timeOfDay> <formal> <gen> Good afternoon, {name}. Top stories are in
 <afternoon> <news> <timeOfDay> <formal> <gen> Welcome this afternoon. Top stories are in, {name}
+<afternoon> <news> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <news> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <news> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <news> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <news> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <news> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <news> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <news> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <news> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <news> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <news> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <news> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <learning> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
 <afternoon> <learning> <timeOfDay> <plain> <gen> Welcome, {name}. Your next lesson awaits
 <afternoon> <learning> <timeOfDay> <plain> <gen> Welcome, {name}! Keep your streak going
@@ -1302,11 +1504,18 @@
 <afternoon> <learning> <timeOfDay> <motivational> <gen> Hi this afternoon, {name}. Curiosity grows with you
 <afternoon> <learning> <timeOfDay> <motivational> <gen> Fresh afternoon, {name}. Keep your momentum
 <afternoon> <learning> <timeOfDay> <motivational> <gen> Fresh afternoon, {name}. You're doing well
+<afternoon> <learning> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <learning> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <learning> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <learning> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <learning> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <learning> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <learning> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <learning> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <learning> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <learning> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <learning> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <learning> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <health> <timeOfDay> <plain> <gen> Hey there, {name}. Take a moment for yourself
 <afternoon> <health> <timeOfDay> <plain> <gen> Hello, {name}. Your daily summary is ready
 <afternoon> <health> <timeOfDay> <plain> <gen> Hello, {name}. Stay present
@@ -1327,11 +1536,18 @@
 <afternoon> <health> <timeOfDay> <formal> <gen> Welcome this afternoon, {name}. Your check-in is ready
 <afternoon> <health> <timeOfDay> <formal> <gen> Welcome this afternoon, {name}. Your daily summary is ready
 <afternoon> <health> <timeOfDay> <formal> <gen> Welcome this afternoon. Small habits add up, {name}
+<afternoon> <health> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <health> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <health> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <health> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <health> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <health> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <health> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <health> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <health> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <health> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <health> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <health> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <video> <timeOfDay> <plain> <gen> Hey there, {name}! Pick up where you paused
 <afternoon> <video> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
 <afternoon> <video> <timeOfDay> <plain> <gen> Hello, {name}. Your queue is ready
@@ -1369,11 +1585,18 @@
 <afternoon> <video> <timeOfDay> <humor> <gen> Afternoon! Your queue is judging you, {name}
 <afternoon> <video> <timeOfDay> <humor> <gen> Hi this afternoon! The remote is warming up, {name}
 <afternoon> <video> <timeOfDay> <humor> <gen> Fresh afternoon! Snack o'clock approaches, {name}
+<afternoon> <video> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <video> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <video> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <video> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <video> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <video> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <video> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <video> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <video> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <video> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <video> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <video> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <social> <timeOfDay> <plain> <gen> Hey there, {name}. Your friends are around
 <afternoon> <social> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
 <afternoon> <social> <timeOfDay> <plain> <gen> Hi, {name}! Your friends are around
@@ -1399,11 +1622,18 @@
 <afternoon> <social> <timeOfDay> <humor> <gen> Good afternoon! The group chat misses you, {name}
 <afternoon> <social> <timeOfDay> <humor> <gen> Afternoon! Scrolling is optional, {name}
 <afternoon> <social> <timeOfDay> <humor> <gen> Fresh afternoon! Snack o'clock approaches, {name}
+<afternoon> <social> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <social> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <social> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <social> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <social> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <social> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <social> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <social> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <social> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <social> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <social> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <social> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <meditation> <timeOfDay> <plain> <gen> Hello, {name}. Take a slow breath
 <afternoon> <meditation> <timeOfDay> <plain> <gen> Hello, {name}. Stay present
 <afternoon> <meditation> <timeOfDay> <plain> <gen> Hi, {name}. Your calm space is ready
@@ -1420,7 +1650,13 @@
 <afternoon> <meditation> <timeOfDay> <plain> <ta> Vanakkam, {name}. Unwind at your own pace
 <afternoon> <meditation> <timeOfDay> <plain> <ta> Nandri, {name}. Let's keep moving
 <afternoon> <meditation> <timeOfDay> <plain> <hi> Namaste, {name}. Halfway there
+<afternoon> <meditation> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <meditation> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <meditation> <timeOfDay> <short> <gen> Good afternoon. Let's go
+<afternoon> <meditation> <timeOfDay> <short> <gen> Hi. Let's go
+<afternoon> <meditation> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <meditation> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <meditation> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <notes> <timeOfDay> <plain> <gen> Hey there, {name}. A fresh page awaits
 <afternoon> <notes> <timeOfDay> <plain> <gen> Hey there, {name}! Your ideas are saved
 <afternoon> <notes> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
@@ -1459,11 +1695,18 @@
 <afternoon> <notes> <timeOfDay> <humor> <gen> Fresh afternoon! Snack o'clock approaches, {name}
 <afternoon> <notes> <timeOfDay> <formal> <gen> Good afternoon, {name}. A fresh page awaits
 <afternoon> <notes> <timeOfDay> <formal> <gen> Hello this afternoon, {name}. Your lists are in order
+<afternoon> <notes> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <notes> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <notes> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <notes> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <notes> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <notes> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <notes> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <notes> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <notes> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <notes> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <notes> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <notes> <timeOfDay> <short> <gen> Hello. Take it easy
 <afternoon> <ride> <timeOfDay> <plain> <gen> Hey there, {name}! Halfway there
 <afternoon> <ride> <timeOfDay> <plain> <gen> Welcome, {name}. Get where you're going
 <afternoon> <ride> <timeOfDay> <plain> <gen> Welcome, {name}! Your rides are ready
@@ -1477,11 +1720,18 @@
 <afternoon> <ride> <timeOfDay> <plain> <ta> Nandri, {name}. Let's keep moving
 <afternoon> <ride> <timeOfDay> <plain> <hi> Namaste, {name}. Halfway there
 <afternoon> <ride> <timeOfDay> <plain> <hi> Dhanyavaad, {name}. Plan your next ride
+<afternoon> <ride> <timeOfDay> <short> <gen> Afternoon. Hello
 <afternoon> <ride> <timeOfDay> <short> <gen> Good afternoon, {name}
+<afternoon> <ride> <timeOfDay> <short> <gen> Good afternoon! Be well
+<afternoon> <ride> <timeOfDay> <short> <gen> Good afternoon. Let's go
 <afternoon> <ride> <timeOfDay> <short> <gen> Hi! Let's go
 <afternoon> <ride> <timeOfDay> <short> <gen> Hi! Nice to see you
 <afternoon> <ride> <timeOfDay> <short> <gen> Hi! Take it easy
+<afternoon> <ride> <timeOfDay> <short> <gen> Hi. Let's go
 <afternoon> <ride> <timeOfDay> <short> <gen> Hello! All set
+<afternoon> <ride> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<afternoon> <ride> <timeOfDay> <short> <gen> Hello. Let's start
+<afternoon> <ride> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <generic> <timeOfDay> <plain> <gen> Hey there, {name}. Let's get going
 <evening> <generic> <timeOfDay> <plain> <gen> Hey there, {name}. Pick up where you left off
 <evening> <generic> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
@@ -1519,10 +1769,17 @@
 <evening> <generic> <timeOfDay> <formal> <gen> Hello this evening. Good to see you, {name}
 <evening> <generic> <timeOfDay> <formal> <gen> Welcome this evening. Good to see you, {name}
 <evening> <generic> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <generic> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <generic> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <generic> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <generic> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <generic> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <generic> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <generic> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <generic> <timeOfDay> <short> <gen> Hello! All set
+<evening> <generic> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <generic> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <generic> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <productivity> <timeOfDay> <plain> <gen> Hey there, {name}. Small steps add up
 <evening> <productivity> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
 <evening> <productivity> <timeOfDay> <plain> <gen> Hey there, {name}! Time to check things off
@@ -1570,10 +1827,17 @@
 <evening> <productivity> <timeOfDay> <motivational> <gen> Welcome back this evening, {name}. Small wins add up
 <evening> <productivity> <timeOfDay> <motivational> <gen> Welcome back this evening, {name}. You did what you could
 <evening> <productivity> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <productivity> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <productivity> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <productivity> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <productivity> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <productivity> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <productivity> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <productivity> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <productivity> <timeOfDay> <short> <gen> Hello! All set
+<evening> <productivity> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <productivity> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <productivity> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <music> <timeOfDay> <plain> <gen> Hey there, {name}. Your tunes are waiting
 <evening> <music> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
 <evening> <music> <timeOfDay> <plain> <gen> Hello, {name}. Your playlist is ready
@@ -1612,10 +1876,17 @@
 <evening> <music> <timeOfDay> <humor> <gen> Welcome back this evening! Dinner or snacks first?, {name}
 <evening> <music> <timeOfDay> <humor> <gen> Hello this evening! Pyjamas are calling, {name}
 <evening> <music> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <music> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <music> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <music> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <music> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <music> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <music> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <music> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <music> <timeOfDay> <short> <gen> Hello! All set
+<evening> <music> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <music> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <music> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <fitness> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
 <evening> <fitness> <timeOfDay> <plain> <gen> Hey there, {name}! Every rep counts
 <evening> <fitness> <timeOfDay> <plain> <gen> Hello, {name}. Time to wind down
@@ -1669,10 +1940,17 @@
 <evening> <fitness> <timeOfDay> <motivational> <gen> Welcome back this evening, {name}. You did what you could
 <evening> <fitness> <timeOfDay> <motivational> <gen> Hello this evening, {name}. Show up for yourself
 <evening> <fitness> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <fitness> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <fitness> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <fitness> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <fitness> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <fitness> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <fitness> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <fitness> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <fitness> <timeOfDay> <short> <gen> Hello! All set
+<evening> <fitness> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <fitness> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <fitness> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <books> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
 <evening> <books> <timeOfDay> <plain> <gen> Hello, {name}. Time to wind down
 <evening> <books> <timeOfDay> <plain> <gen> Hi, {name}. Your bookmark is waiting
@@ -1720,10 +1998,17 @@
 <evening> <books> <timeOfDay> <motivational> <gen> Hello this evening, {name}! Every page builds a habit
 <evening> <books> <timeOfDay> <motivational> <gen> Hello this evening, {name}! Reading grows you
 <evening> <books> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <books> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <books> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <books> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <books> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <books> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <books> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <books> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <books> <timeOfDay> <short> <gen> Hello! All set
+<evening> <books> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <books> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <books> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <games> <timeOfDay> <plain> <gen> Hey there, {name}. Your high score awaits
 <evening> <games> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
 <evening> <games> <timeOfDay> <plain> <gen> Hey there, {name}! Ready for a round?
@@ -1764,10 +2049,17 @@
 <evening> <games> <timeOfDay> <humor> <gen> Welcome back this evening! Dinner or snacks first?, {name}
 <evening> <games> <timeOfDay> <humor> <gen> Hello this evening! Pyjamas are calling, {name}
 <evening> <games> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <games> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <games> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <games> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <games> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <games> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <games> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <games> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <games> <timeOfDay> <short> <gen> Hello! All set
+<evening> <games> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <games> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <games> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <finance> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
 <evening> <finance> <timeOfDay> <plain> <gen> Hello, {name}. Time to wind down
 <evening> <finance> <timeOfDay> <plain> <gen> Hi, {name}. Your spending summary is in
@@ -1798,10 +2090,17 @@
 <evening> <finance> <timeOfDay> <formal> <gen> Welcome this evening. Your accounts are up to date, {name}
 <evening> <finance> <timeOfDay> <formal> <gen> Welcome this evening. Small savings add up, {name}
 <evening> <finance> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <finance> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <finance> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <finance> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <finance> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <finance> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <finance> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <finance> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <finance> <timeOfDay> <short> <gen> Hello! All set
+<evening> <finance> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <finance> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <finance> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <food> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
 <evening> <food> <timeOfDay> <plain> <gen> Hello, {name}. What shall we cook?
 <evening> <food> <timeOfDay> <plain> <gen> Hello, {name}. Time to wind down
@@ -1838,10 +2137,17 @@
 <evening> <food> <timeOfDay> <humor> <gen> Welcome back this evening! Dinner or snacks first?, {name}
 <evening> <food> <timeOfDay> <humor> <gen> Hello this evening! Pyjamas are calling, {name}
 <evening> <food> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <food> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <food> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <food> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <food> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <food> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <food> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <food> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <food> <timeOfDay> <short> <gen> Hello! All set
+<evening> <food> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <food> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <food> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <shopping> <timeOfDay> <plain> <gen> Hey there, {name}. New deals are in
 <evening> <shopping> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
 <evening> <shopping> <timeOfDay> <plain> <gen> Hey there, {name}! Find something you love
@@ -1874,10 +2180,17 @@
 <evening> <shopping> <timeOfDay> <humor> <gen> Hello this evening! Sales are calling, {name}
 <evening> <shopping> <timeOfDay> <humor> <gen> Hello this evening! Pyjamas are calling, {name}
 <evening> <shopping> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <shopping> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <shopping> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <shopping> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <shopping> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <shopping> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <shopping> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <shopping> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <shopping> <timeOfDay> <short> <gen> Hello! All set
+<evening> <shopping> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <shopping> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <shopping> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <travel> <timeOfDay> <plain> <gen> Hey there, {name}. Your next trip awaits
 <evening> <travel> <timeOfDay> <plain> <gen> Hey there, {name}. New places to explore
 <evening> <travel> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
@@ -1917,10 +2230,17 @@
 <evening> <travel> <timeOfDay> <humor> <gen> Hello this evening! Your suitcase is restless, {name}
 <evening> <travel> <timeOfDay> <humor> <gen> Hello this evening! Pyjamas are calling, {name}
 <evening> <travel> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <travel> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <travel> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <travel> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <travel> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <travel> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <travel> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <travel> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <travel> <timeOfDay> <short> <gen> Hello! All set
+<evening> <travel> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <travel> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <travel> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <news> <timeOfDay> <plain> <gen> Hey there, {name}. Here's what's happening
 <evening> <news> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
 <evening> <news> <timeOfDay> <plain> <gen> Hello, {name}. Time to wind down
@@ -1957,10 +2277,17 @@
 <evening> <news> <timeOfDay> <formal> <gen> Good evening, {name}. Top stories are in
 <evening> <news> <timeOfDay> <formal> <gen> Hello this evening. Catch up on the headlines, {name}
 <evening> <news> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <news> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <news> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <news> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <news> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <news> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <news> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <news> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <news> <timeOfDay> <short> <gen> Hello! All set
+<evening> <news> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <news> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <news> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <learning> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
 <evening> <learning> <timeOfDay> <plain> <gen> Hello, {name}. Time to wind down
 <evening> <learning> <timeOfDay> <plain> <gen> Welcome, {name}. Your next lesson awaits
@@ -2015,10 +2342,17 @@
 <evening> <learning> <timeOfDay> <motivational> <gen> Welcome back this evening, {name}. You did what you could
 <evening> <learning> <timeOfDay> <motivational> <gen> Hello this evening, {name}. Every lesson builds you
 <evening> <learning> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <learning> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <learning> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <learning> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <learning> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <learning> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <learning> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <learning> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <learning> <timeOfDay> <short> <gen> Hello! All set
+<evening> <learning> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <learning> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <learning> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <health> <timeOfDay> <plain> <gen> Hey there, {name}. Take a moment for yourself
 <evening> <health> <timeOfDay> <plain> <gen> Hello, {name}. Your daily summary is ready
 <evening> <health> <timeOfDay> <plain> <gen> Hi, {name}. A calm end to the day
@@ -2037,10 +2371,17 @@
 <evening> <health> <timeOfDay> <formal> <gen> Good evening. A mindful pause awaits, {name}
 <evening> <health> <timeOfDay> <formal> <gen> Hello this evening. Your check-in is ready, {name}
 <evening> <health> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <health> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <health> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <health> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <health> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <health> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <health> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <health> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <health> <timeOfDay> <short> <gen> Hello! All set
+<evening> <health> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <health> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <health> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <video> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
 <evening> <video> <timeOfDay> <plain> <gen> Hey there, {name}! Pick up where you paused
 <evening> <video> <timeOfDay> <plain> <gen> Hello, {name}. Your queue is ready
@@ -2071,10 +2412,17 @@
 <evening> <video> <timeOfDay> <humor> <gen> Welcome back this evening! Dinner or snacks first?, {name}
 <evening> <video> <timeOfDay> <humor> <gen> Hello this evening! Pyjamas are calling, {name}
 <evening> <video> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <video> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <video> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <video> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <video> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <video> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <video> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <video> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <video> <timeOfDay> <short> <gen> Hello! All set
+<evening> <video> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <video> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <video> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <social> <timeOfDay> <plain> <gen> Hey there, {name}. Your friends are around
 <evening> <social> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
 <evening> <social> <timeOfDay> <plain> <gen> Hello, {name}. Time to wind down
@@ -2106,10 +2454,17 @@
 <evening> <social> <timeOfDay> <humor> <gen> Welcome back this evening! Dinner or snacks first?, {name}
 <evening> <social> <timeOfDay> <humor> <gen> Hello this evening! Pyjamas are calling, {name}
 <evening> <social> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <social> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <social> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <social> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <social> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <social> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <social> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <social> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <social> <timeOfDay> <short> <gen> Hello! All set
+<evening> <social> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <social> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <social> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <meditation> <timeOfDay> <plain> <gen> Hello, {name}. Take a slow breath
 <evening> <meditation> <timeOfDay> <plain> <gen> Hi, {name}. Your calm space is ready
 <evening> <meditation> <timeOfDay> <plain> <gen> Hi, {name}. A calm end to the day
@@ -2128,6 +2483,12 @@
 <evening> <meditation> <timeOfDay> <plain> <ta> Vanakkam, {name}. Unwind at your own pace
 <evening> <meditation> <timeOfDay> <plain> <hi> Shubh sandhya, {name}. A quiet moment awaits
 <evening> <meditation> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <meditation> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <meditation> <timeOfDay> <short> <gen> Good evening. Let's go
+<evening> <meditation> <timeOfDay> <short> <gen> Hi. Let's go
+<evening> <meditation> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <meditation> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <meditation> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <notes> <timeOfDay> <plain> <gen> Hey there, {name}. A fresh page awaits
 <evening> <notes> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
 <evening> <notes> <timeOfDay> <plain> <gen> Hey there, {name}! Your ideas are saved
@@ -2174,10 +2535,17 @@
 <evening> <notes> <timeOfDay> <formal> <gen> Hello this evening, {name}. Jot something down
 <evening> <notes> <timeOfDay> <formal> <gen> Welcome this evening. Jot something down, {name}
 <evening> <notes> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <notes> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <notes> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <notes> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <notes> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <notes> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <notes> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <notes> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <notes> <timeOfDay> <short> <gen> Hello! All set
+<evening> <notes> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <notes> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <notes> <timeOfDay> <short> <gen> Hello. Take it easy
 <evening> <ride> <timeOfDay> <plain> <gen> Hey there, {name}. How did the day go?
 <evening> <ride> <timeOfDay> <plain> <gen> Hello, {name}. Time to wind down
 <evening> <ride> <timeOfDay> <plain> <gen> Welcome, {name}. Get where you're going
@@ -2203,10 +2571,17 @@
 <evening> <ride> <timeOfDay> <plain> <hi> Shubh sandhya, {name}! Your trip options are ready
 <evening> <ride> <timeOfDay> <plain> <hi> Namaste, {name}! Let's wrap up the day
 <evening> <ride> <timeOfDay> <short> <gen> Evening, {name}
+<evening> <ride> <timeOfDay> <short> <gen> Evening. Let's start
+<evening> <ride> <timeOfDay> <short> <gen> Good evening! Hello
+<evening> <ride> <timeOfDay> <short> <gen> Good evening. Let's go
 <evening> <ride> <timeOfDay> <short> <gen> Hi! Let's go
 <evening> <ride> <timeOfDay> <short> <gen> Hi! Nice to see you
 <evening> <ride> <timeOfDay> <short> <gen> Hi! Take it easy
+<evening> <ride> <timeOfDay> <short> <gen> Hi. Let's go
 <evening> <ride> <timeOfDay> <short> <gen> Hello! All set
+<evening> <ride> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<evening> <ride> <timeOfDay> <short> <gen> Hello. Let's start
+<evening> <ride> <timeOfDay> <short> <gen> Hello. Take it easy
 <night> <generic> <timeOfDay> <plain> <gen> Hey there, {name}. Let's get going
 <night> <generic> <timeOfDay> <plain> <gen> Hey there, {name}. Pick up where you left off
 <night> <generic> <timeOfDay> <plain> <gen> Hello, {name}. Glad you're here
@@ -2245,12 +2620,23 @@
 <night> <generic> <timeOfDay> <formal> <gen> Welcome tonight. Let's get going, {name}
 <night> <generic> <timeOfDay> <formal> <gen> Late evening. Wishing you a calm end to the day, {name}
 <night> <generic> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <generic> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <generic> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <generic> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <generic> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <generic> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <generic> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <generic> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <generic> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <generic> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <generic> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <generic> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <generic> <timeOfDay> <short> <gen> Tonight! All set
+<night> <generic> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <generic> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <generic> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <generic> <timeOfDay> <short> <gen> Good night! All set
+<night> <generic> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <productivity> <timeOfDay> <plain> <gen> Hey there, {name}. Small steps add up
 <night> <productivity> <timeOfDay> <plain> <gen> Hey there, {name}! Time to check things off
 <night> <productivity> <timeOfDay> <plain> <gen> Hello, {name}. Your tasks are lined up
@@ -2309,12 +2695,23 @@
 <night> <productivity> <timeOfDay> <motivational> <gen> Hello tonight, {name}. Ready to grow again soon
 <night> <productivity> <timeOfDay> <motivational> <gen> Hello tonight, {name}! Rest and recharge
 <night> <productivity> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <productivity> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <productivity> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <productivity> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <productivity> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <productivity> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <productivity> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <productivity> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <productivity> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <productivity> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <productivity> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <productivity> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <productivity> <timeOfDay> <short> <gen> Tonight! All set
+<night> <productivity> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <productivity> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <productivity> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <productivity> <timeOfDay> <short> <gen> Good night! All set
+<night> <productivity> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <music> <timeOfDay> <plain> <gen> Hey there, {name}. Your tunes are waiting
 <night> <music> <timeOfDay> <plain> <gen> Hello, {name}. Your playlist is ready
 <night> <music> <timeOfDay> <plain> <gen> Hi, {name}! Press play and settle in
@@ -2346,12 +2743,23 @@
 <night> <music> <timeOfDay> <humor> <gen> Hi tonight! The couch says hello, {name}
 <night> <music> <timeOfDay> <humor> <gen> Hello tonight! Bass is loading, {name}
 <night> <music> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <music> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <music> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <music> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <music> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <music> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <music> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <music> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <music> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <music> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <music> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <music> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <music> <timeOfDay> <short> <gen> Tonight! All set
+<night> <music> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <music> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <music> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <music> <timeOfDay> <short> <gen> Good night! All set
+<night> <music> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <fitness> <timeOfDay> <plain> <gen> Hey there, {name}! Every rep counts
 <night> <fitness> <timeOfDay> <plain> <gen> Hi, {name}. Every rep counts
 <night> <fitness> <timeOfDay> <plain> <gen> Welcome, {name}! Every rep counts
@@ -2396,12 +2804,23 @@
 <night> <fitness> <timeOfDay> <motivational> <gen> Hello tonight, {name}! Small steps add up
 <night> <fitness> <timeOfDay> <motivational> <gen> Hello tonight, {name}! Rest and recharge
 <night> <fitness> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <fitness> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <fitness> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <fitness> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <fitness> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <fitness> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <fitness> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <fitness> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <fitness> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <fitness> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <fitness> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <fitness> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <fitness> <timeOfDay> <short> <gen> Tonight! All set
+<night> <fitness> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <fitness> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <fitness> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <fitness> <timeOfDay> <short> <gen> Good night! All set
+<night> <fitness> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <books> <timeOfDay> <plain> <gen> Hi, {name}. Your bookmark is waiting
 <night> <books> <timeOfDay> <plain> <gen> Hi, {name}. Pick up your book
 <night> <books> <timeOfDay> <plain> <gen> Welcome, {name}. A page or two?
@@ -2445,12 +2864,23 @@
 <night> <books> <timeOfDay> <motivational> <gen> Hello tonight, {name}. Ready to grow again soon
 <night> <books> <timeOfDay> <motivational> <gen> Hello tonight, {name}! Rest and recharge
 <night> <books> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <books> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <books> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <books> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <books> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <books> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <books> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <books> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <books> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <books> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <books> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <books> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <books> <timeOfDay> <short> <gen> Tonight! All set
+<night> <books> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <books> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <books> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <books> <timeOfDay> <short> <gen> Good night! All set
+<night> <books> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <games> <timeOfDay> <plain> <gen> Hey there, {name}. Your high score awaits
 <night> <games> <timeOfDay> <plain> <gen> Hey there, {name}! Ready for a round?
 <night> <games> <timeOfDay> <plain> <gen> Hello, {name}. Your high score awaits
@@ -2491,12 +2921,23 @@
 <night> <games> <timeOfDay> <humor> <gen> Hi tonight! Snacks, check. Controller, check, {name}
 <night> <games> <timeOfDay> <humor> <gen> Hi tonight! The couch says hello, {name}
 <night> <games> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <games> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <games> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <games> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <games> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <games> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <games> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <games> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <games> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <games> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <games> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <games> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <games> <timeOfDay> <short> <gen> Tonight! All set
+<night> <games> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <games> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <games> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <games> <timeOfDay> <short> <gen> Good night! All set
+<night> <games> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <finance> <timeOfDay> <plain> <gen> Hi, {name}. Your spending summary is in
 <night> <finance> <timeOfDay> <plain> <gen> Hi, {name}. Check in on your goals
 <night> <finance> <timeOfDay> <plain> <gen> Hi, {name}! Small savings add up
@@ -2525,12 +2966,23 @@
 <night> <finance> <timeOfDay> <formal> <gen> Late evening. Your budget is ready, {name}
 <night> <finance> <timeOfDay> <formal> <gen> Late evening. Wishing you a calm end to the day, {name}
 <night> <finance> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <finance> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <finance> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <finance> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <finance> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <finance> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <finance> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <finance> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <finance> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <finance> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <finance> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <finance> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <finance> <timeOfDay> <short> <gen> Tonight! All set
+<night> <finance> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <finance> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <finance> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <finance> <timeOfDay> <short> <gen> Good night! All set
+<night> <finance> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <food> <timeOfDay> <plain> <gen> Hello, {name}. What shall we cook?
 <night> <food> <timeOfDay> <plain> <gen> Hello, {name}! Fresh recipes are in
 <night> <food> <timeOfDay> <plain> <gen> Hello, {name}! Your menu is ready
@@ -2566,12 +3018,23 @@
 <night> <food> <timeOfDay> <humor> <gen> Hi tonight! Your stomach called, {name}
 <night> <food> <timeOfDay> <humor> <gen> Hi tonight! The couch says hello, {name}
 <night> <food> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <food> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <food> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <food> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <food> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <food> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <food> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <food> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <food> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <food> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <food> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <food> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <food> <timeOfDay> <short> <gen> Tonight! All set
+<night> <food> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <food> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <food> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <food> <timeOfDay> <short> <gen> Good night! All set
+<night> <food> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <shopping> <timeOfDay> <plain> <gen> Hey there, {name}. New deals are in
 <night> <shopping> <timeOfDay> <plain> <gen> Hey there, {name}! Find something you love
 <night> <shopping> <timeOfDay> <plain> <gen> Hello, {name}! Your cart is waiting
@@ -2599,12 +3062,23 @@
 <night> <shopping> <timeOfDay> <humor> <gen> Hi tonight! Wallet, brace yourself, {name}
 <night> <shopping> <timeOfDay> <humor> <gen> Hi tonight! The couch says hello, {name}
 <night> <shopping> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <shopping> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <shopping> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <shopping> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <shopping> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <shopping> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <shopping> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <shopping> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <shopping> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <shopping> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <shopping> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <shopping> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <shopping> <timeOfDay> <short> <gen> Tonight! All set
+<night> <shopping> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <shopping> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <shopping> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <shopping> <timeOfDay> <short> <gen> Good night! All set
+<night> <shopping> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <travel> <timeOfDay> <plain> <gen> Hey there, {name}. Your next trip awaits
 <night> <travel> <timeOfDay> <plain> <gen> Hey there, {name}. New places to explore
 <night> <travel> <timeOfDay> <plain> <gen> Hey there, {name}! Adventure is calling
@@ -2638,12 +3112,23 @@
 <night> <travel> <timeOfDay> <humor> <gen> Hi tonight! Your suitcase is restless, {name}
 <night> <travel> <timeOfDay> <humor> <gen> Hi tonight! The couch says hello, {name}
 <night> <travel> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <travel> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <travel> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <travel> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <travel> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <travel> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <travel> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <travel> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <travel> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <travel> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <travel> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <travel> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <travel> <timeOfDay> <short> <gen> Tonight! All set
+<night> <travel> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <travel> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <travel> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <travel> <timeOfDay> <short> <gen> Good night! All set
+<night> <travel> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <news> <timeOfDay> <plain> <gen> Hey there, {name}. Here's what's happening
 <night> <news> <timeOfDay> <plain> <gen> Hi, {name}! Your briefing is ready
 <night> <news> <timeOfDay> <plain> <gen> Hi, {name}! Here's what's happening
@@ -2683,12 +3168,23 @@
 <night> <news> <timeOfDay> <formal> <gen> Late evening, {name}. Your briefing is ready
 <night> <news> <timeOfDay> <formal> <gen> Late evening. Wishing you a calm end to the day, {name}
 <night> <news> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <news> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <news> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <news> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <news> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <news> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <news> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <news> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <news> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <news> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <news> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <news> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <news> <timeOfDay> <short> <gen> Tonight! All set
+<night> <news> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <news> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <news> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <news> <timeOfDay> <short> <gen> Good night! All set
+<night> <news> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <learning> <timeOfDay> <plain> <gen> Welcome, {name}. Your next lesson awaits
 <night> <learning> <timeOfDay> <plain> <gen> Welcome, {name}! Keep your streak going
 <night> <learning> <timeOfDay> <plain> <gen> Welcome, {name}! Your next lesson awaits
@@ -2743,12 +3239,23 @@
 <night> <learning> <timeOfDay> <motivational> <gen> Hello tonight, {name}. Ready to grow again soon
 <night> <learning> <timeOfDay> <motivational> <gen> Hello tonight, {name}! Rest and recharge
 <night> <learning> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <learning> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <learning> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <learning> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <learning> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <learning> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <learning> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <learning> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <learning> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <learning> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <learning> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <learning> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <learning> <timeOfDay> <short> <gen> Tonight! All set
+<night> <learning> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <learning> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <learning> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <learning> <timeOfDay> <short> <gen> Good night! All set
+<night> <learning> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <health> <timeOfDay> <plain> <gen> Hey there, {name}. Take a moment for yourself
 <night> <health> <timeOfDay> <plain> <gen> Hey there, {name}. Slow down and rest
 <night> <health> <timeOfDay> <plain> <gen> Hello, {name}. Your daily summary is ready
@@ -2772,12 +3279,23 @@
 <night> <health> <timeOfDay> <formal> <gen> Welcome tonight. Small habits add up, {name}
 <night> <health> <timeOfDay> <formal> <gen> Late evening. Wishing you a calm end to the day, {name}
 <night> <health> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <health> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <health> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <health> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <health> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <health> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <health> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <health> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <health> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <health> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <health> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <health> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <health> <timeOfDay> <short> <gen> Tonight! All set
+<night> <health> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <health> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <health> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <health> <timeOfDay> <short> <gen> Good night! All set
+<night> <health> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <video> <timeOfDay> <plain> <gen> Hey there, {name}! Pick up where you paused
 <night> <video> <timeOfDay> <plain> <gen> Hello, {name}. Your queue is ready
 <night> <video> <timeOfDay> <plain> <gen> Welcome, {name}. Your watchlist is ready
@@ -2813,12 +3331,23 @@
 <night> <video> <timeOfDay> <humor> <gen> Hello tonight, {name}. Pillow is getting jealous
 <night> <video> <timeOfDay> <humor> <gen> Hi tonight! The couch says hello, {name}
 <night> <video> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <video> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <video> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <video> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <video> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <video> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <video> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <video> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <video> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <video> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <video> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <video> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <video> <timeOfDay> <short> <gen> Tonight! All set
+<night> <video> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <video> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <video> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <video> <timeOfDay> <short> <gen> Good night! All set
+<night> <video> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <social> <timeOfDay> <plain> <gen> Hey there, {name}. Your friends are around
 <night> <social> <timeOfDay> <plain> <gen> Hi, {name}! Your friends are around
 <night> <social> <timeOfDay> <plain> <gen> Quiet night, {name}. Let's end the day calmly
@@ -2850,12 +3379,23 @@
 <night> <social> <timeOfDay> <humor> <gen> Hi tonight! The couch says hello, {name}
 <night> <social> <timeOfDay> <humor> <gen> Hello tonight! Thumbs warmed up, {name}
 <night> <social> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <social> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <social> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <social> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <social> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <social> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <social> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <social> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <social> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <social> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <social> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <social> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <social> <timeOfDay> <short> <gen> Tonight! All set
+<night> <social> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <social> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <social> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <social> <timeOfDay> <short> <gen> Good night! All set
+<night> <social> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <meditation> <timeOfDay> <plain> <gen> Hey there, {name}. Slow down and rest
 <night> <meditation> <timeOfDay> <plain> <gen> Hello, {name}. Take a slow breath
 <night> <meditation> <timeOfDay> <plain> <gen> Hi, {name}. Your calm space is ready
@@ -2864,6 +3404,11 @@
 <night> <meditation> <timeOfDay> <plain> <gen> Hello tonight. A peaceful end to the day, {name}
 <night> <meditation> <timeOfDay> <plain> <ta> Vanakkam, {name}. Unwind at your own pace
 <night> <meditation> <timeOfDay> <plain> <ta> Nandri, {name}. One more, then rest
+<night> <meditation> <timeOfDay> <short> <gen> Hello tonight. Enjoy
+<night> <meditation> <timeOfDay> <short> <gen> Late evening. Go time
+<night> <meditation> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <meditation> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <meditation> <timeOfDay> <short> <gen> Tonight, {name}. Be well
 <night> <notes> <timeOfDay> <plain> <gen> Hey there, {name}. A fresh page awaits
 <night> <notes> <timeOfDay> <plain> <gen> Hey there, {name}! Your ideas are saved
 <night> <notes> <timeOfDay> <plain> <gen> Hello, {name}. Your ideas are saved
@@ -2901,12 +3446,23 @@
 <night> <notes> <timeOfDay> <formal> <gen> Late evening, {name}. Your lists are in order
 <night> <notes> <timeOfDay> <formal> <gen> Late evening. Wishing you a calm end to the day, {name}
 <night> <notes> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <notes> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <notes> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <notes> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <notes> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <notes> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <notes> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <notes> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <notes> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <notes> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <notes> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <notes> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <notes> <timeOfDay> <short> <gen> Tonight! All set
+<night> <notes> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <notes> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <notes> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <notes> <timeOfDay> <short> <gen> Good night! All set
+<night> <notes> <timeOfDay> <short> <gen> Good night! Here we go
 <night> <ride> <timeOfDay> <plain> <gen> Welcome, {name}. Get where you're going
 <night> <ride> <timeOfDay> <plain> <gen> Welcome, {name}! Your rides are ready
 <night> <ride> <timeOfDay> <plain> <gen> Late evening, {name}. Plan your next ride
@@ -2925,12 +3481,23 @@
 <night> <ride> <timeOfDay> <plain> <ta> Vanakkam, {name}! Your trip options are ready
 <night> <ride> <timeOfDay> <plain> <ta> Nandri, {name}. One more, then rest
 <night> <ride> <timeOfDay> <short> <gen> Hello tonight! Hi there
+<night> <ride> <timeOfDay> <short> <gen> Hello tonight. Enjoy
 <night> <ride> <timeOfDay> <short> <gen> Quiet night! All set
 <night> <ride> <timeOfDay> <short> <gen> Quiet night! Go for it
 <night> <ride> <timeOfDay> <short> <gen> Late evening! Ready?
 <night> <ride> <timeOfDay> <short> <gen> Late evening! Let's start
 <night> <ride> <timeOfDay> <short> <gen> Late evening! Go for it
+<night> <ride> <timeOfDay> <short> <gen> Late evening. Go time
 <night> <ride> <timeOfDay> <short> <gen> Hi tonight! Welcome
+<night> <ride> <timeOfDay> <short> <gen> Hi tonight. Go time
+<night> <ride> <timeOfDay> <short> <gen> Hi tonight. Relax
+<night> <ride> <timeOfDay> <short> <gen> Tonight! Ready?
+<night> <ride> <timeOfDay> <short> <gen> Tonight! All set
+<night> <ride> <timeOfDay> <short> <gen> Tonight! Go time
+<night> <ride> <timeOfDay> <short> <gen> Tonight! Relax
+<night> <ride> <timeOfDay> <short> <gen> Tonight, {name}. Be well
+<night> <ride> <timeOfDay> <short> <gen> Good night! All set
+<night> <ride> <timeOfDay> <short> <gen> Good night! Here we go
 <lateNight> <generic> <timeOfDay> <plain> <gen> Hey there, {name}. Let's get going
 <lateNight> <generic> <timeOfDay> <plain> <gen> Hey there, {name}. Pick up where you left off
 <lateNight> <generic> <timeOfDay> <plain> <gen> Hello, {name}. Glad you're here
@@ -2976,10 +3543,24 @@
 <lateNight> <generic> <timeOfDay> <formal> <gen> Welcome at this late hour, {name}. Glad you're here
 <lateNight> <generic> <timeOfDay> <formal> <gen> Welcome at this late hour. Your space is ready, {name}
 <lateNight> <generic> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <generic> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <generic> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <generic> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <generic> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <generic> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <generic> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <generic> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <generic> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <generic> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <generic> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <generic> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <generic> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <generic> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <generic> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <generic> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <generic> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <generic> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <generic> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <productivity> <timeOfDay> <plain> <gen> Hey there, {name}. Small steps add up
 <lateNight> <productivity> <timeOfDay> <plain> <gen> Hey there, {name}! Time to check things off
 <lateNight> <productivity> <timeOfDay> <plain> <gen> Hello, {name}. Your tasks are lined up
@@ -3048,10 +3629,24 @@
 <lateNight> <productivity> <timeOfDay> <motivational> <gen> Midnight hours, {name}. Look after yourself
 <lateNight> <productivity> <timeOfDay> <motivational> <gen> Midnight hours, {name}! Be kind to yourself
 <lateNight> <productivity> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <productivity> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <productivity> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <productivity> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <productivity> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <productivity> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <productivity> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <productivity> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <productivity> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <productivity> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <productivity> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <productivity> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <productivity> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <productivity> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <productivity> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <productivity> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <productivity> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <productivity> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <productivity> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <music> <timeOfDay> <plain> <gen> Hey there, {name}. Your tunes are waiting
 <lateNight> <music> <timeOfDay> <plain> <gen> Hello, {name}. Your playlist is ready
 <lateNight> <music> <timeOfDay> <plain> <gen> Hi, {name}! Press play and settle in
@@ -3096,10 +3691,24 @@
 <lateNight> <music> <timeOfDay> <humor> <gen> Late night! The moon says go to bed, {name}
 <lateNight> <music> <timeOfDay> <humor> <gen> Midnight hours! Headphones on, world off, {name}
 <lateNight> <music> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <music> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <music> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <music> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <music> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <music> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <music> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <music> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <music> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <music> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <music> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <music> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <music> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <music> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <music> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <music> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <music> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <music> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <music> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <fitness> <timeOfDay> <plain> <gen> Hey there, {name}! Every rep counts
 <lateNight> <fitness> <timeOfDay> <plain> <gen> Hi, {name}. Every rep counts
 <lateNight> <fitness> <timeOfDay> <plain> <gen> Welcome, {name}! Every rep counts
@@ -3155,10 +3764,24 @@
 <lateNight> <fitness> <timeOfDay> <motivational> <gen> Midnight hours, {name}! Small steps add up
 <lateNight> <fitness> <timeOfDay> <motivational> <gen> Midnight hours, {name}! Be kind to yourself
 <lateNight> <fitness> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <fitness> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <fitness> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <fitness> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <fitness> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <fitness> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <fitness> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <fitness> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <fitness> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <fitness> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <fitness> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <fitness> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <fitness> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <fitness> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <fitness> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <fitness> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <fitness> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <fitness> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <fitness> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <books> <timeOfDay> <plain> <gen> Hi, {name}. Your bookmark is waiting
 <lateNight> <books> <timeOfDay> <plain> <gen> Hi, {name}. Pick up your book
 <lateNight> <books> <timeOfDay> <plain> <gen> Welcome, {name}. A page or two?
@@ -3214,10 +3837,24 @@
 <lateNight> <books> <timeOfDay> <motivational> <gen> Midnight hours, {name}. Look after yourself
 <lateNight> <books> <timeOfDay> <motivational> <gen> Midnight hours, {name}! Be kind to yourself
 <lateNight> <books> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <books> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <books> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <books> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <books> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <books> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <books> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <books> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <books> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <books> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <books> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <books> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <books> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <books> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <books> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <books> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <books> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <books> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <books> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <games> <timeOfDay> <plain> <gen> Hey there, {name}. Your high score awaits
 <lateNight> <games> <timeOfDay> <plain> <gen> Hey there, {name}! Ready for a round?
 <lateNight> <games> <timeOfDay> <plain> <gen> Hello, {name}. Your high score awaits
@@ -3268,10 +3905,24 @@
 <lateNight> <games> <timeOfDay> <humor> <gen> Burning the midnight oil! Snacks, check. Controller, check, {name}
 <lateNight> <games> <timeOfDay> <humor> <gen> Midnight hours! Boss fights wait for no one, {name}
 <lateNight> <games> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <games> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <games> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <games> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <games> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <games> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <games> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <games> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <games> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <games> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <games> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <games> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <games> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <games> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <games> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <games> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <games> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <games> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <games> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <finance> <timeOfDay> <plain> <gen> Hi, {name}. Your spending summary is in
 <lateNight> <finance> <timeOfDay> <plain> <gen> Hi, {name}. Check in on your goals
 <lateNight> <finance> <timeOfDay> <plain> <gen> Hi, {name}! Small savings add up
@@ -3301,10 +3952,24 @@
 <lateNight> <finance> <timeOfDay> <formal> <gen> Hello at this late hour, {name}. Your budget is ready
 <lateNight> <finance> <timeOfDay> <formal> <gen> Hello at this late hour, {name}. Let's review your numbers
 <lateNight> <finance> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <finance> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <finance> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <finance> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <finance> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <finance> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <finance> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <finance> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <finance> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <finance> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <finance> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <finance> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <finance> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <finance> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <finance> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <finance> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <finance> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <finance> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <finance> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <food> <timeOfDay> <plain> <gen> Hello, {name}. What shall we cook?
 <lateNight> <food> <timeOfDay> <plain> <gen> Hello, {name}! Fresh recipes are in
 <lateNight> <food> <timeOfDay> <plain> <gen> Hello, {name}! Your menu is ready
@@ -3353,10 +4018,24 @@
 <lateNight> <food> <timeOfDay> <humor> <gen> Midnight hours, {name}! Midnight snack energy
 <lateNight> <food> <timeOfDay> <humor> <gen> Late night! The moon says go to bed, {name}
 <lateNight> <food> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <food> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <food> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <food> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <food> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <food> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <food> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <food> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <food> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <food> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <food> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <food> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <food> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <food> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <food> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <food> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <food> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <food> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <food> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <shopping> <timeOfDay> <plain> <gen> Hey there, {name}. New deals are in
 <lateNight> <shopping> <timeOfDay> <plain> <gen> Hey there, {name}! Find something you love
 <lateNight> <shopping> <timeOfDay> <plain> <gen> Hello, {name}! Your cart is waiting
@@ -3399,10 +4078,24 @@
 <lateNight> <shopping> <timeOfDay> <humor> <gen> Late night! The moon says go to bed, {name}
 <lateNight> <shopping> <timeOfDay> <humor> <gen> Burning the midnight oil! Sales are calling, {name}
 <lateNight> <shopping> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <shopping> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <shopping> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <shopping> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <shopping> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <shopping> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <shopping> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <shopping> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <shopping> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <shopping> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <shopping> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <shopping> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <shopping> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <shopping> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <shopping> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <shopping> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <shopping> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <shopping> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <shopping> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <travel> <timeOfDay> <plain> <gen> Hey there, {name}. Your next trip awaits
 <lateNight> <travel> <timeOfDay> <plain> <gen> Hey there, {name}. New places to explore
 <lateNight> <travel> <timeOfDay> <plain> <gen> Hey there, {name}! Adventure is calling
@@ -3446,10 +4139,24 @@
 <lateNight> <travel> <timeOfDay> <humor> <gen> Midnight hours, {name}! Midnight snack energy
 <lateNight> <travel> <timeOfDay> <humor> <gen> Late night! The moon says go to bed, {name}
 <lateNight> <travel> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <travel> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <travel> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <travel> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <travel> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <travel> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <travel> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <travel> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <travel> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <travel> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <travel> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <travel> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <travel> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <travel> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <travel> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <travel> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <travel> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <travel> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <travel> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <news> <timeOfDay> <plain> <gen> Hey there, {name}. Here's what's happening
 <lateNight> <news> <timeOfDay> <plain> <gen> Hi, {name}! Your briefing is ready
 <lateNight> <news> <timeOfDay> <plain> <gen> Hi, {name}! Here's what's happening
@@ -3492,10 +4199,24 @@
 <lateNight> <news> <timeOfDay> <humor> <gen> Burning the midnight oil! Plot twists are in, {name}
 <lateNight> <news> <timeOfDay> <formal> <gen> Welcome at this late hour. Catch up on the headlines, {name}
 <lateNight> <news> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <news> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <news> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <news> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <news> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <news> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <news> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <news> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <news> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <news> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <news> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <news> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <news> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <news> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <news> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <news> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <news> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <news> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <news> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <learning> <timeOfDay> <plain> <gen> Welcome, {name}. Your next lesson awaits
 <lateNight> <learning> <timeOfDay> <plain> <gen> Welcome, {name}! Keep your streak going
 <lateNight> <learning> <timeOfDay> <plain> <gen> Welcome, {name}! Your next lesson awaits
@@ -3546,10 +4267,24 @@
 <lateNight> <learning> <timeOfDay> <motivational> <gen> Midnight hours, {name}. Look after yourself
 <lateNight> <learning> <timeOfDay> <motivational> <gen> Midnight hours, {name}! Be kind to yourself
 <lateNight> <learning> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <learning> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <learning> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <learning> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <learning> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <learning> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <learning> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <learning> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <learning> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <learning> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <learning> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <learning> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <learning> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <learning> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <learning> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <learning> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <learning> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <learning> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <learning> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <health> <timeOfDay> <plain> <gen> Hey there, {name}. Take a moment for yourself
 <lateNight> <health> <timeOfDay> <plain> <gen> Hey there, {name}. Rest is important
 <lateNight> <health> <timeOfDay> <plain> <gen> Hey there, {name}. Sleep when you are ready
@@ -3570,10 +4305,24 @@
 <lateNight> <health> <timeOfDay> <plain> <hi> Namaste, {name}! Pace yourself
 <lateNight> <health> <timeOfDay> <formal> <gen> Late night, {name}. Your daily summary is ready
 <lateNight> <health> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <health> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <health> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <health> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <health> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <health> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <health> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <health> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <health> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <health> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <health> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <health> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <health> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <health> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <health> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <health> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <health> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <health> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <health> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <video> <timeOfDay> <plain> <gen> Hey there, {name}! Pick up where you paused
 <lateNight> <video> <timeOfDay> <plain> <gen> Hello, {name}. Your queue is ready
 <lateNight> <video> <timeOfDay> <plain> <gen> Welcome, {name}. Your watchlist is ready
@@ -3607,10 +4356,24 @@
 <lateNight> <video> <timeOfDay> <humor> <gen> Midnight hours, {name}! Midnight snack energy
 <lateNight> <video> <timeOfDay> <humor> <gen> Late night! The moon says go to bed, {name}
 <lateNight> <video> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <video> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <video> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <video> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <video> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <video> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <video> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <video> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <video> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <video> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <video> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <video> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <video> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <video> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <video> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <video> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <video> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <video> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <video> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <social> <timeOfDay> <plain> <gen> Hey there, {name}. Your friends are around
 <lateNight> <social> <timeOfDay> <plain> <gen> Hi, {name}! Your friends are around
 <lateNight> <social> <timeOfDay> <plain> <gen> Night owl, {name}. New posts are in
@@ -3652,10 +4415,24 @@
 <lateNight> <social> <timeOfDay> <humor> <gen> Midnight hours, {name}! Midnight snack energy
 <lateNight> <social> <timeOfDay> <humor> <gen> Late night! The moon says go to bed, {name}
 <lateNight> <social> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <social> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <social> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <social> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <social> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <social> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <social> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <social> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <social> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <social> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <social> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <social> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <social> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <social> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <social> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <social> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <social> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <social> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <social> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <meditation> <timeOfDay> <plain> <gen> Hey there, {name}. Rest is important
 <lateNight> <meditation> <timeOfDay> <plain> <gen> Hey there, {name}. Sleep when you are ready
 <lateNight> <meditation> <timeOfDay> <plain> <gen> Hello, {name}. Take a slow breath
@@ -3672,7 +4449,15 @@
 <lateNight> <meditation> <timeOfDay> <plain> <ta> Vanakkam, {name}. Unwind at your own pace
 <lateNight> <meditation> <timeOfDay> <plain> <hi> Shubh ratri, {name}. Rest is important too
 <lateNight> <meditation> <timeOfDay> <plain> <hi> Shubh ratri, {name}. Still going strong
+<lateNight> <meditation> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <meditation> <timeOfDay> <short> <gen> Late night, {name}
+<lateNight> <meditation> <timeOfDay> <short> <gen> Still up. Here we go
+<lateNight> <meditation> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <meditation> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <meditation> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <meditation> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <meditation> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <meditation> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <notes> <timeOfDay> <plain> <gen> Hey there, {name}. A fresh page awaits
 <lateNight> <notes> <timeOfDay> <plain> <gen> Hey there, {name}! Your ideas are saved
 <lateNight> <notes> <timeOfDay> <plain> <gen> Hello, {name}. Your ideas are saved
@@ -3724,10 +4509,24 @@
 <lateNight> <notes> <timeOfDay> <formal> <gen> Hello at this late hour, {name}. Capture a thought
 <lateNight> <notes> <timeOfDay> <formal> <gen> Hello at this late hour. Capture a thought, {name}
 <lateNight> <notes> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <notes> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <notes> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <notes> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <notes> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <notes> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <notes> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <notes> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <notes> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <notes> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <notes> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <notes> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <notes> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <notes> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <notes> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <notes> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <notes> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <notes> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <notes> <timeOfDay> <short> <gen> Hi. Let's go
 <lateNight> <ride> <timeOfDay> <plain> <gen> Welcome, {name}. Get where you're going
 <lateNight> <ride> <timeOfDay> <plain> <gen> Welcome, {name}! Your rides are ready
 <lateNight> <ride> <timeOfDay> <plain> <gen> Night owl, {name}. Get where you're going
@@ -3748,10 +4547,24 @@
 <lateNight> <ride> <timeOfDay> <plain> <hi> Shubh ratri, {name}! Still going strong
 <lateNight> <ride> <timeOfDay> <plain> <hi> Namaste, {name}! Pace yourself
 <lateNight> <ride> <timeOfDay> <short> <gen> Night owl! All set
+<lateNight> <ride> <timeOfDay> <short> <gen> Night owl! Relax
+<lateNight> <ride> <timeOfDay> <short> <gen> Night owl. Hi there
 <lateNight> <ride> <timeOfDay> <short> <gen> Late night, {name}
 <lateNight> <ride> <timeOfDay> <short> <gen> Late night! Let's go
 <lateNight> <ride> <timeOfDay> <short> <gen> Still up! Here we go
+<lateNight> <ride> <timeOfDay> <short> <gen> Still up! Relax
+<lateNight> <ride> <timeOfDay> <short> <gen> Still up. Here we go
 <lateNight> <ride> <timeOfDay> <short> <gen> Still awake! Let's start
+<lateNight> <ride> <timeOfDay> <short> <gen> Still awake. All set
+<lateNight> <ride> <timeOfDay> <short> <gen> Still awake. Relax
+<lateNight> <ride> <timeOfDay> <short> <gen> Hello! All set
+<lateNight> <ride> <timeOfDay> <short> <gen> Hello, {name}. Relax
+<lateNight> <ride> <timeOfDay> <short> <gen> Hello. Let's start
+<lateNight> <ride> <timeOfDay> <short> <gen> Hello. Take it easy
+<lateNight> <ride> <timeOfDay> <short> <gen> Hi! Let's go
+<lateNight> <ride> <timeOfDay> <short> <gen> Hi! Nice to see you
+<lateNight> <ride> <timeOfDay> <short> <gen> Hi! Take it easy
+<lateNight> <ride> <timeOfDay> <short> <gen> Hi. Let's go
 <anytime> <generic> <returning> <plain> <gen> Good to see you again, {name}. Ready to continue?
 <anytime> <productivity> <returning> <plain> <gen> Good to see you again, {name}. Ready to continue?
 <anytime> <music> <returning> <plain> <gen> Good to see you again, {name}. Ready to continue?
@@ -5262,6 +6075,24 @@
 <anytime> <social> <streakAtRisk> <plain> <gen> Quick check-in, {name}! Your {days} day streak is waiting
 <anytime> <notes> <streakAtRisk> <plain> <gen> Quick check-in, {name}! Your {days} day streak is waiting
 <anytime> <ride> <streakAtRisk> <plain> <gen> Quick check-in, {name}! Your {days} day streak is waiting
+<anytime> <generic> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <productivity> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <music> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <fitness> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <books> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <games> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <finance> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <food> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <shopping> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <travel> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <news> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <learning> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <health> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <video> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <social> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <meditation> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <notes> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
+<anytime> <ride> <streakAtRisk> <plain> <gen> Quick check-in, {name}. {days} days and one tiny step away
 <anytime> <generic> <streakAtRisk> <plain> <gen> Still here for you, {name}. A short visit keeps your {days} days going
 <anytime> <productivity> <streakAtRisk> <plain> <gen> Still here for you, {name}. A short visit keeps your {days} days going
 <anytime> <music> <streakAtRisk> <plain> <gen> Still here for you, {name}. A short visit keeps your {days} days going
@@ -6620,6 +7451,20 @@
 <anytime> <social> <day_thursday> <plain> <gen> Thursday check-in, {name}! Almost the weekend
 <anytime> <notes> <day_thursday> <plain> <gen> Thursday check-in, {name}! Almost the weekend
 <anytime> <ride> <day_thursday> <plain> <gen> Thursday check-in, {name}! Almost the weekend
+<anytime> <generic> <day_thursday> <humor> <gen> It's Thursday, {name}. Thursday brings good vibes
+<anytime> <productivity> <day_thursday> <humor> <gen> It's Thursday, {name}. Thursday brings good vibes
+<anytime> <music> <day_thursday> <humor> <gen> It's Thursday, {name}. Thursday brings good vibes
+<anytime> <fitness> <day_thursday> <humor> <gen> It's Thursday, {name}. Thursday brings good vibes
+<anytime> <books> <day_thursday> <humor> <gen> It's Thursday, {name}. Thursday brings good vibes
+<anytime> <games> <day_thursday> <humor> <gen> It's Thursday, {name}. Thursday brings good vibes
+<anytime> <food> <day_thursday> <humor> <gen> It's Thursday, {name}. Thursday brings good vibes
+<anytime> <shopping> <day_thursday> <humor> <gen> It's Thursday, {name}. Thursday brings good vibes
+<anytime> <travel> <day_thursday> <humor> <gen> It's Thursday, {name}. Thursday brings good vibes
+<anytime> <news> <day_thursday> <humor> <gen> It's Thursday, {name}. Thursday brings good vibes
+<anytime> <learning> <day_thursday> <humor> <gen> It's Thursday, {name}. Thursday brings good vibes
+<anytime> <video> <day_thursday> <humor> <gen> It's Thursday, {name}. Thursday brings good vibes
+<anytime> <social> <day_thursday> <humor> <gen> It's Thursday, {name}. Thursday brings good vibes
+<anytime> <notes> <day_thursday> <humor> <gen> It's Thursday, {name}. Thursday brings good vibes
 <anytime> <generic> <day_monthStart> <plain> <gen> First of the month, {name}. Set a goal for the month
 <anytime> <productivity> <day_monthStart> <plain> <gen> First of the month, {name}. Set a goal for the month
 <anytime> <music> <day_monthStart> <plain> <gen> First of the month, {name}. Set a goal for the month

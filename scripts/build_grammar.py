@@ -87,14 +87,14 @@ SB = {"plain": LEG["slot_bodies"]["plain"], "humor": LEG["slot_bodies"]["humor"]
             "evening": ["Be proud of today", "You did what you could", "Reflect on your wins", "A good day's work", "Celebrate small wins"],
             "night": ["Rest and recharge", "Tomorrow is another chance", "You did well today", "Let today's effort rest", "Ready to grow again soon"],
             "lateNight": ["Rest builds strength", "Look after yourself", "Tomorrow awaits you", "Rest is part of progress", "Be kind to yourself"]},
- "short": {s: ["Ready?", "Let's go", "All set", "Welcome", "Hi there", "Let's start", "Go for it", "Nice to see you", "Take it easy", "Here we go"] for s in SLOTS}}
+ "short": {s: ["Ready?", "Let's go", "All set", "Welcome", "Hi there", "Let's start", "Go for it", "Nice to see you", "Take it easy", "Here we go", "Go time", "Enjoy", "Relax", "Be well", "Hello"] for s in SLOTS}}
 OPEN = {"neutral": LEG["open_neutral"], "slot": LEG["open"],
  "formal": {"morning": ["Good morning", "Hello this morning", "Welcome this morning"], "afternoon": ["Good afternoon", "Hello this afternoon", "Welcome this afternoon"],
             "evening": ["Good evening", "Hello this evening", "Welcome this evening"], "night": ["Hello tonight", "Welcome tonight", "Late evening"],
             "lateNight": ["Late night", "Hello at this late hour", "Welcome at this late hour"]},
  "short": {"morning": ["Morning", "Good morning", "Rise and shine", "Hello"], "afternoon": ["Afternoon", "Good afternoon", "Hi", "Hello"],
-           "evening": ["Evening", "Good evening", "Hi", "Hello"], "night": ["Hello tonight", "Quiet night", "Late evening", "Hi tonight"],
-           "lateNight": ["Night owl", "Late night", "Still up", "Still awake"]},
+           "evening": ["Evening", "Good evening", "Hi", "Hello"], "night": ["Hello tonight", "Quiet night", "Late evening", "Hi tonight", "Tonight", "Good night"],
+           "lateNight": ["Night owl", "Late night", "Still up", "Still awake", "Hello", "Hi"]},
  "ta": {"morning": ["Kaalai vanakkam", "Vanakkam"], "afternoon": ["Vanakkam", "Nandri"], "evening": ["Maalai vanakkam", "Vanakkam"],
         "night": ["Vanakkam", "Nandri"], "lateNight": ["Vanakkam", "Nandri"]},
  "hi": {"morning": ["Suprabhat", "Namaste"], "afternoon": ["Namaste", "Dhanyavaad"], "evening": ["Shubh sandhya", "Namaste"],
@@ -111,7 +111,7 @@ FORMAL_APPS = [a for a, c in TAGS["apps"].items() if "formal" in c["tones"]]
 MOT_APPS = TAGS["tones"]["motivational"]["allowed_apps"]
 rule(2, "timeOfDay", "formal", slot=SLOTS, app=FORMAL_APPS, loop="LFT", L=["$openers.formal"], forms=F_CALM, T=["$app_tails.plain", "$slot_bodies.formal"])
 rule(2, "timeOfDay", "motivational", slot=SLOTS, app=MOT_APPS, loop="LFT", L=["$openers.neutral", "$openers.slot"], forms=LF, T=["$app_tails.motivational", "$slot_bodies.motivational"])
-rule(2, "timeOfDay", "short", slot=SLOTS, loop="LFT", L=["$openers.short"], forms=["{L}, {name}", "{L}! {T}", "{L}, {name}. {T}"], T=["$slot_bodies.short"])
+rule(2, "timeOfDay", "short", slot=SLOTS, loop="LFT", L=["$openers.short"], forms=["{L}, {name}", "{L}! {T}", "{L}, {name}. {T}", "{L}. {T}"], T=["$slot_bodies.short"])
 for reg in ("ta", "hi"):
     rule(2, "timeOfDay", "plain", region=reg, slot=SLOTS, loop="LFT", L=["$openers." + reg], forms=LF, T=["$app_tails.plain", "$slot_bodies.plain"])
 
@@ -128,7 +128,7 @@ sit2("goalProgress", "formal", ["Progress update", "Your progress", "Goal update
 sit2("goalProgress", "motivational", ["Great momentum", "Keep building", "Strong work", "Steady steps", "You're getting there"],
      ["{percent} done, one step at a time", "{percent} complete and growing", "Every step counts, {percent} so far", "{percent} done, you've got this", "{percent} in, progress is progress"])
 sit2("streakAtRisk", "plain", ["A quick hello", "Quick check-in", "Still here for you", "Gentle reminder", "Whenever you're ready"],
-     ["Your {days} day streak is waiting", "Your streak of {days} days is still going", "{days} days so far, nice and steady", "A short visit keeps your {days} days going", "Even a short session counts toward your {days} days"])
+     ["Your {days} day streak is waiting", "Your streak of {days} days is still going", "{days} days so far, nice and steady", "A short visit keeps your {days} days going", "A quick visit keeps {days} days alive", "{days} days and one tiny step away"])
 sit2("streakAtRisk", "humor", ["Psst", "Tiny nudge", "Friendly wave", "Knock knock", "Hey, it's us"],
      ["Your {days} days are saying hi", "{days} days of fame are waiting", "Your {days} day streak sends a hug", "{days} days, one tap to continue", "Your streak is getting comfy at {days} days"])
 sit2("rewardReady", "plain", ["A reward is ready", "Something for you", "Your reward is here", "Good news", "Treat unlocked"],
@@ -167,11 +167,11 @@ sit2("birthday", "formal", ["Happy birthday", "Warm birthday wishes", "Best wish
      ["We hope you have a wonderful day", "Thank you for being with us", "May the year ahead be bright", "We wish you the very best", "Enjoy your special day"])
 # days
 for d, ex in {"tuesday": (["Good Tuesday", "Hello on Tuesday", "Tuesday check-in"], ["A steady day ahead", "Keep your rhythm", "One step at a time"],
-                          ["Tuesday again", "Hello, Tuesday", "Tuesday has arrived"], ["Tuesday: not a Monday", "Tuesday is trying its best", "One day closer to the weekend"]),
+                          ["Tuesday again", "Hello, Tuesday", "Tuesday has arrived"], ["Tuesday: a solid effort", "Tuesday is trying its best", "One day closer to the weekend", "Tuesday is doing its thing"]),
               "wednesday": (["Good Wednesday", "Hello on Wednesday", "Wednesday check-in"], ["Midweek momentum", "Pace yourself nicely", "Halfway, nicely done"],
                             ["Wednesday again", "Hello, Wednesday", "Wednesday has arrived"], ["Midweek mood: loading", "Hump day, but make it cute", "Half the week is behind us"]),
               "thursday": (["Good Thursday", "Hello on Thursday", "Thursday check-in"], ["Nearly at the finish", "One more push", "Stay steady"],
-                           ["Thursday again", "Hello, Thursday", "Thursday has arrived"], ["Thursday: the weekend's opening act", "The weekend is warming up", "Almost-weekend energy"])}.items():
+                           ["Thursday again", "Hello, Thursday", "Thursday has arrived"], ["Thursday: the weekend's opening act", "The weekend is warming up", "Almost-weekend energy", "Thursday brings good vibes"])}.items():
     g = LEG["days"][d]; Dn = d.capitalize(); base = [Dn, "Happy " + Dn, "It's " + Dn]
     sit2("day_" + d, "plain", base + ex[0], g["plain"] + ex[1]); sit2("day_" + d, "humor", base + ex[2], g["humor"] + ex[3])
 sit2("day_monthStart", "plain", ["New month", "A fresh month", "Month begins", "First of the month", "Welcome to a new month"],

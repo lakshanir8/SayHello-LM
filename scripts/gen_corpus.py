@@ -108,7 +108,7 @@ def main():
             or any(w not in en for w in validate3.tokens(text.replace("{", " ").replace("}", " ")))
         if not a.legacy and needs:
             flagged.append((slot, ap_, sit, tone, region, text))
-            if a.approved_only and line_id((slot, ap_, sit, tone, region, text)) not in approved: continue
+            if a.approved_only and line_id((slot, sit, tone, region, text)) not in approved: continue
         line = f"<{slot}> <{ap_}> <{sit}> <{tone}> <{region}> {text}"
         h = split(text, sit)
         (tr if h >= a.hold else (va if h < a.hold // 4 else te)).append(line)
