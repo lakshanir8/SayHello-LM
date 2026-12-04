@@ -1,0 +1,774 @@
+<afternoon> <fitness> <timeOfDay> <plain> <gen> Hello, {name}! Time to stretch it out
+<morning> <productivity> <timeOfDay> <plain> <gen> Good morning, {name}
+<lateNight> <fitness> <timeOfDay> <humor> <gen> Late night, {name}! 3 am thoughts incoming
+<morning> <travel> <timeOfDay> <plain> <in> Namaste, {name}! Chai ready hai?
+<night> <shopping> <timeOfDay> <plain> <in> Hello, {name}! Aaj ka din kaisa raha?
+<lateNight> <fitness> <timeOfDay> <humor> <in> Hello, {name}!
+<lateNight> <food> <timeOfDay> <plain> <gen> Night owl, {name}
+<night> <shopping> <timeOfDay> <plain> <in> Good evening, {name}! Kuch naya dekhein?
+<night> <news> <timeOfDay> <plain> <in> Ab thoda aaram, {name}
+<morning> <productivity> <timeOfDay> <plain> <gen> Hey, good morning, {name}! Your day, organised
+<anytime> <food> <day_weekend> <plain> <in> Happy weekend, {name}. Chai aur aaram
+<morning> <music> <timeOfDay> <plain> <in> Namaste, {name}! Ek gaana ho jaye?
+<morning> <books> <timeOfDay> <humor> <in> Good morning, {name}! Chai first, decisions later
+<anytime> <learning> <goalReached> <plain> <in> Goal reached, {name}. Badhai ho!
+<anytime> <food> <holiday_ganeshChaturthi> <plain> <in> Ganesh Chaturthi greetings, {name}. Festive treats await
+<afternoon> <music> <timeOfDay> <plain> <in> Vanakkam, {name}
+<morning> <learning> <timeOfDay> <plain> <gen> Fresh morning, {name}. Learn something new
+<morning> <games> <timeOfDay> <humor> <in> Namaste, {name}. Traffic can wait
+<night> <travel> <timeOfDay> <plain> <gen> Good evening, {name}. Your next trip awaits
+<evening> <learning> <timeOfDay> <humor> <in> Namaste, {name}. Samosa or biscuit?
+<lateNight> <travel> <timeOfDay> <plain> <in> Burning the midnight oil, {name}. So jaiye, kal milte hain
+<evening> <music> <timeOfDay> <humor> <gen> Welcome back this evening, {name}! Dinner or snacks first?
+<night> <books> <timeOfDay> <humor> <gen> Chapter one of many bad decisions, {name}
+<evening> <finance> <timeOfDay> <plain> <in> Namaskaram, {name}. Your accounts at a glance
+<anytime> <shopping> <holiday_independenceDay> <plain> <in> Independence Day greetings, {name}
+<afternoon> <music> <timeOfDay> <humor> <gen> Afternoon, {name}
+<evening> <finance> <timeOfDay> <plain> <gen> Stay on top of things, {name}
+<morning> <games> <timeOfDay> <humor> <in> Vanakkam, {name}. Ek round ho jaye?
+<anytime> <fitness> <day_weekend> <plain> <gen> Happy weekend, {name}
+<night> <food> <timeOfDay> <humor> <gen> Good evening, {name}
+<anytime> <games> <day_friday> <plain> <gen> Friday, {name}. Finish strong. New challenges await
+<night> <fitness> <timeOfDay> <plain> <gen> Hello, {name}! Time to stretch it out
+<lateNight> <news> <timeOfDay> <plain> <gen> Hello, night owl, {name}. Your headlines are ready
+<anytime> <fitness> <holiday_puthandu> <plain> <in> Wishing you a joyful Tamil New Year, {name}. Stay active this season
+<lateNight> <shopping> <timeOfDay> <humor> <in> Hello, {name}. Desi finds today
+<night> <travel> <timeOfDay> <humor> <in> Hello, {name}. Kahan ghoomne chalein?
+<afternoon> <food> <timeOfDay> <plain> <gen> Hey there, {name}! What are you craving?
+<morning> <travel> <timeOfDay> <humor> <in> Suprabhat, {name}. Chalo, ghoomne chalein
+<night> <fitness> <timeOfDay> <humor> <gen> Hello, {name}. Leg day is watching
+<evening> <news> <timeOfDay> <plain> <in> Namaskaram, {name}. Chalo, khabrein dekhein
+<night> <games> <timeOfDay> <plain> <in> Shubh ratri, {name}! Ab thoda aaram
+<anytime> <books> <holiday_durgaPuja> <plain> <in> Warm Durga Puja wishes, {name}. A festive read, perhaps?
+<lateNight> <news> <timeOfDay> <humor> <in> Night owl, {name}!
+<anytime> <travel> <weather_rain> <plain> <gen> Rainy day, {name}. Check your trip forecast
+<anytime> <news> <holiday_diwali> <plain> <in> Happy Diwali, {name}. Festive stories inside
+<anytime> <news> <weather_hot> <plain> <gen> It's hot out, {name}. Stay hydrated
+<afternoon> <news> <timeOfDay> <plain> <in> Namaskaram, {name}! Thodi der ka break?
+<lateNight> <books> <timeOfDay> <plain> <in> Night owl, {name}! Ek kitaab ho jaye?
+<lateNight> <learning> <timeOfDay> <humor> <gen> Hello, night owl, {name}. Smart is the new cool
+<anytime> <finance> <completed> <plain> <gen> Congrats on completing "{justCompleted}", {name}
+<morning> <food> <timeOfDay> <humor> <in> Vanakkam, {name}! Alarm snoozed three times, right?
+<evening> <productivity> <timeOfDay> <plain> <gen> Evening, {name}! Time to unwind
+<evening> <generic> <timeOfDay> <plain> <in> Vanakkam, {name}! Chai time?
+<evening> <productivity> <timeOfDay> <humor> <gen> Adulting can wait till tomorrow, {name}
+<anytime> <finance> <holiday_durgaPuja> <plain> <in> Warm Durga Puja wishes, {name}
+<evening> <food> <timeOfDay> <humor> <gen> Evening, {name}! Your stomach filed a request
+<night> <learning> <timeOfDay> <humor> <gen> Good evening, {name}! Your pillow is calling
+<night> <travel> <timeOfDay> <plain> <gen> Winding down, {name}. Where to next?
+<anytime> <productivity> <holiday_independenceDay> <plain> <in> Independence Day greetings, {name}
+<night> <shopping> <timeOfDay> <plain> <gen> Hello, {name}! Fresh deals are in
+<night> <productivity> <timeOfDay> <plain> <in> Vanakkam, {name}! Aaj ka plan ready hai
+<anytime> <productivity> <holiday_dussehra> <plain> <in> Dussehra greetings, {name}
+<afternoon> <news> <timeOfDay> <humor> <gen> Afternoon, {name}. Snack break counts as a plan
+<night> <fitness> <timeOfDay> <plain> <in> Ab thoda aaram, {name}
+<lateNight> <news> <briefing> <plain> <gen> Your late-night catch-up is ready, {name}
+<night> <music> <timeOfDay> <humor> <in> Namaste, {name}! Mummy would say: go to sleep
+<afternoon> <books> <timeOfDay> <humor> <in> Vanakkam, {name}. Chalo, ek chapter padhein
+<afternoon> <productivity> <timeOfDay> <plain> <gen> Hey there, {name}!
+<afternoon> <productivity> <timeOfDay> <humor> <gen> Hello, {name}! Let's look busy and be busy
+<afternoon> <books> <timeOfDay> <humor> <in> Hello, {name}! Chai break is a valid plan
+<evening> <productivity> <timeOfDay> <plain> <gen> Hope you had a good day, {name}. Time to focus
+<anytime> <food> <birthday> <plain> <gen> Many happy returns, {name}!
+<anytime> <travel> <day_friday> <plain> <gen> Almost the weekend, {name}. Your next trip awaits
+<anytime> <fitness> <milestone> <humor> <gen> Level up, {name}: {milestone}
+<anytime> <finance> <holiday_puthandu> <plain> <in> Warm Tamil New Year wishes, {name}
+<evening> <generic> <timeOfDay> <plain> <gen> Evening, {name}!
+<anytime> <music> <day_friday> <plain> <gen> Almost the weekend, {name}
+<night> <learning> <timeOfDay> <plain> <in> Good evening, {name}! Thoda seekhein?
+<lateNight> <food> <timeOfDay> <plain> <in> Still awake, {name}! So jaiye, kal milte hain
+<evening> <fitness> <timeOfDay> <plain> <gen> Welcome back this evening, {name}. Let's wrap up the day
+<lateNight> <travel> <timeOfDay> <humor> <in> Night owl, {name}. Exam week or just vibes?
+<anytime> <music> <streakBroken> <plain> <gen> Fresh start today, {name}. Every day counts
+<afternoon> <generic> <timeOfDay> <humor> <in> Good afternoon, {name}. Chai ready hai?
+<afternoon> <music> <timeOfDay> <plain> <in> Namaste, {name}. Playlist ready hai
+<anytime> <books> <weather_snow> <plain> <in> Snowfall today, {name}. Stay warm
+<anytime> <music> <holiday_onam> <plain> <in> Happy Onam, {name}!
+<afternoon> <shopping> <timeOfDay> <plain> <in> Hello, {name}! Kuch naya dekhein?
+<anytime> <food> <day_friday> <plain> <gen> Friday, {name}. Finish strong. Explore tasty options
+<anytime> <generic> <holiday_onam> <plain> <in> Happy Onam, {name}. Enjoy the festive feast
+<morning> <learning> <timeOfDay> <plain> <gen> Fresh morning, {name}. A quick lesson today?
+<afternoon> <finance> <timeOfDay> <plain> <gen> Afternoon, {name}. Here is your summary
+<night> <finance> <timeOfDay> <plain> <gen> Late evening, {name}! Time to wind down
+<afternoon> <food> <timeOfDay> <plain> <gen> Halfway there, {name}
+<morning> <finance> <timeOfDay> <plain> <in> Good morning, {name}. Naya din, nayi shuruaat
+<morning> <finance> <timeOfDay> <plain> <gen> Morning, {name}! Hope you slept well
+<morning> <shopping> <timeOfDay> <humor> <in> Vanakkam, {name}
+<lateNight> <food> <timeOfDay> <plain> <in> Late night, {name}
+<afternoon> <music> <timeOfDay> <humor> <gen> Hello, {name}. Shower singing, level up
+<lateNight> <books> <timeOfDay> <humor> <in> Still awake, {name}. Sleep is just a rumour
+<lateNight> <generic> <timeOfDay> <plain> <gen> Night owl, {name}. Here's what's new today
+<lateNight> <generic> <timeOfDay> <plain> <in> Hello, {name}! So jaiye, kal milte hain
+<evening> <food> <timeOfDay> <humor> <gen> Hey, good evening, {name}!
+<afternoon> <music> <timeOfDay> <humor> <in> Namaskaram, {name}! Paani piyo, boss
+<evening> <productivity> <timeOfDay> <plain> <in> Vanakkam, {name}. Aaj ka plan ready hai
+<lateNight> <generic> <timeOfDay> <humor> <in> Night owl, {name}. Chalo, shuru karein
+<afternoon> <shopping> <timeOfDay> <humor> <gen> Hey there, {name}! Add to cart, think later
+<afternoon> <music> <timeOfDay> <humor> <gen> Hey there, {name}! The afternoon slump says hi
+<lateNight> <games> <timeOfDay> <plain> <gen> Night owl, {name}. Time to level up
+<afternoon> <music> <timeOfDay> <humor> <gen> Afternoon, {name}. Your neighbours are ready
+<lateNight> <shopping> <timeOfDay> <plain> <gen> Still up, {name}. New arrivals today
+<morning> <productivity> <timeOfDay> <plain> <in> Good morning, {name}. Aapka din shubh ho
+<afternoon> <music> <timeOfDay> <humor> <in> Hello, {name}! Paani piyo, boss
+<morning> <music> <timeOfDay> <plain> <gen> Time for some music, {name}
+<anytime> <music> <weather_storm> <humor> <gen> Thunder is just the sky clearing its throat, {name}
+<anytime> <travel> <holiday_onam> <plain> <in> Happy Onam, {name}. Enjoy the festive feast
+<lateNight> <music> <timeOfDay> <plain> <gen> One more, then rest, {name}
+<morning> <productivity> <timeOfDay> <humor> <gen> Rise and shine, {name}. Let's look busy and be busy
+<morning> <books> <timeOfDay> <humor> <gen> Morning, {name}. Your bed misses you already
+<night> <productivity> <timeOfDay> <plain> <in> Vanakkam, {name}! Chalo, kaam shuru karein
+<afternoon> <news> <timeOfDay> <humor> <gen> Hey there, {name}! The world did things again
+<morning> <news> <timeOfDay> <humor> <gen> Good morning, {name}! Coffee first, then conquer
+<evening> <travel> <timeOfDay> <humor> <gen> Couch mode: unlocked, {name}
+<night> <food> <timeOfDay> <humor> <in> Hello, {name}! Mummy would say: go to sleep
+<afternoon> <news> <timeOfDay> <plain> <gen> Hello, {name}. Halfway there
+<afternoon> <news> <timeOfDay> <humor> <gen> Good afternoon, {name}!
+<night> <music> <timeOfDay> <plain> <gen> Winding down, {name}! New tracks are waiting
+<afternoon> <fitness> <timeOfDay> <humor> <gen> Good afternoon, {name}. Snack break counts as a plan
+<afternoon> <news> <timeOfDay> <humor> <gen> Afternoon, {name}
+<anytime> <travel> <count> <plain> <in> {count} trip ideas ready hain, {name}
+<evening> <food> <timeOfDay> <plain> <in> Good evening, {name}! Din kaisa raha?
+<anytime> <books> <holiday_ugadi> <plain> <in> Wishing you a joyful Ugadi, {name}
+<evening> <fitness> <timeOfDay> <plain> <gen> Hope you had a good day, {name}! Time to stretch it out
+<morning> <news> <timeOfDay> <humor> <in> Namaste, {name}
+<afternoon> <games> <timeOfDay> <humor> <gen> Just one more level, {name}
+<evening> <generic> <timeOfDay> <humor> <in> Good evening, {name}! Samosa or biscuit?
+<night> <generic> <timeOfDay> <humor> <in> Shubh ratri, {name}! Chai ready hai?
+<anytime> <generic> <holiday_gurpurab> <plain> <in> Happy Gurpurab, {name}!
+<night> <generic> <timeOfDay> <plain> <in> Good evening, {name}! Aaj ka din kaisa raha?
+<night> <generic> <timeOfDay> <humor> <in> Shubh ratri, {name}. Sab badhiya?
+<lateNight> <shopping> <timeOfDay> <humor> <gen> Night owl, {name}! Window shopping is free
+<morning> <fitness> <timeOfDay> <humor> <gen> Fresh morning, {name}. Stretch like nobody's watching
+<afternoon> <productivity> <timeOfDay> <humor> <in> Vanakkam, {name}! Ek ek task, step by step
+<night> <news> <timeOfDay> <humor> <in> Namaste, {name}. Aapki khabrein ready hain
+<anytime> <learning> <holiday_holi> <plain> <in> Holi hai! Happy Holi, {name}
+<morning> <shopping> <timeOfDay> <plain> <gen> See what's new, {name}
+<afternoon> <food> <timeOfDay> <humor> <gen> Good afternoon, {name}! Diet starts tomorrow
+<night> <shopping> <timeOfDay> <humor> <gen> Winding down, {name}! Window shopping is free
+<morning> <games> <timeOfDay> <humor> <in> Namaste, {name}. Chalo, khelte hain
+<evening> <travel> <timeOfDay> <plain> <in> Shubh sandhya, {name}!
+<anytime> <fitness> <returning> <plain> <gen> Long time no see, {name}
+<anytime> <games> <birthday> <humor> <gen> Happy birthday, {name}! Age is just a number, mostly
+<anytime> <fitness> <returning> <plain> <gen> Good to see you again, {name}
+<evening> <shopping> <timeOfDay> <humor> <gen> Welcome back this evening, {name}! The day survived. Respect
+<evening> <fitness> <timeOfDay> <humor> <gen> Hey, good evening, {name}! Your couch will survive
+<morning> <music> <timeOfDay> <plain> <gen> Hey, good morning, {name}. Ready for the day?
+<afternoon> <news> <timeOfDay> <humor> <in> Namaskaram, {name}!
+<lateNight> <shopping> <timeOfDay> <plain> <gen> Late night, {name}! Your wishlist is waiting
+<afternoon> <travel> <timeOfDay> <humor> <gen> Hey there, {name}. Your passport is jealous
+<night> <games> <timeOfDay> <plain> <in> Good evening, {name}! Ab thoda aaram
+<night> <music> <timeOfDay> <humor> <in> Good evening, {name}! Dinner ke baad scroll?
+<evening> <games> <timeOfDay> <humor> <gen> Good evening, {name}. Adulting can wait till tomorrow
+<anytime> <travel> <returning> <plain> <in> Aap wapas aaye, {name}. Swagat hai!
+<night> <news> <timeOfDay> <humor> <gen> Winding down, {name}! Doomscroll responsibly
+<morning> <learning> <timeOfDay> <plain> <gen> Rise and shine, {name}. A quick lesson today?
+<anytime> <travel> <streakBroken> <plain> <gen> No worries, {name}. Begin again today
+<night> <generic> <timeOfDay> <humor> <in> Vanakkam, {name}! Tomorrow's problem for tomorrow
+<anytime> <generic> <holiday_independenceDay> <plain> <in> Jai Hind, {name}! Happy Independence Day
+<evening> <generic> <timeOfDay> <humor> <in> Namaskaram, {name}! Chai o'clock
+<afternoon> <music> <timeOfDay> <humor> <gen> Afternoon, {name}. Skip the small talk
+<anytime> <finance> <weather_humid> <plain> <gen> Sticky weather, {name}
+<morning> <productivity> <timeOfDay> <humor> <gen> Good morning, {name}! Procrastination can wait
+<lateNight> <fitness> <timeOfDay> <plain> <gen> Late night, {name}. Sleep matters too
+<anytime> <travel> <weather_fog> <plain> <gen> Fog today, {name}. Drive safe. Pack warm
+<afternoon> <generic> <timeOfDay> <humor> <in> Namaskaram, {name}!
+<evening> <food> <timeOfDay> <humor> <gen> Good evening, {name}. Adulting can wait till tomorrow
+<night> <fitness> <timeOfDay> <humor> <gen> Quiet night, {name}! Leg day is watching
+<morning> <news> <timeOfDay> <plain> <gen> Morning, {name}! Hope you slept well
+<evening> <games> <timeOfDay> <humor> <in> Good evening, {name}. Ek round ho jaye?
+<anytime> <productivity> <holiday_ganeshChaturthi> <plain> <in> Warm Ganesh Chaturthi wishes, {name}. Plan some time off?
+<anytime> <games> <holiday_pongal> <plain> <in> Happy Pongal, {name}. Festive rewards inside
+<anytime> <food> <weather_cold> <humor> <gen> Cold day, {name}. Blankets are heroes
+<morning> <travel> <timeOfDay> <plain> <in> Vanakkam, {name}!
+<night> <games> <timeOfDay> <humor> <gen> Good evening, {name}!
+<anytime> <news> <milestone> <plain> <in> Shabash, {name}! {milestone}
+<night> <music> <timeOfDay> <humor> <in> Hello, {name}! Ek gaana ho jaye?
+<evening> <fitness> <timeOfDay> <plain> <gen> Evening, {name}! Let's wrap up the day
+<anytime> <generic> <day_monday> <plain> <gen> New week, fresh start, {name}. Let's make today count
+<anytime> <fitness> <holiday_dussehra> <plain> <in> Wishing you a joyful Dussehra, {name}. Stay active this season
+<night> <finance> <timeOfDay> <plain> <in> Vanakkam, {name}. Ab thoda aaram
+<anytime> <shopping> <weather_clear> <plain> <in> Sunny day, {name}. Dhoop ka maza lo
+<morning> <music> <timeOfDay> <humor> <in> Vanakkam, {name}! Bollywood or lo-fi?
+<lateNight> <learning> <timeOfDay> <humor> <gen> Hello, night owl, {name}. 3 am thoughts incoming
+<evening> <travel> <timeOfDay> <humor> <in> Namaste, {name}! Chai o'clock
+<evening> <news> <timeOfDay> <plain> <gen> Relax and enjoy, {name}
+<night> <fitness> <timeOfDay> <humor> <gen> Hello, {name}. Your couch will survive
+<evening> <books> <timeOfDay> <plain> <gen> Hope you had a good day, {name}. A new chapter awaits
+<night> <finance> <timeOfDay> <plain> <gen> Winding down, {name}. Here is your overview
+<night> <travel> <timeOfDay> <plain> <in> Hello, {name}! Aaj ka din kaisa raha?
+<evening> <food> <timeOfDay> <humor> <in> Good evening, {name}. Biryani or dosa today?
+<anytime> <travel> <holiday_eid> <plain> <gen> Eid Mubarak, {name}. Plan a festive getaway?
+<lateNight> <games> <timeOfDay> <humor> <in> Burning the midnight oil, {name}! Chalo, khelte hain
+<lateNight> <learning> <timeOfDay> <plain> <gen> Burning the midnight oil, {name}! Let's study a little
+<morning> <books> <timeOfDay> <humor> <gen> Good morning, {name}. Your bed misses you already
+<night> <food> <timeOfDay> <plain> <gen> Late evening, {name}! Hungry yet?
+<evening> <fitness> <timeOfDay> <plain> <in> Ek walk toh banta hai, {name}
+<morning> <learning> <timeOfDay> <humor> <gen> Homework you'll actually enjoy, {name}
+<lateNight> <books> <timeOfDay> <plain> <gen> Late night, {name}! Sleep matters too
+<night> <news> <timeOfDay> <humor> <in> Vanakkam, {name}. Dinner ke baad scroll?
+<anytime> <travel> <holiday_diwali> <plain> <in> Shubh Deepavali, {name}. Plan a festive getaway?
+<evening> <productivity> <timeOfDay> <humor> <in> Namaskaram, {name}! Pakoda weather or not
+<lateNight> <food> <timeOfDay> <humor> <in> Burning the midnight oil, {name}! Chai and snacks?
+<evening> <news> <timeOfDay> <humor> <gen> Good evening, {name}! The day survived. Respect
+<afternoon> <productivity> <timeOfDay> <plain> <gen> Good afternoon, {name}! Time to focus
+<anytime> <fitness> <milestone> <plain> <gen> Congrats on {milestone}, {name}!
+<afternoon> <games> <timeOfDay> <humor> <in> Namaskaram, {name}. Chalo, khelte hain
+<evening> <generic> <timeOfDay> <plain> <in> Good evening, {name}! Chai ready hai?
+<anytime> <generic> <day_monday> <plain> <gen> A new week begins, {name}. Good to see you
+<night> <games> <timeOfDay> <humor> <gen> Quiet night, {name}. Just one more level
+<evening> <learning> <timeOfDay> <plain> <in> Namaste, {name}
+<night> <fitness> <timeOfDay> <plain> <gen> Winding down, {name}. Quiet time for you
+<morning> <music> <timeOfDay> <plain> <in> Namaskaram, {name}. Aapka din shubh ho
+<night> <generic> <timeOfDay> <humor> <gen> Quiet night, {name}
+<evening> <books> <timeOfDay> <humor> <gen> The day survived. Respect, {name}
+<morning> <learning> <timeOfDay> <humor> <gen> Fresh morning, {name}. Brain gym is open
+<night> <news> <timeOfDay> <humor> <in> Chalo, khabrein dekhein, {name}
+<evening> <food> <timeOfDay> <humor> <gen> Hope you had a good day, {name}! Diet starts tomorrow
+<morning> <food> <timeOfDay> <plain> <in> Namaskaram, {name}. Chai and snacks?
+<anytime> <generic> <holiday_navratri> <plain> <in> Navratri greetings, {name}
+<night> <productivity> <timeOfDay> <plain> <in> Good evening, {name}! Dinner ho gaya?
+<afternoon> <generic> <timeOfDay> <humor> <in> Hello, {name}! Chalo, shuru karein
+<lateNight> <productivity> <timeOfDay> <plain> <gen> Hello, night owl, {name}! Sleep matters too
+<lateNight> <shopping> <timeOfDay> <humor> <in> Burning the midnight oil, {name}. Desi finds today
+<anytime> <books> <day_friday> <plain> <gen> Happy Friday, {name}! Where did you leave off?
+<night> <music> <timeOfDay> <humor> <gen> Hello, {name}! Your pillow is calling
+<afternoon> <books> <timeOfDay> <humor> <gen> Hey there, {name}! Snack break counts as a plan
+<morning> <finance> <timeOfDay> <plain> <gen> Hey, good morning, {name}! Let's review your week
+<evening> <learning> <timeOfDay> <plain> <gen> Welcome back this evening, {name}! Time to unwind
+<morning> <learning> <timeOfDay> <plain> <gen> Rise and shine, {name}! Learn something new
+<night> <productivity> <timeOfDay> <humor> <gen> Winding down, {name}! Tomorrow's problems can wait
+<morning> <shopping> <timeOfDay> <plain> <gen> Hey, good morning, {name}
+<evening> <news> <timeOfDay> <humor> <gen> Good evening, {name}
+<evening> <music> <timeOfDay> <humor> <gen> Good evening, {name}!
+<morning> <learning> <timeOfDay> <plain> <gen> Morning, {name}. Learn something new
+<anytime> <books> <weather_snow> <plain> <gen> Snowy day, {name}. Stay warm
+<afternoon> <games> <timeOfDay> <plain> <gen> Hello, {name}. Keep the momentum going
+<afternoon> <learning> <timeOfDay> <humor> <gen> Afternoon, {name}! Neurons, assemble
+<anytime> <productivity> <returning> <plain> <gen> Good to see you again, {name}
+<morning> <finance> <timeOfDay> <plain> <gen> Hey, good morning, {name}! All set for today
+<afternoon> <shopping> <timeOfDay> <humor> <gen> Good afternoon, {name}! Add to cart, think later
+<anytime> <fitness> <holiday_puthandu> <plain> <in> Happy Tamil New Year, {name}. Stay active this season
+<anytime> <shopping> <day_friday> <humor> <gen> TGIF, {name}. Pants optional (at home)
+<morning> <productivity> <timeOfDay> <humor> <gen> Fresh morning, {name}. To-do list, meet your hero
+<evening> <shopping> <timeOfDay> <plain> <in> Good evening, {name}! Festive deals await
+<morning> <shopping> <timeOfDay> <plain> <gen> Good morning, {name}. Ready for the day?
+<afternoon> <fitness> <timeOfDay> <humor> <gen> Afternoon, {name}! Snack break counts as a plan
+<evening> <games> <timeOfDay> <humor> <gen> Good evening, {name}!
+<night> <generic> <timeOfDay> <plain> <gen> Good evening, {name}. Here's what's new today
+<lateNight> <books> <timeOfDay> <plain> <gen> Hello, night owl, {name}! Time for a story
+<morning> <games> <timeOfDay> <plain> <gen> Morning, {name}! Time to level up
+<morning> <news> <timeOfDay> <plain> <in> Good morning, {name}. Aaj ki taaza khabar
+<night> <fitness> <timeOfDay> <humor> <gen> Quiet night, {name}!
+<lateNight> <news> <timeOfDay> <humor> <in> Burning the midnight oil, {name}
+<evening> <productivity> <timeOfDay> <plain> <gen> Good evening, {name}! Let's wrap up the day
+<afternoon> <books> <timeOfDay> <plain> <in> Vanakkam, {name}. Thodi der ka break?
+<anytime> <travel> <holiday_baisakhi> <plain> <in> Warm Baisakhi wishes, {name}. Plan a festive getaway?
+<lateNight> <news> <timeOfDay> <humor> <gen> Late night, {name}! Future you is not impressed
+<evening> <food> <timeOfDay> <humor> <in> Namaskaram, {name}. Chai o'clock
+<evening> <food> <timeOfDay> <humor> <in> Namaskaram, {name}! Biryani or dosa today?
+<night> <music> <timeOfDay> <humor> <gen> Hello, {name}. Tomorrow's problems can wait
+<anytime> <learning> <holiday_newYear> <plain> <gen> Happy New Year, {name}!
+<morning> <books> <timeOfDay> <humor> <in> Good morning, {name}! Filter coffee is calling
+<afternoon> <travel> <timeOfDay> <humor> <in> Namaste, {name}! Chalo, ghoomne chalein
+<afternoon> <fitness> <timeOfDay> <plain> <gen> Hey there, {name}! Time to stretch it out
+<afternoon> <shopping> <timeOfDay> <humor> <in> Vanakkam, {name}! Paani piyo, boss
+<evening> <learning> <timeOfDay> <humor> <in> Vanakkam, {name}! Thoda seekhein?
+<evening> <news> <timeOfDay> <plain> <gen> Good evening, {name}. Your briefing is ready
+<morning> <travel> <timeOfDay> <plain> <gen> Fresh morning, {name}! Time to plan an escape
+<morning> <productivity> <timeOfDay> <plain> <gen> Rise and shine, {name}. Let's get things done
+<morning> <learning> <timeOfDay> <plain> <gen> Morning, {name}! Ready for the day?
+<anytime> <generic> <day_friday> <plain> <gen> Friday, {name}. Finish strong. Ready when you are
+<night> <food> <timeOfDay> <humor> <gen> Late evening, {name}! Pretending to sleep early?
+<lateNight> <productivity> <timeOfDay> <plain> <gen> Still up, {name}. One task at a time
+<anytime> <books> <holiday_navratri> <plain> <in> Warm Navratri wishes, {name}. A festive read, perhaps?
+<night> <shopping> <timeOfDay> <humor> <in> Hello, {name}. Desi finds today
+<afternoon> <finance> <timeOfDay> <plain> <gen> Good afternoon, {name}. Stay on top of things
+<lateNight> <food> <timeOfDay> <plain> <gen> Hello, night owl, {name}! What are you craving?
+<anytime> <travel> <holiday_newYear> <plain> <gen> Happy New Year, {name}. Plan a festive getaway?
+<lateNight> <shopping> <timeOfDay> <humor> <gen> Hello, night owl, {name}! Sleep is just a rumour
+<anytime> <learning> <holiday_rakshaBandhan> <plain> <in> Raksha Bandhan greetings, {name}. Learn something new today?
+<evening> <news> <timeOfDay> <plain> <gen> Hey, good evening, {name}. Catch up on the day
+<morning> <news> <timeOfDay> <humor> <in> Vanakkam, {name}. Aaj ki taaza khabar
+<anytime> <games> <holiday_diwali> <plain> <in> Diwali greetings, {name}
+<lateNight> <fitness> <timeOfDay> <humor> <in> Hello, {name}. Chai at midnight? Respect
+<lateNight> <travel> <timeOfDay> <humor> <in> Hello, {name}! Kahan ghoomne chalein?
+<anytime> <books> <weather_fog> <humor> <in> Dhund mein chai, {name}. Perfect
+<anytime> <food> <holiday_pongal> <plain> <in> Wishing you a joyful Pongal, {name}. Festive treats await
+<lateNight> <books> <timeOfDay> <plain> <gen> Night owl, {name}! Don't forget to rest
+<evening> <learning> <timeOfDay> <humor> <in> Shubh sandhya, {name}. Exam mode or chill mode?
+<evening> <generic> <timeOfDay> <humor> <gen> Evening, {name}. No pressure, just vibes
+<anytime> <finance> <weather_cloudy> <plain> <in> Badal chhaye hain, {name}. Have a good day
+<anytime> <productivity> <holiday_ganeshChaturthi> <plain> <in> Wishing you a joyful Ganesh Chaturthi, {name}
+<anytime> <books> <holiday_holi> <plain> <in> Wishing you a joyful Holi, {name}. A festive read, perhaps?
+<morning> <games> <timeOfDay> <plain> <in> Vanakkam, {name}! Level up karein?
+<morning> <generic> <timeOfDay> <humor> <in> Vanakkam, {name}. Chai first, decisions later
+<anytime> <finance> <holiday_newYear> <plain> <gen> Wishing you a great year ahead, {name}
+<morning> <travel> <timeOfDay> <plain> <in> Namaste, {name}! Kahan ghoomne chalein?
+<morning> <travel> <timeOfDay> <plain> <in> Namaskaram, {name}. Chalo, ghoomne chalein
+<evening> <productivity> <timeOfDay> <humor> <in> Shubh sandhya, {name}. Aaj ka plan ready hai
+<night> <music> <timeOfDay> <humor> <in> Good evening, {name}! Playlist ready hai
+<afternoon> <music> <timeOfDay> <humor> <in> Playlist ready hai, {name}
+<evening> <news> <timeOfDay> <plain> <in> Namaskaram, {name}. Aapki khabrein ready hain
+<morning> <travel> <timeOfDay> <plain> <in> Vanakkam, {name}. Kahan ghoomne chalein?
+<anytime> <productivity> <day_friday> <humor> <gen> Friday, {name}. The finish line is in sight
+<anytime> <travel> <goalReached> <humor> <gen> Travel goal crushed, {name}. Humble brag allowed
+<afternoon> <travel> <timeOfDay> <plain> <in> Namaskaram, {name}. Chalo, ghoomne chalein
+<evening> <generic> <timeOfDay> <plain> <gen> Good evening, {name}. Here's what's new today
+<evening> <books> <timeOfDay> <humor> <gen> Evening, {name}. Dinner or snacks first?
+<morning> <generic> <timeOfDay> <plain> <in> Suprabhat, {name}. Chalo, shuru karein
+<morning> <music> <timeOfDay> <humor> <in> Namaskaram, {name}! Bollywood or lo-fi?
+<morning> <books> <timeOfDay> <humor> <gen> Fresh morning, {name}! Your TBR pile says hi
+<lateNight> <generic> <timeOfDay> <humor> <in> Hello, {name}! Chai ready hai?
+<morning> <finance> <timeOfDay> <plain> <in> Namaste, {name}. Your accounts at a glance
+<morning> <shopping> <timeOfDay> <humor> <in> Suprabhat, {name}!
+<afternoon> <travel> <timeOfDay> <humor> <gen> Good afternoon, {name}. Snack break counts as a plan
+<morning> <games> <timeOfDay> <humor> <in> Suprabhat, {name}
+<morning> <learning> <timeOfDay> <humor> <gen> Fresh morning, {name}. Your bed misses you already
+<anytime> <learning> <weather_storm> <humor> <gen> Thunder is just the sky clearing its throat, {name}
+<afternoon> <music> <timeOfDay> <humor> <in> Vanakkam, {name}!
+<anytime> <productivity> <returning> <plain> <in> Kaafi din baad, {name}! Welcome back
+<evening> <shopping> <timeOfDay> <plain> <in> Vanakkam, {name}! Thoda aaram karein
+<anytime> <fitness> <birthday> <humor> <gen> Happy birthday, {name}! Age is just a number, mostly
+<anytime> <food> <firstVisit> <plain> <gen> Great to have you here, {name}
+<lateNight> <games> <timeOfDay> <humor> <in> Night owl, {name}. Sleep is just a rumour
+<anytime> <generic> <holiday_gurpurab> <plain> <in> Gurpurab greetings, {name}. Enjoy the celebrations
+<morning> <shopping> <timeOfDay> <plain> <gen> Fresh morning, {name}! New arrivals today
+<morning> <learning> <timeOfDay> <humor> <gen> Morning, {name}! Neurons, assemble
+<evening> <books> <timeOfDay> <humor> <gen> Hey, good evening, {name}!
+<afternoon> <fitness> <timeOfDay> <humor> <gen> Good afternoon, {name}. Post-lunch dip incoming
+<lateNight> <shopping> <timeOfDay> <humor> <in> Still awake, {name}!
+<evening> <food> <timeOfDay> <humor> <gen> Welcome back this evening, {name}! Couch mode: unlocked
+<night> <learning> <timeOfDay> <plain> <in> Good evening, {name}. Exam mode or chill mode?
+<night> <books> <timeOfDay> <plain> <gen> Late evening, {name}! Almost bedtime
+<morning> <productivity> <timeOfDay> <plain> <gen> Morning, {name}. Time to focus
+<evening> <productivity> <timeOfDay> <humor> <in> Shubh sandhya, {name}! Samosa or biscuit?
+<afternoon> <games> <timeOfDay> <humor> <in> Namaste, {name}! Level up karein?
+<afternoon> <productivity> <timeOfDay> <humor> <gen> Afternoon, {name}. The afternoon slump says hi
+<afternoon> <travel> <timeOfDay> <humor> <in> Hello, {name}! Lunch coma recovery time
+<afternoon> <productivity> <timeOfDay> <humor> <in> Good afternoon, {name}
+<afternoon> <productivity> <timeOfDay> <humor> <in> Namaskaram, {name}. Chalo, kaam shuru karein
+<morning> <books> <timeOfDay> <humor> <in> Namaste, {name}
+<afternoon> <shopping> <timeOfDay> <plain> <in> Good afternoon, {name}. Din kaisa chal raha hai?
+<afternoon> <travel> <timeOfDay> <humor> <gen> Hope your afternoon is going well, {name}. Your passport is jealous
+<anytime> <finance> <weather_snow> <plain> <gen> Snowy day, {name}. Stay warm
+<anytime> <books> <returning> <plain> <gen> Long time no see, {name}
+<lateNight> <news> <timeOfDay> <plain> <gen> Burning the midnight oil, {name}! Stay informed
+<night> <learning> <timeOfDay> <humor> <in> Vanakkam, {name}. Exam mode or chill mode?
+<lateNight> <music> <timeOfDay> <humor> <gen> Burning the midnight oil, {name}. Skip the small talk
+<anytime> <books> <weather_rain> <humor> <gen> Rain again, {name}? Plans cancelled, snacks approved
+<anytime> <travel> <holiday_ugadi> <plain> <in> Warm Ugadi wishes, {name}
+<evening> <news> <timeOfDay> <humor> <in> Namaskaram, {name}. Pakoda weather or not
+<night> <books> <timeOfDay> <humor> <in> Hello, {name}. Chalo, ek chapter padhein
+<morning> <generic> <timeOfDay> <humor> <gen> Rise and shine, {name}! Brain loading, please wait
+<morning> <fitness> <timeOfDay> <plain> <in> Vanakkam, {name}! Aapka din shubh ho
+<morning> <fitness> <timeOfDay> <plain> <gen> Rise and shine, {name}. Let's start fresh
+<morning> <games> <timeOfDay> <humor> <gen> Morning, {name}! Bosses fear you
+<evening> <games> <timeOfDay> <plain> <gen> Welcome back this evening, {name}!
+<anytime> <learning> <holiday_dussehra> <plain> <in> Wishing you a joyful Dussehra, {name}. Learn something new today?
+<anytime> <games> <weather_fog> <plain> <gen> Foggy out there, {name}. Take care
+<evening> <learning> <timeOfDay> <humor> <in> Shubh sandhya, {name}. Samosa or biscuit?
+<afternoon> <news> <timeOfDay> <plain> <in> Vanakkam, {name}. Din kaisa chal raha hai?
+<afternoon> <finance> <timeOfDay> <plain> <gen> Good afternoon, {name}. Your accounts at a glance
+<night> <food> <timeOfDay> <humor> <in> Vanakkam, {name}. Chai and snacks?
+<morning> <fitness> <timeOfDay> <humor> <gen> Hey, good morning, {name}. Coffee first, then conquer
+<morning> <travel> <timeOfDay> <plain> <in> Good morning, {name}. Aapka din shubh ho
+<lateNight> <music> <timeOfDay> <humor> <in> Still awake, {name}. Sleep is just a rumour
+<morning> <learning> <timeOfDay> <plain> <in> Namaskaram, {name}. Aapka din shubh ho
+<lateNight> <travel> <timeOfDay> <humor> <in> Hello, {name}. Neend aayi kya?
+<morning> <books> <timeOfDay> <plain> <gen> Fresh morning, {name}. A new chapter awaits
+<morning> <news> <timeOfDay> <humor> <gen> Rise and shine, {name}. Your bed misses you already
+<night> <news> <timeOfDay> <plain> <in> Vanakkam, {name}! Chalo, khabrein dekhein
+<lateNight> <news> <timeOfDay> <humor> <gen> Still up, {name}
+<anytime> <travel> <completed> <plain> <gen> "{justCompleted}" done. What next, {name}?
+<morning> <news> <timeOfDay> <plain> <in> Good morning, {name}!
+<morning> <games> <timeOfDay> <plain> <in> Namaskaram, {name}! Naya din, nayi shuruaat
+<anytime> <fitness> <weather_humid> <humor> <gen> Sticky weather, {name}. Hair has given up
+<anytime> <news> <holiday_makarSankranti> <plain> <in> Happy Makar Sankranti, {name}!
+<anytime> <music> <holiday_holi> <plain> <in> Holi greetings, {name}
+<lateNight> <music> <timeOfDay> <humor> <gen> Burning the midnight oil, {name}. Sleep is just a rumour
+<anytime> <productivity> <streak> <humor> <gen> {days}-day streak, {name}. Even we're impressed
+<lateNight> <music> <timeOfDay> <humor> <gen> Burning the midnight oil, {name}. Shower singing, level up
+<night> <productivity> <timeOfDay> <humor> <in> Vanakkam, {name}. Aaj ka plan ready hai
+<afternoon> <learning> <timeOfDay> <plain> <gen> Good afternoon, {name}! Ready to learn something new?
+<morning> <fitness> <timeOfDay> <plain> <gen> Fresh morning, {name}. Let's get a workout in
+<night> <learning> <timeOfDay> <plain> <gen> Quiet night, {name}! Your next lesson is ready
+<afternoon> <news> <timeOfDay> <plain> <gen> Your headlines are ready, {name}
+<night> <books> <timeOfDay> <humor> <gen> Hello, {name}
+<afternoon> <productivity> <timeOfDay> <humor> <gen> Hello, {name}! The afternoon slump says hi
+<night> <food> <timeOfDay> <plain> <in> Shubh ratri, {name}! Chai and snacks?
+<anytime> <music> <count> <plain> <gen> {name}, you have {count} new releases
+<anytime> <learning> <count> <humor> <gen> Plot twist: {count} lessons waiting, {name}
+<afternoon> <music> <timeOfDay> <plain> <in> Hello, {name}! Bollywood or lo-fi?
+<afternoon> <news> <timeOfDay> <humor> <gen> Hey there, {name}. The afternoon slump says hi
+<lateNight> <productivity> <timeOfDay> <humor> <in> Burning the midnight oil, {name}. Neend aayi kya?
+<afternoon> <fitness> <timeOfDay> <humor> <gen> Hey there, {name}. Snack break counts as a plan
+<anytime> <news> <weather_hot> <plain> <gen> Hot day, {name}. Stay cool. Stay safe in the heat
+<evening> <music> <timeOfDay> <humor> <gen> Welcome back this evening, {name}! Your neighbours are ready
+<afternoon> <productivity> <timeOfDay> <humor> <gen> Hey there, {name}. To-do list, meet your hero
+<lateNight> <learning> <timeOfDay> <humor> <in> Night owl, {name}. Ek lesson ho jaye?
+<anytime> <shopping> <weather_rain> <humor> <in> Barish aur chai, {name}. Perfect combo
+<morning> <fitness> <timeOfDay> <plain> <gen> Good morning, {name}! Ready to move?
+<afternoon> <generic> <timeOfDay> <plain> <gen> Here's what's new today, {name}
+<lateNight> <food> <timeOfDay> <plain> <gen> Night owl, {name}. One more, then rest
+<lateNight> <food> <timeOfDay> <humor> <gen> Late night, {name}. Snack o'clock
+<afternoon> <news> <timeOfDay> <humor> <in> Hello, {name}! Chalo, khabrein dekhein
+<afternoon> <games> <timeOfDay> <plain> <gen> Hey there, {name}. Rewards are waiting
+<lateNight> <learning> <timeOfDay> <humor> <in> Hello, {name}. Exam mode or chill mode?
+<morning> <learning> <timeOfDay> <humor> <in> Suprabhat, {name}!
+<morning> <finance> <timeOfDay> <plain> <gen> Hey, good morning, {name}. Hope you slept well
+<lateNight> <music> <timeOfDay> <plain> <gen> Night owl, {name}! What are we playing?
+<lateNight> <shopping> <timeOfDay> <plain> <gen> Burning the midnight oil, {name}. Sleep matters too
+<evening> <generic> <timeOfDay> <plain> <in> Namaste, {name}! Sab badhiya?
+<anytime> <news> <holiday_makarSankranti> <plain> <in> Makar Sankranti greetings, {name}
+<morning> <generic> <timeOfDay> <humor> <gen> Good morning, {name}! No pressure, just vibes
+<anytime> <finance> <holiday_pongal> <plain> <in> Happy Pongal, {name}!
+<anytime> <productivity> <holiday_diwali> <plain> <in> Diwali greetings, {name}. Plan some time off?
+<anytime> <news> <weather_fog> <humor> <gen> Fog outside, {name}. Mystery novel weather
+<night> <books> <timeOfDay> <plain> <in> Hello, {name}! Aaj ka din kaisa raha?
+<night> <music> <timeOfDay> <plain> <gen> Hello, {name}! Your playlist is ready
+<night> <learning> <timeOfDay> <humor> <gen> Your pillow is calling, {name}
+<morning> <productivity> <timeOfDay> <plain> <in> Vanakkam, {name}! Chai ready hai?
+<anytime> <food> <weather_snow> <plain> <gen> Snow outside, {name}. Warm food, anyone?
+<morning> <games> <timeOfDay> <plain> <gen> Hey, good morning, {name}. Let's play
+<night> <news> <timeOfDay> <humor> <gen> Late evening, {name}! Tomorrow's problems can wait
+<anytime> <fitness> <holiday_puthandu> <plain> <in> Happy Tamil New Year, {name}!
+<lateNight> <news> <timeOfDay> <humor> <gen> Burning the midnight oil, {name}! 3 am thoughts incoming
+<afternoon> <news> <timeOfDay> <humor> <in> Namaste, {name}!
+<evening> <travel> <timeOfDay> <humor> <gen> Hope you had a good day, {name}! Wanderlust levelled up
+<evening> <travel> <timeOfDay> <plain> <gen> Good evening, {name}! Where to next?
+<lateNight> <games> <timeOfDay> <humor> <in> Still awake, {name}. Exam week or just vibes?
+<evening> <games> <timeOfDay> <humor> <gen> Hope you had a good day, {name}! Snacks, check. Game, check
+<lateNight> <fitness> <timeOfDay> <humor> <gen> Late night, {name}! Your couch will survive
+<lateNight> <news> <timeOfDay> <plain> <gen> Hello, night owl, {name}. Sleep matters too
+<afternoon> <finance> <timeOfDay> <plain> <gen> Good afternoon, {name}. Hope your day is going well
+<anytime> <learning> <weather_humid> <humor> <gen> Humid, {name}. Even the air is sweating
+<evening> <travel> <timeOfDay> <plain> <gen> Welcome back this evening, {name}! Explore new places
+<night> <food> <timeOfDay> <humor> <gen> Winding down, {name}! Pretending to sleep early?
+<lateNight> <travel> <timeOfDay> <plain> <in> Late night, {name}. Thoda aaram bhi zaroori hai
+<night> <fitness> <timeOfDay> <humor> <in> Shubh ratri, {name}. Mummy would say: go to sleep
+<afternoon> <books> <timeOfDay> <plain> <gen> Good afternoon, {name}. Find your next read
+<anytime> <shopping> <weather_cold> <plain> <gen> Cold outside, {name}. Bundle up
+<anytime> <learning> <weather_snow> <humor> <in> Snow aur chai, {name}. Perfect
+<lateNight> <fitness> <timeOfDay> <humor> <gen> Night owl, {name}! Sleep is just a rumour
+<night> <learning> <timeOfDay> <plain> <gen> Hello, {name}! Keep building your skills
+<evening> <news> <timeOfDay> <plain> <gen> Welcome back this evening, {name}! Your headlines are ready
+<evening> <music> <timeOfDay> <plain> <gen> Evening, {name}. Let's wrap up the day
+<night> <finance> <timeOfDay> <plain> <gen> Late evening, {name}. Almost bedtime
+<anytime> <food> <count> <plain> <in> {name}, aapke {count} new offers hain
+<morning> <shopping> <timeOfDay> <plain> <gen> Fresh morning, {name}. See what's new
+<evening> <food> <timeOfDay> <plain> <gen> Good evening, {name}! Time to eat well
+<evening> <music> <timeOfDay> <plain> <in> Vanakkam, {name}. Thoda aaram karein
+<evening> <learning> <timeOfDay> <humor> <gen> Hey, good evening, {name}. Homework you'll actually enjoy
+<afternoon> <shopping> <timeOfDay> <plain> <in> Hello, {name}! Thodi der ka break?
+<morning> <games> <timeOfDay> <plain> <gen> Fresh morning, {name}
+<night> <news> <timeOfDay> <humor> <gen> Quiet night, {name}. Breaking: you're informed
+<evening> <music> <timeOfDay> <humor> <in> Namaskaram, {name}! Playlist ready hai
+<anytime> <music> <weather_fog> <plain> <in> Dhund hai bahar, {name}. Take care. Warm up with music
+<afternoon> <books> <timeOfDay> <plain> <gen> Afternoon, {name}. Where did you leave off?
+<night> <music> <timeOfDay> <plain> <in> Shubh ratri, {name}! Bollywood or lo-fi?
+<lateNight> <music> <timeOfDay> <plain> <gen> Night owl, {name}. What are we playing?
+<afternoon> <generic> <timeOfDay> <humor> <gen> Hey there, {name}. I saved your seat
+<lateNight> <books> <timeOfDay> <humor> <in> Night owl, {name}! Neend aayi kya?
+<evening> <travel> <timeOfDay> <plain> <gen> Hey, good evening, {name}. Time to plan an escape
+<night> <food> <timeOfDay> <plain> <in> Hello, {name}. Ab thoda aaram
+<night> <learning> <timeOfDay> <plain> <in> Vanakkam, {name}. Aaj ka din kaisa raha?
+<afternoon> <books> <timeOfDay> <humor> <gen> Afternoon, {name}. Snack break counts as a plan
+<evening> <food> <timeOfDay> <plain> <gen> Good evening, {name}!
+<lateNight> <food> <timeOfDay> <humor> <gen> Hello, night owl, {name}! Future you is not impressed
+<lateNight> <generic> <timeOfDay> <humor> <gen> Snacks not included, {name}
+<evening> <food> <timeOfDay> <humor> <gen> Hey, good evening, {name}. Calories don't count here
+<morning> <generic> <timeOfDay> <plain> <in> Namaskaram, {name}! Sab badhiya?
+<night> <fitness> <timeOfDay> <plain> <gen> Winding down, {name}
+<anytime> <books> <holiday_newYear> <plain> <gen> Cheers to a new year, {name}. A festive read, perhaps?
+<anytime> <games> <returning> <humor> <gen> Missed you, {name}. Even the app noticed
+<morning> <travel> <timeOfDay> <humor> <in> Namaskaram, {name}! Chai first, decisions later
+<evening> <games> <timeOfDay> <plain> <gen> Hey, good evening, {name}. Relax and enjoy
+<lateNight> <books> <timeOfDay> <humor> <in> Still awake, {name}! Ek kitaab ho jaye?
+<morning> <finance> <timeOfDay> <plain> <in> Vanakkam, {name}! Your rupees, at a glance
+<afternoon> <music> <timeOfDay> <humor> <gen> Hello, {name}. Your neighbours are ready
+<evening> <games> <timeOfDay> <humor> <in> Good evening, {name}. Pakoda weather or not
+<lateNight> <shopping> <timeOfDay> <humor> <in> Late night, {name}! Chai at midnight? Respect
+<lateNight> <music> <timeOfDay> <humor> <gen> Late night, {name}! Sleep is just a rumour
+<morning> <food> <timeOfDay> <humor> <in> Namaste, {name}!
+<evening> <fitness> <timeOfDay> <plain> <in> Namaskaram, {name}!
+<lateNight> <learning> <timeOfDay> <plain> <in> Still awake, {name}. Neend nahi aa rahi?
+<lateNight> <games> <timeOfDay> <plain> <gen> Burning the midnight oil, {name}! Rewards are waiting
+<night> <generic> <timeOfDay> <plain> <in> Shubh ratri, {name}! Chalo, shuru karein
+<anytime> <productivity> <holiday_onam> <plain> <in> Warm Onam wishes, {name}
+<night> <learning> <timeOfDay> <plain> <gen> Late evening, {name}!
+<morning> <music> <timeOfDay> <humor> <gen> Headphones on, world off, {name}
+<night> <productivity> <timeOfDay> <plain> <gen> Late evening, {name}! Relax for a bit
+<night> <finance> <timeOfDay> <plain> <in> Vanakkam, {name}. Dinner ho gaya?
+<lateNight> <news> <timeOfDay> <humor> <in> Night owl, {name}! Chai at midnight? Respect
+<night> <games> <timeOfDay> <humor> <gen> Winding down, {name}. Snacks, check. Game, check
+<evening> <generic> <timeOfDay> <plain> <in> Vanakkam, {name}!
+<night> <games> <timeOfDay> <plain> <in> Namaste, {name}. Ab thoda aaram
+<evening> <fitness> <timeOfDay> <plain> <in> Namaskaram, {name}! Din kaisa raha?
+<morning> <shopping> <timeOfDay> <plain> <gen> Rise and shine, {name}. Hope you slept well
+<lateNight> <learning> <timeOfDay> <humor> <gen> Still up, {name}! Homework you'll actually enjoy
+<evening> <learning> <timeOfDay> <humor> <gen> Good evening, {name}!
+<anytime> <games> <streak> <humor> <in> {days}-day streak, {name}. Sharma ji ka beta jealous hai
+<lateNight> <books> <timeOfDay> <plain> <gen> Burning the midnight oil, {name}. Don't forget to rest
+<lateNight> <games> <timeOfDay> <plain> <gen> Still up, {name}. Let's play
+<anytime> <fitness> <day_monday> <plain> <in> Happy Monday, {name}. Chai ready?
+<morning> <news> <timeOfDay> <humor> <gen> Morning, {name}! Coffee first, then conquer
+<afternoon> <games> <timeOfDay> <plain> <in> Hello, {name}! Chalo, khelte hain
+<anytime> <learning> <holiday_makarSankranti> <plain> <in> Wishing you a joyful Makar Sankranti, {name}
+<anytime> <food> <holiday_onam> <plain> <in> Happy Onam, {name}. Enjoy the festive feast
+<night> <news> <timeOfDay> <humor> <in> Shubh ratri, {name}. Mummy would say: go to sleep
+<afternoon> <food> <timeOfDay> <plain> <in> Namaskaram, {name}. Kya khayenge aaj?
+<evening> <music> <timeOfDay> <humor> <in> Namaste, {name}! Traffic survived. Hero
+<afternoon> <music> <timeOfDay> <humor> <gen> Good afternoon, {name}! Snack break counts as a plan
+<anytime> <food> <holiday_durgaPuja> <plain> <in> Warm Durga Puja wishes, {name}. Festive treats await
+<evening> <learning> <timeOfDay> <plain> <gen> Hope you had a good day, {name}
+<afternoon> <shopping> <timeOfDay> <plain> <gen> Afternoon, {name}! Time for a quick break?
+<evening> <music> <timeOfDay> <humor> <in> Shubh sandhya, {name}. Samosa or biscuit?
+<lateNight> <news> <timeOfDay> <humor> <in> Still awake, {name}. Aaj ki taaza khabar
+<anytime> <games> <holiday_durgaPuja> <plain> <in> Wishing you a joyful Durga Puja, {name}. Festive rewards inside
+<lateNight> <shopping> <timeOfDay> <plain> <in> Night owl, {name}! Festive deals await
+<afternoon> <music> <timeOfDay> <plain> <gen> Hey there, {name}! Press play on your day
+<evening> <generic> <timeOfDay> <plain> <gen> Hey, good evening, {name}! Welcome back
+<anytime> <finance> <firstVisit> <plain> <gen> Welcome to {appName}, {name}!
+<night> <books> <timeOfDay> <humor> <gen> Quiet night, {name}
+<anytime> <music> <goalReached> <plain> <in> Shabash, {name}! listening goal complete
+<morning> <games> <timeOfDay> <humor> <in> Good morning, {name}!
+<night> <productivity> <timeOfDay> <plain> <gen> Winding down, {name}! Your tasks are ready
+<afternoon> <generic> <timeOfDay> <humor> <gen> Hello, {name}!
+<night> <learning> <timeOfDay> <plain> <gen> Good evening, {name}! A quick lesson today?
+<anytime> <learning> <count> <humor> <in> {count} lessons waiting, {name}. Chai ke saath dekhein?
+<lateNight> <productivity> <timeOfDay> <humor> <in> Still awake, {name}! Chai at midnight? Respect
+<night> <travel> <timeOfDay> <plain> <in> Vanakkam, {name}. Kahan ghoomne chalein?
+<lateNight> <news> <timeOfDay> <humor> <gen> Breaking: you're informed, {name}
+<night> <productivity> <timeOfDay> <plain> <gen> Hello, {name}! Almost bedtime
+<afternoon> <news> <timeOfDay> <humor> <in> Hello, {name}. Lunch coma recovery time
+<anytime> <productivity> <weather_storm> <humor> <in> Toofan hai, {name}. Chai and blankets
+<evening> <finance> <timeOfDay> <plain> <in> Vanakkam, {name}. Din kaisa raha?
+<anytime> <food> <holiday_navratri> <plain> <in> Navratri greetings, {name}. Festive treats await
+<afternoon> <news> <timeOfDay> <humor> <gen> Hey there, {name}! Doomscroll responsibly
+<lateNight> <books> <timeOfDay> <plain> <gen> Burning the midnight oil, {name}. Sleep matters too
+<morning> <news> <timeOfDay> <plain> <in> Good morning, {name}! Chai ready hai?
+<evening> <games> <timeOfDay> <humor> <gen> Hey, good evening, {name}. Just one more level
+<lateNight> <learning> <timeOfDay> <humor> <in> Burning the midnight oil, {name}
+<morning> <productivity> <timeOfDay> <plain> <gen> Rise and shine, {name}. One task at a time
+<evening> <learning> <timeOfDay> <humor> <gen> Evening, {name}! Adulting can wait till tomorrow
+<afternoon> <travel> <timeOfDay> <plain> <gen> Afternoon, {name}! Adventure is calling
+<anytime> <shopping> <holiday_onam> <plain> <in> Happy Onam, {name}. Festive deals inside
+<anytime> <generic> <weather_rain> <plain> <gen> Grab an umbrella, {name}. Stay dry
+<anytime> <productivity> <goalReached> <humor> <gen> Goal done, {name}. Treat yourself, responsibly
+<night> <books> <timeOfDay> <plain> <gen> Winding down, {name}! Time to wind down
+<afternoon> <finance> <timeOfDay> <plain> <in> Good afternoon, {name}. Din kaisa chal raha hai?
+<lateNight> <shopping> <timeOfDay> <humor> <gen> Still up, {name}. Add to cart, think later
+<lateNight> <travel> <timeOfDay> <plain> <in> Still awake, {name}. Thoda aaram bhi zaroori hai
+<evening> <learning> <timeOfDay> <plain> <in> Good evening, {name}. Din kaisa raha?
+<anytime> <productivity> <firstVisit> <plain> <in> Swagat hai, {name}!
+<afternoon> <travel> <timeOfDay> <plain> <in> Hello, {name}. Chalo, ghoomne chalein
+<morning> <books> <timeOfDay> <humor> <gen> Morning, {name}! Your bed misses you already
+<afternoon> <music> <timeOfDay> <humor> <in> Good afternoon, {name}. Paani piyo, boss
+<anytime> <fitness> <firstVisit> <humor> <in> Welcome, {name}! Chai on us (virtually)
+<lateNight> <food> <timeOfDay> <humor> <in> Hello, {name}. Chai at midnight? Respect
+<afternoon> <food> <timeOfDay> <plain> <in> Namaskaram, {name}! Biryani or dosa today?
+<lateNight> <generic> <timeOfDay> <plain> <in> So jaiye, kal milte hain, {name}
+<anytime> <learning> <weather_clear> <plain> <gen> Lovely weather today, {name}. Study by the window?
+<night> <learning> <timeOfDay> <humor> <in> Hello, {name}! Ek lesson ho jaye?
+<evening> <productivity> <timeOfDay> <humor> <in> Vanakkam, {name}! Chalo, kaam shuru karein
+<afternoon> <games> <timeOfDay> <humor> <gen> Hey there, {name}! Controller ready
+<anytime> <fitness> <holiday_baisakhi> <plain> <in> Warm Baisakhi wishes, {name}. Stay active this season
+<anytime> <books> <streakBroken> <plain> <gen> Welcome back, {name}. Day one starts now
+<evening> <productivity> <timeOfDay> <plain> <gen> Your tasks are ready, {name}
+<anytime> <music> <goalReached> <plain> <gen> You hit your listening goal, {name}. Great job
+<morning> <shopping> <timeOfDay> <plain> <in> Suprabhat, {name}. Festive deals await
+<lateNight> <finance> <timeOfDay> <plain> <gen> Hello, night owl, {name}
+<evening> <music> <timeOfDay> <plain> <in> Vanakkam, {name}. Playlist ready hai
+<afternoon> <learning> <timeOfDay> <humor> <gen> Hey there, {name}! Homework you'll actually enjoy
+<morning> <learning> <timeOfDay> <humor> <in> Namaskaram, {name}! Chai first, decisions later
+<afternoon> <news> <timeOfDay> <plain> <gen> Hey there, {name}. Here are today's top stories
+<night> <learning> <timeOfDay> <plain> <gen> Winding down, {name}. Ready to learn something new?
+<lateNight> <learning> <timeOfDay> <plain> <in> Burning the midnight oil, {name}! Exam mode or chill mode?
+<morning> <food> <timeOfDay> <humor> <in> Good morning, {name}. Traffic can wait
+<lateNight> <travel> <timeOfDay> <humor> <in> Night owl, {name}! Chai at midnight? Respect
+<anytime> <music> <holiday_ugadi> <plain> <in> Wishing you a joyful Ugadi, {name}. Your festive playlist is ready
+<morning> <food> <timeOfDay> <humor> <gen> Fresh morning, {name}! Brain loading, please wait
+<afternoon> <books> <timeOfDay> <humor> <gen> Hey there, {name}! Books don't read themselves
+<evening> <food> <timeOfDay> <plain> <gen> Evening, {name}! Hungry yet?
+<morning> <travel> <timeOfDay> <humor> <gen> Hey, good morning, {name}
+<anytime> <news> <weather_cold> <plain> <in> Thand hai, {name}. Stay warm
+<afternoon> <books> <timeOfDay> <plain> <gen> Afternoon, {name}. Time for a story
+<afternoon> <shopping> <timeOfDay> <plain> <gen> Hope your afternoon is going well, {name}. Time for a quick break?
+<morning> <fitness> <timeOfDay> <plain> <gen> Fresh morning, {name}! Let's get a workout in
+<afternoon> <shopping> <timeOfDay> <plain> <gen> Hello, {name}. Halfway there
+<night> <shopping> <timeOfDay> <plain> <gen> Winding down, {name}. Fresh deals are in
+<anytime> <games> <birthday> <plain> <gen> Many happy returns, {name}!
+<morning> <books> <timeOfDay> <plain> <in> Suprabhat, {name}! Ek kitaab ho jaye?
+<evening> <books> <timeOfDay> <humor> <in> Vanakkam, {name}. Samosa or biscuit?
+<night> <games> <timeOfDay> <humor> <gen> Winding down, {name}! Pretending to sleep early?
+<evening> <learning> <timeOfDay> <humor> <gen> Hope you had a good day, {name}! Dinner or snacks first?
+<anytime> <shopping> <holiday_ganeshChaturthi> <plain> <in> Warm Ganesh Chaturthi wishes, {name}. Festive deals inside
+<anytime> <learning> <day_friday> <plain> <gen> Happy Friday, {name}! Learn something new
+<night> <food> <timeOfDay> <plain> <gen> Hello, {name}. Let's find a meal
+<morning> <games> <timeOfDay> <humor> <gen> Good morning, {name}. Just one more level
+<afternoon> <travel> <timeOfDay> <plain> <gen> Good afternoon, {name}. Time to plan an escape
+<night> <learning> <timeOfDay> <plain> <gen> Hello, {name}! Your next lesson is ready
+<evening> <shopping> <timeOfDay> <humor> <in> Namaskaram, {name}! Chai o'clock
+<anytime> <games> <streakBroken> <humor> <gen> Oops, the streak slept in. Let's restart, {name}
+<morning> <books> <timeOfDay> <humor> <in> Vanakkam, {name}! Filter coffee is calling
+<night> <books> <timeOfDay> <humor> <gen> Hello, {name}. Just one more page, right?
+<anytime> <learning> <holiday_navratri> <plain> <in> Happy Navratri, {name}!
+<afternoon> <productivity> <timeOfDay> <plain> <in> Good afternoon, {name}! Din kaisa chal raha hai?
+<lateNight> <productivity> <timeOfDay> <humor> <in> Night owl, {name}! Exam week or just vibes?
+<lateNight> <learning> <timeOfDay> <humor> <in> Burning the midnight oil, {name}. Exam week or just vibes?
+<anytime> <productivity> <day_monday> <plain> <gen> New week, fresh start, {name}. Let's get things done
+<afternoon> <food> <timeOfDay> <plain> <in> Good afternoon, {name}! Chai and snacks?
+<morning> <shopping> <timeOfDay> <plain> <gen> Rise and shine, {name}. Your wishlist is waiting
+<morning> <learning> <timeOfDay> <plain> <gen> Fresh morning, {name}
+<morning> <generic> <timeOfDay> <plain> <gen> Morning, {name}. Welcome back
+<evening> <books> <timeOfDay> <humor> <in> Vanakkam, {name}! Chai o'clock
+<anytime> <books> <holiday_independenceDay> <plain> <in> Happy Independence Day, {name}!
+<afternoon> <games> <timeOfDay> <humor> <gen> Hope your afternoon is going well, {name}. The afternoon slump says hi
+<anytime> <food> <day_weekend> <plain> <gen> Enjoy your weekend, {name}. Good food awaits
+<afternoon> <fitness> <timeOfDay> <humor> <in> Namaskaram, {name}! Thoda yoga ho jaye?
+<morning> <news> <timeOfDay> <humor> <gen> Morning, {name}! Doomscroll responsibly
+<evening> <learning> <timeOfDay> <humor> <in> Namaste, {name}! Ek lesson ho jaye?
+<anytime> <books> <weather_cloudy> <plain> <in> Badal chhaye hain, {name}
+<morning> <productivity> <timeOfDay> <humor> <gen> Hey, good morning, {name}. Brain loading, please wait
+<anytime> <food> <milestone> <plain> <gen> Congrats on {milestone}, {name}!
+<lateNight> <food> <timeOfDay> <plain> <in> Hello, {name}. Neend nahi aa rahi?
+<evening> <productivity> <timeOfDay> <plain> <gen> Hey, good evening, {name}
+<morning> <shopping> <timeOfDay> <humor> <in> Namaste, {name}! Traffic can wait
+<anytime> <games> <birthday> <plain> <gen> Happy birthday, {name}. Have a great day
+<night> <finance> <timeOfDay> <plain> <in> Namaste, {name}! Here is your summary
+<night> <travel> <timeOfDay> <humor> <in> Good evening, {name}! Dinner ke baad scroll?
+<night> <finance> <timeOfDay> <plain> <gen> Hello, {name}. Time to wind down
+<night> <fitness> <timeOfDay> <plain> <gen> Hello, {name}. Quiet time for you
+<lateNight> <fitness> <timeOfDay> <plain> <gen> Late night, {name}! Let's get a workout in
+<lateNight> <food> <timeOfDay> <plain> <gen> Late night, {name}! Sleep matters too
+<anytime> <travel> <completed> <plain> <in> Wah, {name}! "{justCompleted}" done
+<night> <travel> <timeOfDay> <plain> <in> Vanakkam, {name}. Chalo, ghoomne chalein
+<morning> <games> <timeOfDay> <plain> <in> Namaskaram, {name}. Aapka din shubh ho
+<afternoon> <fitness> <timeOfDay> <plain> <in> Good afternoon, {name}. Chalo, thoda move karein
+<lateNight> <food> <timeOfDay> <plain> <gen> Burning the midnight oil, {name}! Explore tasty options
+<evening> <news> <timeOfDay> <plain> <gen> Welcome back this evening, {name}. Catch up on the day
+<evening> <shopping> <timeOfDay> <humor> <gen> Add to cart, think later, {name}
+<afternoon> <books> <timeOfDay> <humor> <gen> Hey there, {name}. Post-lunch dip incoming
+<evening> <finance> <timeOfDay> <plain> <in> Good evening, {name}! Your accounts at a glance
+<anytime> <games> <holiday_newYear> <plain> <gen> Happy New Year, {name}!
+<anytime> <food> <streakBroken> <plain> <gen> Let's start a new streak, {name}
+<morning> <learning> <timeOfDay> <plain> <gen> Good morning, {name}. Make today count
+<afternoon> <news> <timeOfDay> <humor> <gen> Hello, {name}! Snack break counts as a plan
+<morning> <fitness> <timeOfDay> <plain> <gen> Good morning, {name}! Your goals are waiting
+<night> <fitness> <timeOfDay> <plain> <gen> Quiet night, {name}! Relax for a bit
+<afternoon> <productivity> <timeOfDay> <humor> <in> Post-biryani nap loading, {name}
+<night> <shopping> <timeOfDay> <plain> <gen> Good evening, {name}! Quiet time for you
+<anytime> <books> <holiday_durgaPuja> <plain> <in> Durga Puja greetings, {name}. A festive read, perhaps?
+<afternoon> <generic> <timeOfDay> <humor> <gen> Good afternoon, {name}. Snacks not included
+<afternoon> <finance> <timeOfDay> <plain> <gen> Hope your afternoon is going well, {name}. Let's review your week
+<anytime> <learning> <birthday> <humor> <gen> Another year wiser, {name}. Happy birthday!
+<anytime> <food> <day_weekend> <plain> <gen> Happy weekend, {name}. What are you craving?
+<morning> <books> <timeOfDay> <humor> <in> Suprabhat, {name}! Traffic can wait
+<evening> <generic> <timeOfDay> <humor> <gen> Welcome back this evening, {name}! Let's pretend we're productive
+<afternoon> <travel> <timeOfDay> <plain> <gen> Hello, {name}! Your next trip awaits
+<anytime> <fitness> <day_friday> <plain> <gen> Friday, {name}. Finish strong. Let's get moving
+<evening> <books> <timeOfDay> <humor> <gen> Hey, good evening, {name}
+<night> <learning> <timeOfDay> <plain> <in> Namaste, {name}! Exam mode or chill mode?
+<anytime> <books> <weather_cloudy> <plain> <in> Badal chhaye hain, {name}. Read by a window?
+<afternoon> <news> <timeOfDay> <plain> <gen> Hope your day is going well, {name}
+<anytime> <travel> <day_monday> <plain> <gen> Happy Monday, {name}. You've got this. Your next trip awaits
+<morning> <food> <timeOfDay> <plain> <gen> Good morning, {name}. Time to eat well
+<morning> <food> <timeOfDay> <humor> <in> Vanakkam, {name}. Kya khayenge aaj?
+<evening> <food> <timeOfDay> <humor> <gen> Welcome back this evening, {name}! Adulting can wait till tomorrow
+<morning> <music> <timeOfDay> <humor> <in> Namaste, {name}! Playlist ready hai
+<morning> <food> <timeOfDay> <humor> <gen> Morning, {name}. Snack o'clock
+<lateNight> <books> <timeOfDay> <humor> <in> Hello, {name}. Neend aayi kya?
+<night> <games> <timeOfDay> <humor> <in> Shubh ratri, {name}! Pretending you'll sleep early?
+<night> <fitness> <timeOfDay> <plain> <gen> Late evening, {name}. Quiet time for you
+<morning> <productivity> <timeOfDay> <humor> <gen> Hey, good morning, {name}. Your bed misses you already
+<afternoon> <travel> <timeOfDay> <plain> <gen> Hope your afternoon is going well, {name}. Time for a quick break?
+<night> <books> <timeOfDay> <plain> <in> Good evening, {name}!
+<lateNight> <shopping> <timeOfDay> <plain> <in> Still awake, {name}! Thoda aaram bhi zaroori hai
+<lateNight> <news> <timeOfDay> <humor> <gen> Burning the midnight oil, {name}. 3 am thoughts incoming
+<lateNight> <music> <timeOfDay> <plain> <gen> Burning the midnight oil, {name}. Your playlist is ready
+<lateNight> <food> <timeOfDay> <humor> <in> Hello, {name}. Biryani or dosa today?
+<afternoon> <music> <timeOfDay> <humor> <gen> Good afternoon, {name}! Shower singing, level up
+<anytime> <news> <weather_humid> <plain> <gen> Muggy out there, {name}. Drink water
+<morning> <games> <timeOfDay> <plain> <in> Namaste, {name}! Chalo, khelte hain
+<anytime> <shopping> <streakBroken> <humor> <gen> Oops, the streak slept in. Let's restart, {name}
+<afternoon> <travel> <timeOfDay> <plain> <gen> Good afternoon, {name}! Keep the momentum going
+<night> <games> <timeOfDay> <plain> <gen> Late evening, {name}
+<anytime> <games> <day_weekend> <humor> <gen> Happy weekend, {name}. The couch is calling
+<morning> <learning> <timeOfDay> <humor> <gen> Rise and shine, {name}. Smart is the new cool
+<morning> <learning> <timeOfDay> <humor> <gen> Good morning, {name}. Brain gym is open
+<evening> <music> <timeOfDay> <plain> <gen> Hope you had a good day, {name}. Time for some music
+<lateNight> <fitness> <timeOfDay> <plain> <in> Late night, {name}! Thoda yoga ho jaye?
+<morning> <learning> <timeOfDay> <humor> <in> Namaste, {name}. Traffic can wait
+<anytime> <fitness> <returning> <humor> <gen> Missed you, {name}. Even the app noticed
+<night> <fitness> <timeOfDay> <plain> <in> Hello, {name}! Aaj ka din kaisa raha?
+<night> <finance> <timeOfDay> <plain> <gen> Late evening, {name}. All set for today
+<morning> <food> <timeOfDay> <plain> <gen> Hey, good morning, {name}! What are you craving?
+<morning> <travel> <timeOfDay> <humor> <gen> Hey, good morning, {name}. Pack light, dream big
+<anytime> <news> <holiday_dussehra> <plain> <in> Dussehra greetings, {name}
+<afternoon> <generic> <timeOfDay> <humor> <in> Namaste, {name}! Sab badhiya?
+<morning> <books> <timeOfDay> <plain> <gen> Good morning, {name}! Make today count
+<night> <fitness> <timeOfDay> <plain> <in> Good evening, {name}! Aaj ka din kaisa raha?
+<afternoon> <productivity> <timeOfDay> <plain> <gen> Hope your afternoon is going well, {name}. Time to focus
+<anytime> <games> <holiday_onam> <plain> <in> Warm Onam wishes, {name}. Festive rewards inside
+<anytime> <music> <holiday_eid> <plain> <gen> Wishing you a blessed Eid, {name}. Your festive playlist is ready
+<night> <music> <timeOfDay> <humor> <in> Good evening, {name}! Bollywood or lo-fi?
+<night> <travel> <timeOfDay> <plain> <gen> Winding down, {name}! Explore new places
+<lateNight> <fitness> <timeOfDay> <plain> <in> Late night, {name}. Thoda aaram bhi zaroori hai
+<anytime> <finance> <weather_storm> <plain> <in> Toofan aa raha hai, {name}. Stay safe
+<afternoon> <music> <timeOfDay> <humor> <in> Vanakkam, {name}
+<night> <music> <timeOfDay> <humor> <gen> Quiet night, {name}!
+<night> <news> <timeOfDay> <plain> <in> Shubh ratri, {name}. Aapki khabrein ready hain
+<night> <learning> <timeOfDay> <humor> <in> Vanakkam, {name}! Exam mode or chill mode?
+<anytime> <books> <holiday_newYear> <plain> <gen> New year, fresh start, {name}
+<evening> <travel> <timeOfDay> <plain> <gen> Hey, good evening, {name}! Time to unwind
+<afternoon> <food> <timeOfDay> <plain> <in> Hello, {name}! Chai and snacks?
+<morning> <music> <timeOfDay> <plain> <gen> New tracks are waiting, {name}
+<lateNight> <generic> <timeOfDay> <humor> <in> Late night, {name}!
+<anytime> <generic> <weather_humid> <plain> <in> Humidity high hai, {name}. Stay cool. Stay dry
+<anytime> <books> <goalReached> <plain> <gen> Goal reached today, {name}! Well done
+<lateNight> <books> <timeOfDay> <plain> <gen> Late night, {name}! Time for a story
+<evening> <news> <timeOfDay> <plain> <gen> Welcome back this evening, {name}. Let's wrap up the day
+<evening> <shopping> <timeOfDay> <plain> <in> Namaste, {name}. Din kaisa raha?
+<evening> <books> <timeOfDay> <plain> <gen> Welcome back this evening, {name}! Time for a story
+<night> <productivity> <timeOfDay> <humor> <gen> Hello, {name}! Tomorrow's problems can wait
+<lateNight> <shopping> <timeOfDay> <plain> <in> Hello, {name}. Neend nahi aa rahi?
+<anytime> <food> <holiday_christmas> <plain> <gen> Merry Christmas, {name}!
+<morning> <generic> <timeOfDay> <humor> <gen> Brain loading, please wait, {name}
+<afternoon> <books> <timeOfDay> <plain> <in> Hello, {name}!
+<anytime> <music> <weather_fog> <plain> <gen> Foggy out there, {name}. Take care
+<night> <music> <timeOfDay> <humor> <gen> Late evening, {name}. Tomorrow's problems can wait
+<afternoon> <food> <timeOfDay> <plain> <gen> Good afternoon, {name}!
+<anytime> <learning> <count> <humor> <gen> {count} lessons waiting. No pressure, {name}
+<night> <fitness> <timeOfDay> <humor> <in> Good evening, {name}
+<night> <food> <timeOfDay> <humor> <in> Vanakkam, {name}! Chai and snacks?
+<lateNight> <productivity> <timeOfDay> <plain> <in> Chalo, kaam shuru karein, {name}
+<night> <games> <timeOfDay> <plain> <in> Good evening, {name}. Level up karein?
+<evening> <books> <timeOfDay> <humor> <gen> Welcome back this evening, {name}. Books don't read themselves
+<night> <fitness> <timeOfDay> <humor> <gen> Late evening, {name}. One more scroll, right?
+<night> <music> <timeOfDay> <plain> <gen> Winding down, {name}! Relax for a bit
+<night> <games> <timeOfDay> <humor> <gen> Winding down, {name}
+<morning> <productivity> <timeOfDay> <humor> <in> Suprabhat, {name}. Chalo, kaam shuru karein
+<anytime> <finance> <birthday> <plain> <gen> Many happy returns, {name}!
+<afternoon> <productivity> <timeOfDay> <humor> <gen> Hey there, {name}. Post-lunch dip incoming
+<evening> <generic> <timeOfDay> <humor> <in> Namaste, {name}! Samosa or biscuit?
+<anytime> <finance> <goalReached> <plain> <in> Wah, {name}! Aaj ka goal done
+<anytime> <news> <weather_clear> <plain> <gen> Sunny day, {name}
+<evening> <music> <timeOfDay> <plain> <gen> Welcome back this evening, {name}. Find your sound
+<afternoon> <travel> <timeOfDay> <humor> <in> Hello, {name}
+<anytime> <books> <day_monday> <plain> <gen> Happy Monday, {name}. You've got this
+<morning> <productivity> <timeOfDay> <humor> <gen> Morning, {name}! Let's look busy and be busy
+<evening> <music> <timeOfDay> <humor> <gen> Hope you had a good day, {name}. Dinner or snacks first?
+<anytime> <books> <weather_humid> <humor> <in> Chipchipi garmi, {name}. Nimbu paani please
+<night> <finance> <timeOfDay> <plain> <gen> Quiet night, {name}! Stay on top of things
+<lateNight> <shopping> <timeOfDay> <humor> <in> Late night, {name}. Festive deals await
+<anytime> <learning> <count> <plain> <in> {count} lessons waiting ready hain, {name}
+<lateNight> <games> <timeOfDay> <humor> <in> Still awake, {name}!
+<evening> <fitness> <timeOfDay> <plain> <gen> Evening, {name}!
+<night> <books> <timeOfDay> <plain> <gen> Late evening, {name}!
+<night> <music> <timeOfDay> <plain> <gen> Almost bedtime, {name}
+<night> <music> <timeOfDay> <humor> <in> Shubh ratri, {name}! Pretending you'll sleep early?
+<anytime> <shopping> <holiday_ganeshChaturthi> <plain> <in> Happy Ganesh Chaturthi, {name}. Festive deals inside
+<lateNight> <productivity> <timeOfDay> <plain> <in> Hello, {name}!
+<anytime> <shopping> <holiday_pongal> <plain> <in> Happy Pongal, {name}. Festive deals inside
+<morning> <generic> <timeOfDay> <humor> <in> Vanakkam, {name}! Traffic can wait
+<afternoon> <shopping> <timeOfDay> <plain> <gen> Hello, {name}. Great finds await

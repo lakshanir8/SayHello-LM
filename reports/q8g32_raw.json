@@ -1,0 +1,86 @@
+{
+ "temp": "0.7",
+ "force": false,
+ "per_slot": {
+  "morning": {
+   "n": 1000,
+   "pass": 1.0,
+   "reasons": {
+    "ok": 1000
+   },
+   "novel_vs_train": 0.319,
+   "unique": 483
+  },
+  "afternoon": {
+   "n": 1000,
+   "pass": 1.0,
+   "reasons": {
+    "ok": 1000
+   },
+   "novel_vs_train": 0.329,
+   "unique": 445
+  },
+  "evening": {
+   "n": 1000,
+   "pass": 0.997,
+   "reasons": {
+    "ok": 997,
+    "bad_placeholder": 3
+   },
+   "novel_vs_train": 0.33801404212637914,
+   "unique": 418
+  },
+  "night": {
+   "n": 1000,
+   "pass": 0.998,
+   "reasons": {
+    "ok": 998,
+    "bad_placeholder": 2
+   },
+   "novel_vs_train": 0.3657314629258517,
+   "unique": 462
+  },
+  "lateNight": {
+   "n": 1000,
+   "pass": 0.999,
+   "reasons": {
+    "ok": 999,
+    "bad_placeholder": 1
+   },
+   "novel_vs_train": 0.28128128128128127,
+   "unique": 408
+  }
+ },
+ "fails": [
+  [
+   "evening",
+   "Hey there, {name}! Your briefing has {count} items",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Evening! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Hello, {name}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi, {name}. Your briefing has {count} items",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello, {name}! Glad you found {appName}",
+   "bad_placeholder"
+  ],
+  [
+   "lateNight",
+   "Night owl! Your briefing is ready, {namepercent}",
+   "bad_placeholder"
+  ]
+ ]
+}

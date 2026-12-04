@@ -1,0 +1,472 @@
+{
+ "temp": "0.7",
+ "per_slot": {
+  "morning": {
+   "n": 1000,
+   "pass": 0.645,
+   "fail_reasons": {
+    "wrong_slot": 355
+   },
+   "novel_vs_train": 0.3023255813953488,
+   "unique_lines": 452,
+   "first_try_pass": 0.645,
+   "passed_by_attempt": {
+    "0": 645,
+    "1": 198,
+    "2": 102,
+    "9": 11,
+    "3": 34,
+    "4": 10
+   }
+  },
+  "afternoon": {
+   "n": 1000,
+   "pass": 0.671,
+   "fail_reasons": {
+    "wrong_slot": 329
+   },
+   "novel_vs_train": 0.3323397913561848,
+   "unique_lines": 480,
+   "first_try_pass": 0.671,
+   "passed_by_attempt": {
+    "0": 671,
+    "1": 211,
+    "2": 78,
+    "3": 26,
+    "4": 9,
+    "9": 5
+   }
+  },
+  "evening": {
+   "n": 1000,
+   "pass": 0.677,
+   "fail_reasons": {
+    "wrong_slot": 323
+   },
+   "novel_vs_train": 0.34268833087149186,
+   "unique_lines": 484,
+   "first_try_pass": 0.677,
+   "passed_by_attempt": {
+    "1": 206,
+    "0": 677,
+    "2": 76,
+    "3": 28,
+    "4": 9,
+    "9": 4
+   }
+  },
+  "night": {
+   "n": 1000,
+   "pass": 0.66,
+   "fail_reasons": {
+    "wrong_slot": 340
+   },
+   "novel_vs_train": 0.29393939393939394,
+   "unique_lines": 454,
+   "first_try_pass": 0.66,
+   "passed_by_attempt": {
+    "1": 211,
+    "0": 660,
+    "2": 92,
+    "3": 29,
+    "9": 3,
+    "4": 5
+   }
+  },
+  "lateNight": {
+   "n": 1000,
+   "pass": 0.663,
+   "fail_reasons": {
+    "wrong_slot": 337
+   },
+   "novel_vs_train": 0.30618401206636503,
+   "unique_lines": 473,
+   "first_try_pass": 0.663,
+   "passed_by_attempt": {
+    "0": 663,
+    "2": 82,
+    "1": 212,
+    "3": 32,
+    "4": 10,
+    "9": 1
+   }
+  }
+ },
+ "fail_examples": [
+  [
+   "<morning> <music> <timeOfDay> <plain> <gen>",
+   "Hello, {name}! One more, then rest",
+   "ok"
+  ],
+  [
+   "<morning> <fitness> <timeOfDay> <humor> <gen>",
+   "Hi this morning! Your next chapter awaits, {name}",
+   "ok"
+  ],
+  [
+   "<morning> <news> <timeOfDay> <humor> <gen>",
+   "Hi, {name}. Your news is fresh",
+   "ok"
+  ],
+  [
+   "<morning> <music> <timeOfDay> <plain> <gen>",
+   "Hi, {name}! Stay on track",
+   "ok"
+  ],
+  [
+   "<morning> <books> <timeOfDay> <plain> <gen>",
+   "Hi, {name}! Your next chapter awaits",
+   "ok"
+  ],
+  [
+   "<morning> <games> <timeOfDay> <plain> <gen>",
+   "Welcome, {name}! Your next trip awaits",
+   "ok"
+  ],
+  [
+   "<morning> <news> <timeOfDay> <plain> <gen>",
+   "Welcome back this evening! Your stomach called, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <productivity> <timeOfDay> <humor> <gen>",
+   "Hello, {name}. Let's keep moving",
+   "ok"
+  ],
+  [
+   "<morning> <music> <timeOfDay> <humor> <gen>",
+   "Hi, {name}. Dinner or snacks first?",
+   "ok"
+  ],
+  [
+   "<morning> <learning> <timeOfDay> <humor> <gen>",
+   "Welcome, {name}! Your workout is ready",
+   "ok"
+  ],
+  [
+   "<morning> <music> <timeOfDay> <plain> <gen>",
+   "Hello, {name}. Ready when you are",
+   "ok"
+  ],
+  [
+   "<morning> <finance> <timeOfDay> <plain> <gen>",
+   "Hi this morning! Your goals are waiting, {name}",
+   "ok"
+  ],
+  [
+   "<morning> <news> <timeOfDay> <plain> <gen>",
+   "Hello, {name}! One more, then rest",
+   "ok"
+  ],
+  [
+   "<morning> <productivity> <timeOfDay> <humor> <gen>",
+   "Hello, {name}. Your tunes are waiting",
+   "ok"
+  ],
+  [
+   "<morning> <games> <timeOfDay> <humor> <gen>",
+   "Hey there, {name}! Your game is waiting",
+   "ok"
+  ],
+  [
+   "<afternoon> <music> <timeOfDay> <plain> <gen>",
+   "Hello, {name}! One more, then rest",
+   "ok"
+  ],
+  [
+   "<afternoon> <fitness> <timeOfDay> <plain> <gen>",
+   "Hello this afternoon! Your next chapter awaits, {name}",
+   "ok"
+  ],
+  [
+   "<afternoon> <books> <timeOfDay> <plain> <gen>",
+   "Hey there, {name}. Your bookmark is waiting",
+   "ok"
+  ],
+  [
+   "<afternoon> <fitness> <timeOfDay> <humor> <gen>",
+   "Good afternoon! Your briefing is ready, {name}",
+   "ok"
+  ],
+  [
+   "<afternoon> <finance> <timeOfDay> <plain> <gen>",
+   "Hi, {name}. Your cart is waiting",
+   "ok"
+  ],
+  [
+   "<afternoon> <travel> <timeOfDay> <humor> <gen>",
+   "Hello, {name}! Let's end the day calmly",
+   "ok"
+  ],
+  [
+   "<afternoon> <news> <timeOfDay> <humor> <gen>",
+   "Hi, {name}. Your news is fresh",
+   "ok"
+  ],
+  [
+   "<afternoon> <generic> <timeOfDay> <plain> <gen>",
+   "Hi, {name}. Your bookmark is waiting",
+   "ok"
+  ],
+  [
+   "<afternoon> <music> <timeOfDay> <plain> <gen>",
+   "Good afternoon, {name}. The couch says hello",
+   "ok"
+  ],
+  [
+   "<afternoon> <fitness> <timeOfDay> <plain> <gen>",
+   "Good afternoon, {name}. Your cart is waiting",
+   "ok"
+  ],
+  [
+   "<afternoon> <books> <timeOfDay> <plain> <gen>",
+   "Hi, {name}! Your next chapter awaits",
+   "ok"
+  ],
+  [
+   "<afternoon> <finance> <timeOfDay> <plain> <gen>",
+   "Hi this afternoon! Your next chapter awaits, {name}",
+   "ok"
+  ],
+  [
+   "<afternoon> <food> <timeOfDay> <plain> <gen>",
+   "Good afternoon, {name}! Fresh start ahead",
+   "ok"
+  ],
+  [
+   "<afternoon> <travel> <timeOfDay> <plain> <gen>",
+   "Hi, {name}. Your pillow is waiting",
+   "ok"
+  ],
+  [
+   "<afternoon> <news> <timeOfDay> <plain> <gen>",
+   "Hi this afternoon, {name}. Let's keep moving",
+   "ok"
+  ],
+  [
+   "<evening> <generic> <timeOfDay> <plain> <gen>",
+   "Hello, {name}. Let's end the day calmly",
+   "ok"
+  ],
+  [
+   "<evening> <music> <timeOfDay> <plain> <gen>",
+   "Hello, {name}! Headphones on, world off",
+   "ok"
+  ],
+  [
+   "<evening> <fitness> <timeOfDay> <plain> <gen>",
+   "Welcome, {name}! Your space is ready",
+   "ok"
+  ],
+  [
+   "<evening> <books> <timeOfDay> <plain> <gen>",
+   "Hi tonight, {name}! Let's pretend we're organised",
+   "ok"
+  ],
+  [
+   "<evening> <games> <timeOfDay> <plain> <gen>",
+   "Hello, {name}! Your lesson is ready",
+   "ok"
+  ],
+  [
+   "<evening> <shopping> <timeOfDay> <plain> <gen>",
+   "Welcome, {name}! Where to next?",
+   "ok"
+  ],
+  [
+   "<evening> <learning> <timeOfDay> <plain> <gen>",
+   "Welcome, {name}! Your space is ready",
+   "ok"
+  ],
+  [
+   "<evening> <music> <timeOfDay> <humor> <gen>",
+   "Hello tonight, {name}. Pyjamas are calling",
+   "ok"
+  ],
+  [
+   "<evening> <finance> <timeOfDay> <plain> <gen>",
+   "Hi, {name}. Your cart is waiting",
+   "ok"
+  ],
+  [
+   "<evening> <generic> <timeOfDay> <plain> <gen>",
+   "Hello tonight! Spoilers are not allowed, {name}",
+   "ok"
+  ],
+  [
+   "<evening> <music> <timeOfDay> <plain> <gen>",
+   "Hey there, {name}. The couch says hello",
+   "ok"
+  ],
+  [
+   "<evening> <food> <timeOfDay> <plain> <gen>",
+   "Hey there, {name}! Pyjamas are calling",
+   "ok"
+  ],
+  [
+   "<evening> <news> <timeOfDay> <plain> <gen>",
+   "Welcome back this evening! Your stomach called, {name}",
+   "ok"
+  ],
+  [
+   "<evening> <productivity> <timeOfDay> <humor> <gen>",
+   "Hello, {name}. Let's keep moving",
+   "ok"
+  ],
+  [
+   "<evening> <music> <timeOfDay> <humor> <gen>",
+   "Hi, {name}. Dinner or snacks first?",
+   "ok"
+  ],
+  [
+   "<night> <generic> <timeOfDay> <plain> <gen>",
+   "Hello, {name}. Let's end the day calmly",
+   "ok"
+  ],
+  [
+   "<night> <music> <timeOfDay> <plain> <gen>",
+   "Hello, {name}! One more, then rest",
+   "ok"
+  ],
+  [
+   "<night> <fitness> <timeOfDay> <plain> <gen>",
+   "Welcome, {name}! Your brain called",
+   "ok"
+  ],
+  [
+   "<night> <books> <timeOfDay> <plain> <gen>",
+   "Hi tonight, {name}! Let's pretend we're organised",
+   "ok"
+  ],
+  [
+   "<night> <games> <timeOfDay> <plain> <gen>",
+   "Hello, {name}! Your lesson is ready",
+   "ok"
+  ],
+  [
+   "<night> <finance> <timeOfDay> <plain> <gen>",
+   "Welcome, {name}. Nearly time to rest",
+   "ok"
+  ],
+  [
+   "<night> <shopping> <timeOfDay> <plain> <gen>",
+   "Welcome, {name}! Where to next?",
+   "ok"
+  ],
+  [
+   "<night> <generic> <timeOfDay> <humor> <gen>",
+   "Hello tonight, {name}! Calories do not count here",
+   "ok"
+  ],
+  [
+   "<night> <productivity> <timeOfDay> <humor> <gen>",
+   "Hi, {name}! Your briefing is ready",
+   "ok"
+  ],
+  [
+   "<night> <music> <timeOfDay> <humor> <gen>",
+   "Hello tonight, {name}. Pyjamas are calling",
+   "ok"
+  ],
+  [
+   "<night> <finance> <timeOfDay> <plain> <gen>",
+   "Hi, {name}. Your cart is waiting",
+   "ok"
+  ],
+  [
+   "<night> <news> <timeOfDay> <humor> <gen>",
+   "Hi, {name}. Your news is fresh",
+   "ok"
+  ],
+  [
+   "<night> <fitness> <timeOfDay> <plain> <gen>",
+   "Hi, {name}! Keep the momentum going",
+   "ok"
+  ],
+  [
+   "<night> <food> <timeOfDay> <plain> <gen>",
+   "Hey there, {name}! Pyjamas are calling",
+   "ok"
+  ],
+  [
+   "<night> <music> <timeOfDay> <humor> <gen>",
+   "Hi, {name}. Pace yourself",
+   "ok"
+  ],
+  [
+   "<lateNight> <fitness> <timeOfDay> <plain> <gen>",
+   "Welcome, {name}! Your brain called",
+   "ok"
+  ],
+  [
+   "<lateNight> <books> <timeOfDay> <plain> <gen>",
+   "Midnight hours, {name}. Fresh tracks are in",
+   "ok"
+  ],
+  [
+   "<lateNight> <finance> <timeOfDay> <plain> <gen>",
+   "Hi, {name}. Your suitcase is restless",
+   "ok"
+  ],
+  [
+   "<lateNight> <travel> <timeOfDay> <humor> <gen>",
+   "Hello, {name}! Let's end the day calmly",
+   "ok"
+  ],
+  [
+   "<lateNight> <news> <timeOfDay> <humor> <gen>",
+   "Hi, {name}. Your news is fresh",
+   "ok"
+  ],
+  [
+   "<lateNight> <generic> <timeOfDay> <plain> <gen>",
+   "Hello tonight! Spoilers are not allowed, {name}",
+   "ok"
+  ],
+  [
+   "<lateNight> <fitness> <timeOfDay> <plain> <gen>",
+   "Hi, {name}! Snack o'clock approaches",
+   "ok"
+  ],
+  [
+   "<lateNight> <books> <timeOfDay> <plain> <gen>",
+   "Hi, {name}! Your next chapter awaits",
+   "ok"
+  ],
+  [
+   "<lateNight> <games> <timeOfDay> <plain> <gen>",
+   "Welcome, {name}! Your next trip awaits",
+   "ok"
+  ],
+  [
+   "<lateNight> <finance> <timeOfDay> <plain> <gen>",
+   "Quiet night! Your suitcase is restless, {name}",
+   "ok"
+  ],
+  [
+   "<lateNight> <food> <timeOfDay> <plain> <gen>",
+   "Welcome, {name}. Alarm survived",
+   "ok"
+  ],
+  [
+   "<lateNight> <travel> <timeOfDay> <plain> <gen>",
+   "Hi, {name}. Your pillow is waiting",
+   "ok"
+  ],
+  [
+   "<lateNight> <games> <timeOfDay> <humor> <gen>",
+   "Hey there, {name}! Calories do not count here",
+   "ok"
+  ],
+  [
+   "<lateNight> <learning> <timeOfDay> <humor> <gen>",
+   "Welcome, {name}! Your workout is ready",
+   "ok"
+  ],
+  [
+   "<lateNight> <games> <timeOfDay> <plain> <gen>",
+   "Welcome, {name}! Spoilers are not allowed",
+   "ok"
+  ]
+ ]
+}

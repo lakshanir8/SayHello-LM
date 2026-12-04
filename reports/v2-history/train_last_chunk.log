@@ -1,0 +1,138 @@
+Overriding: out_dir = out_en
+Overriding: device = cpu
+Overriding: compile = False
+Overriding: dtype = float32
+Overriding: vocab_source = custom
+Overriding: vocab_size = 1024
+Overriding: dim = 64
+Overriding: n_layers = 5
+Overriding: n_heads = 8
+Overriding: n_kv_heads = 4
+Overriding: multiple_of = 4
+Overriding: max_seq_len = 64
+Overriding: batch_size = 128
+Overriding: gradient_accumulation_steps = 1
+Overriding: learning_rate = 0.001
+Overriding: dropout = 0.1
+Overriding: weight_decay = 0.01
+Overriding: beta2 = 0.99
+Overriding: warmup_iters = 100
+Overriding: max_iters = 1000
+Overriding: eval_interval = 40
+Overriding: eval_iters = 20
+Overriding: init_from = resume
+tokens per iteration will be: 8,192
+breaks down as: 1 grad accum steps * 1 processes * 128 batch size * 64 max seq len
+Resuming training from out_en
+/tmp/llama2.c/train.py:188: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=(dtype == "float16"))
+num decayed parameter tensors: 36, with 292,096 parameters
+num non-decayed parameter tensors: 11, with 704 parameters
+using fused AdamW: False
+/tmp/v/lib/python3.10/site-packages/torch/utils/data/dataloader.py:759: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+Created a PretokDataset with rng seed 42
+Created a PretokDataset with rng seed 42
+Created a PretokDataset with rng seed 42
+step 720: train loss 0.5559, val loss 0.5801
+720 | loss 0.5783 | lr 2.204035e-04 | 10529.18ms | mfu -100.00%
+721 | loss 0.5870 | lr 2.189583e-04 | 935.51ms | mfu -100.00%
+722 | loss 0.5791 | lr 2.175165e-04 | 873.16ms | mfu -100.00%
+723 | loss 0.5841 | lr 2.160781e-04 | 885.02ms | mfu -100.00%
+724 | loss 0.5723 | lr 2.146432e-04 | 890.90ms | mfu -100.00%
+725 | loss 0.5882 | lr 2.132118e-04 | 882.87ms | mfu 0.01%
+726 | loss 0.5826 | lr 2.117838e-04 | 907.19ms | mfu 0.01%
+727 | loss 0.5836 | lr 2.103594e-04 | 907.08ms | mfu 0.01%
+728 | loss 0.5765 | lr 2.089385e-04 | 903.85ms | mfu 0.01%
+729 | loss 0.5785 | lr 2.075212e-04 | 909.99ms | mfu 0.01%
+730 | loss 0.5818 | lr 2.061074e-04 | 926.40ms | mfu 0.01%
+731 | loss 0.5863 | lr 2.046972e-04 | 1097.23ms | mfu 0.01%
+732 | loss 0.5809 | lr 2.032906e-04 | 1011.88ms | mfu 0.01%
+733 | loss 0.5662 | lr 2.018876e-04 | 1129.41ms | mfu 0.01%
+734 | loss 0.5705 | lr 2.004882e-04 | 887.27ms | mfu 0.01%
+735 | loss 0.5816 | lr 1.990925e-04 | 882.82ms | mfu 0.01%
+736 | loss 0.5771 | lr 1.977004e-04 | 857.94ms | mfu 0.01%
+737 | loss 0.5789 | lr 1.963121e-04 | 850.49ms | mfu 0.01%
+738 | loss 0.5866 | lr 1.949274e-04 | 892.86ms | mfu 0.01%
+739 | loss 0.5776 | lr 1.935465e-04 | 1059.89ms | mfu 0.01%
+740 | loss 0.5740 | lr 1.921693e-04 | 972.12ms | mfu 0.01%
+741 | loss 0.5664 | lr 1.907958e-04 | 949.74ms | mfu 0.01%
+742 | loss 0.5802 | lr 1.894261e-04 | 1103.13ms | mfu 0.01%
+743 | loss 0.5713 | lr 1.880602e-04 | 1088.28ms | mfu 0.01%
+744 | loss 0.5746 | lr 1.866981e-04 | 985.34ms | mfu 0.01%
+745 | loss 0.5877 | lr 1.853398e-04 | 1049.92ms | mfu 0.01%
+746 | loss 0.5804 | lr 1.839853e-04 | 1051.08ms | mfu 0.01%
+747 | loss 0.5769 | lr 1.826347e-04 | 1049.06ms | mfu 0.01%
+748 | loss 0.5762 | lr 1.812880e-04 | 1019.39ms | mfu 0.01%
+749 | loss 0.5804 | lr 1.799452e-04 | 958.59ms | mfu 0.01%
+750 | loss 0.5676 | lr 1.786062e-04 | 908.47ms | mfu 0.01%
+751 | loss 0.5779 | lr 1.772712e-04 | 927.59ms | mfu 0.01%
+752 | loss 0.5790 | lr 1.759400e-04 | 889.51ms | mfu 0.01%
+753 | loss 0.5740 | lr 1.746129e-04 | 901.30ms | mfu 0.01%
+754 | loss 0.5706 | lr 1.732897e-04 | 910.36ms | mfu 0.01%
+755 | loss 0.5824 | lr 1.719705e-04 | 927.91ms | mfu 0.01%
+756 | loss 0.5736 | lr 1.706553e-04 | 935.67ms | mfu 0.01%
+757 | loss 0.5724 | lr 1.693441e-04 | 900.10ms | mfu 0.01%
+758 | loss 0.5786 | lr 1.680369e-04 | 913.70ms | mfu 0.01%
+759 | loss 0.5722 | lr 1.667338e-04 | 894.77ms | mfu 0.01%
+Created a PretokDataset with rng seed 42
+Created a PretokDataset with rng seed 42
+step 760: train loss 0.5499, val loss 0.5771
+saving checkpoint to out_en
+wrote out_en/model.bin
+760 | loss 0.5717 | lr 1.654347e-04 | 8517.22ms | mfu 0.01%
+761 | loss 0.5761 | lr 1.641397e-04 | 917.33ms | mfu 0.01%
+762 | loss 0.5749 | lr 1.628488e-04 | 884.03ms | mfu 0.01%
+763 | loss 0.5814 | lr 1.615620e-04 | 884.38ms | mfu 0.01%
+764 | loss 0.5688 | lr 1.602793e-04 | 912.13ms | mfu 0.01%
+765 | loss 0.5768 | lr 1.590008e-04 | 934.04ms | mfu 0.01%
+766 | loss 0.5770 | lr 1.577264e-04 | 928.75ms | mfu 0.01%
+767 | loss 0.5725 | lr 1.564562e-04 | 935.53ms | mfu 0.01%
+768 | loss 0.5729 | lr 1.551902e-04 | 885.59ms | mfu 0.01%
+769 | loss 0.5726 | lr 1.539284e-04 | 872.45ms | mfu 0.01%
+770 | loss 0.5731 | lr 1.526708e-04 | 896.35ms | mfu 0.01%
+771 | loss 0.5676 | lr 1.514174e-04 | 924.46ms | mfu 0.01%
+772 | loss 0.5757 | lr 1.501683e-04 | 893.58ms | mfu 0.01%
+773 | loss 0.5791 | lr 1.489235e-04 | 895.35ms | mfu 0.01%
+774 | loss 0.5710 | lr 1.476829e-04 | 891.90ms | mfu 0.01%
+775 | loss 0.5744 | lr 1.464466e-04 | 888.13ms | mfu 0.01%
+776 | loss 0.5735 | lr 1.452146e-04 | 875.89ms | mfu 0.01%
+777 | loss 0.5618 | lr 1.439870e-04 | 868.95ms | mfu 0.01%
+778 | loss 0.5776 | lr 1.427637e-04 | 892.84ms | mfu 0.01%
+779 | loss 0.5810 | lr 1.415447e-04 | 885.41ms | mfu 0.01%
+780 | loss 0.5688 | lr 1.403301e-04 | 914.66ms | mfu 0.01%
+781 | loss 0.5854 | lr 1.391199e-04 | 917.54ms | mfu 0.01%
+782 | loss 0.5657 | lr 1.379141e-04 | 914.10ms | mfu 0.01%
+783 | loss 0.5674 | lr 1.367127e-04 | 999.52ms | mfu 0.01%
+784 | loss 0.5695 | lr 1.355157e-04 | 1162.83ms | mfu 0.01%
+785 | loss 0.5698 | lr 1.343231e-04 | 1133.02ms | mfu 0.01%
+786 | loss 0.5695 | lr 1.331351e-04 | 1041.21ms | mfu 0.01%
+787 | loss 0.5738 | lr 1.319515e-04 | 1109.77ms | mfu 0.01%
+788 | loss 0.5732 | lr 1.307723e-04 | 1004.36ms | mfu 0.01%
+789 | loss 0.5711 | lr 1.295977e-04 | 905.84ms | mfu 0.01%
+790 | loss 0.5722 | lr 1.284276e-04 | 876.73ms | mfu 0.01%
+791 | loss 0.5788 | lr 1.272620e-04 | 892.79ms | mfu 0.01%
+792 | loss 0.5768 | lr 1.261010e-04 | 884.11ms | mfu 0.01%
+793 | loss 0.5760 | lr 1.249445e-04 | 851.98ms | mfu 0.01%
+794 | loss 0.5745 | lr 1.237925e-04 | 871.10ms | mfu 0.01%
+795 | loss 0.5692 | lr 1.226452e-04 | 850.77ms | mfu 0.01%
+796 | loss 0.5771 | lr 1.215025e-04 | 856.37ms | mfu 0.01%
+797 | loss 0.5637 | lr 1.203643e-04 | 887.42ms | mfu 0.01%
+798 | loss 0.5727 | lr 1.192308e-04 | 865.83ms | mfu 0.01%
+799 | loss 0.5732 | lr 1.181020e-04 | 856.39ms | mfu 0.01%
+Created a PretokDataset with rng seed 42
+Created a PretokDataset with rng seed 42
+step 800: train loss 0.5486, val loss 0.5731
+saving checkpoint to out_en
+wrote out_en/model.bin
+800 | loss 0.6017 | lr 1.169778e-04 | 8483.34ms | mfu 0.01%
+801 | loss 0.6143 | lr 1.158582e-04 | 864.96ms | mfu 0.01%
+802 | loss 0.6077 | lr 1.147434e-04 | 878.16ms | mfu 0.01%
+803 | loss 0.6022 | lr 1.136332e-04 | 907.16ms | mfu 0.01%
+804 | loss 0.5992 | lr 1.125278e-04 | 913.65ms | mfu 0.01%
+805 | loss 0.6143 | lr 1.114270e-04 | 898.35ms | mfu 0.01%
+806 | loss 0.5951 | lr 1.103310e-04 | 905.66ms | mfu 0.01%
+807 | loss 0.6082 | lr 1.092398e-04 | 908.76ms | mfu 0.01%
+808 | loss 0.6003 | lr 1.081533e-04 | 938.54ms | mfu 0.01%
+809 | loss 0.5900 | lr 1.070716e-04 | 903.01ms | mfu 0.01%
+810 | loss 0.6071 | lr 1.059946e-04 | 899.81ms | mfu 0.01%

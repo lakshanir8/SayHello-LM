@@ -1,0 +1,427 @@
+{
+ "temp": "0.7",
+ "per_slot": {
+  "morning": {
+   "n": 1000,
+   "pass": 0.645,
+   "fail_reasons": {
+    "wrong_slot": 355
+   },
+   "novel_vs_train": 0.3023255813953488,
+   "unique_lines": 452
+  },
+  "afternoon": {
+   "n": 1000,
+   "pass": 0.671,
+   "fail_reasons": {
+    "wrong_slot": 329
+   },
+   "novel_vs_train": 0.3323397913561848,
+   "unique_lines": 480
+  },
+  "evening": {
+   "n": 1000,
+   "pass": 0.677,
+   "fail_reasons": {
+    "wrong_slot": 323
+   },
+   "novel_vs_train": 0.34268833087149186,
+   "unique_lines": 484
+  },
+  "night": {
+   "n": 1000,
+   "pass": 0.66,
+   "fail_reasons": {
+    "wrong_slot": 340
+   },
+   "novel_vs_train": 0.29393939393939394,
+   "unique_lines": 454
+  },
+  "lateNight": {
+   "n": 1000,
+   "pass": 0.663,
+   "fail_reasons": {
+    "wrong_slot": 337
+   },
+   "novel_vs_train": 0.30618401206636503,
+   "unique_lines": 473
+  }
+ },
+ "fail_examples": [
+  [
+   "<morning> <music> <timeOfDay> <plain> <gen>",
+   "Late night, {name}. Your pillow is waiting",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <fitness> <timeOfDay> <humor> <gen>",
+   "Hello tonight, {name}. Soilers are not allowed",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <news> <timeOfDay> <humor> <gen>",
+   "Good evening! Your cart is waiting, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <music> <timeOfDay> <plain> <gen>",
+   "Late night, {name}. Time for a quick break",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <books> <timeOfDay> <plain> <gen>",
+   "Good evening, {name}! Let's plan your day",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <games> <timeOfDay> <plain> <gen>",
+   "Good afternoon! Nearly done for the day, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <news> <timeOfDay> <plain> <gen>",
+   "Burning the midnight oil, {name}. Your cart misses you",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <productivity> <timeOfDay> <humor> <gen>",
+   "Burning the midnight oil, {name}! Your space is ready",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <music> <timeOfDay> <humor> <gen>",
+   "Quiet night, {name}. Nearly done for the day",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <learning> <timeOfDay> <humor> <gen>",
+   "Hello this evening, {name}. Relax and enjoy",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <music> <timeOfDay> <plain> <gen>",
+   "Hello tonight, {name}. Your briefing is ready",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <finance> <timeOfDay> <plain> <gen>",
+   "Late night, {name}! A new day, a clear list",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <news> <timeOfDay> <plain> <gen>",
+   "Good afternoon, {name}. Your reading list is ready",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <productivity> <timeOfDay> <humor> <gen>",
+   "Welcome back this evening! Curiosity pays off, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<morning> <games> <timeOfDay> <humor> <gen>",
+   "Late night, {name}. Midnight snack energy",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <music> <timeOfDay> <plain> <gen>",
+   "Late night, {name}. Your pillow is waiting",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <fitness> <timeOfDay> <plain> <gen>",
+   "Hello this morning, {name}! Your tunes are waiting",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <books> <timeOfDay> <plain> <gen>",
+   "Hello this morning, {name}. Your spending summary is in",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <fitness> <timeOfDay> <humor> <gen>",
+   "Hello tonight, {name}. Soilers are not allowed",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <finance> <timeOfDay> <plain> <gen>",
+   "Fresh morning, {name}! Time for a quick break",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <travel> <timeOfDay> <humor> <gen>",
+   "Good morning! Procrastination is on break, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <news> <timeOfDay> <humor> <gen>",
+   "Good evening! Your news is fresh, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <generic> <timeOfDay> <plain> <gen>",
+   "Fresh morning, {name}. Don't stay up too late",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <music> <timeOfDay> <plain> <gen>",
+   "Late night, {name}. Time for a quick break",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <fitness> <timeOfDay> <plain> <gen>",
+   "Good morning, {name}. New challenges are in",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <books> <timeOfDay> <plain> <gen>",
+   "Good evening, {name}! Let's plan your day",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <finance> <timeOfDay> <plain> <gen>",
+   "Good morning, {name}! Let's keep the streak going",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <food> <timeOfDay> <plain> <gen>",
+   "Hello this morning! Your pillow is waiting, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <travel> <timeOfDay> <plain> <gen>",
+   "Good morning, {name}. Let's pick up where you left off",
+   "wrong_slot"
+  ],
+  [
+   "<afternoon> <news> <timeOfDay> <plain> <gen>",
+   "Quiet night, {name}! Your reading list is ready",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <generic> <timeOfDay> <plain> <gen>",
+   "Hello this morning, {name}! The couch can wait",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <music> <timeOfDay> <plain> <gen>",
+   "Good afternoon, {name}. Your next trip awaits",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <fitness> <timeOfDay> <plain> <gen>",
+   "Hello this morning, {name}! Your tunes are waiting",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <books> <timeOfDay> <plain> <gen>",
+   "Hello this morning, {name}. Your playlist is ready",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <games> <timeOfDay> <plain> <gen>",
+   "Good afternoon, {name}. Your next chapter awaits",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <shopping> <timeOfDay> <plain> <gen>",
+   "Good afternoon, {name}! Plot twists await",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <learning> <timeOfDay> <plain> <gen>",
+   "Good afternoon! Your bookmark is lonely, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <music> <timeOfDay> <humor> <gen>",
+   "Good morning, {name}! Let's keep the streak going",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <finance> <timeOfDay> <plain> <gen>",
+   "Late night, {name}! Time for a quick break",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <generic> <timeOfDay> <plain> <gen>",
+   "Late night, {name}. Don't stay up too late",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <music> <timeOfDay> <plain> <gen>",
+   "Late evening, {name}. Time for a quick break",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <food> <timeOfDay> <plain> <gen>",
+   "Hello this morning! Your pillow is waiting, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <news> <timeOfDay> <plain> <gen>",
+   "Burning the midnight oil, {name}. Your tasks are lined up",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <productivity> <timeOfDay> <humor> <gen>",
+   "Burning the midnight oil, {name}! Your space is ready",
+   "wrong_slot"
+  ],
+  [
+   "<evening> <music> <timeOfDay> <humor> <gen>",
+   "Midnight hours, {name}. Here's what's happening",
+   "wrong_slot"
+  ],
+  [
+   "<night> <generic> <timeOfDay> <plain> <gen>",
+   "Hello this morning, {name}! The couch can wait",
+   "wrong_slot"
+  ],
+  [
+   "<night> <music> <timeOfDay> <plain> <gen>",
+   "Good afternoon, {name}. Your pillow is waiting",
+   "wrong_slot"
+  ],
+  [
+   "<night> <fitness> <timeOfDay> <plain> <gen>",
+   "Hello this morning, {name}! Your tunes are waiting",
+   "wrong_slot"
+  ],
+  [
+   "<night> <books> <timeOfDay> <plain> <gen>",
+   "Hello this morning, {name}. Your spending summary is in",
+   "wrong_slot"
+  ],
+  [
+   "<night> <games> <timeOfDay> <plain> <gen>",
+   "Good afternoon, {name}. Your next chapter awaits",
+   "wrong_slot"
+  ],
+  [
+   "<night> <finance> <timeOfDay> <plain> <gen>",
+   "Good evening, {name}! Quiet hours, soft glow",
+   "wrong_slot"
+  ],
+  [
+   "<night> <shopping> <timeOfDay> <plain> <gen>",
+   "Good afternoon, {name}! Relax and enjoy",
+   "wrong_slot"
+  ],
+  [
+   "<night> <generic> <timeOfDay> <humor> <gen>",
+   "Good evening, {name}. One more, then rest",
+   "wrong_slot"
+  ],
+  [
+   "<night> <productivity> <timeOfDay> <humor> <gen>",
+   "Good evening, {name}. Your bookmark is waiting",
+   "wrong_slot"
+  ],
+  [
+   "<night> <music> <timeOfDay> <humor> <gen>",
+   "Good morning, {name}! Let's keep the streak going",
+   "wrong_slot"
+  ],
+  [
+   "<night> <finance> <timeOfDay> <plain> <gen>",
+   "Fresh morning, {name}! Time for a quick break",
+   "wrong_slot"
+  ],
+  [
+   "<night> <news> <timeOfDay> <humor> <gen>",
+   "Good evening! Your news is fresh, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<night> <fitness> <timeOfDay> <plain> <gen>",
+   "Good morning, {name}. New challenges are in",
+   "wrong_slot"
+  ],
+  [
+   "<night> <food> <timeOfDay> <plain> <gen>",
+   "Hello this morning! Your pillow is waiting, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<night> <music> <timeOfDay> <humor> <gen>",
+   "Midnight hours, {name}. Here's what's happening",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <fitness> <timeOfDay> <plain> <gen>",
+   "Hello this morning, {name}! Your tunes are waiting",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <books> <timeOfDay> <plain> <gen>",
+   "Hello this morning, {name}. Your spending summary is in",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <finance> <timeOfDay> <plain> <gen>",
+   "Fresh morning, {name}! Time for a quick break",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <travel> <timeOfDay> <humor> <gen>",
+   "Good morning! Procrastination is on break, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <news> <timeOfDay> <humor> <gen>",
+   "Good evening! Your cart is waiting, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <generic> <timeOfDay> <plain> <gen>",
+   "Fresh morning, {name}. Quiet hours, soft glow",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <fitness> <timeOfDay> <plain> <gen>",
+   "Good morning, {name}. New challenges are in",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <books> <timeOfDay> <plain> <gen>",
+   "Good evening, {name}! Let's plan your day",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <games> <timeOfDay> <plain> <gen>",
+   "Good afternoon! Nearly done for the day, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <finance> <timeOfDay> <plain> <gen>",
+   "Good morning, {name}! Let's keep the streak going",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <food> <timeOfDay> <plain> <gen>",
+   "Hello this morning! Your pillow is waiting, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <travel> <timeOfDay> <plain> <gen>",
+   "Good morning, {name}. Let's pick up where you left off",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <games> <timeOfDay> <humor> <gen>",
+   "Hi this morning! Headlines, minus the drama, {name}",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <learning> <timeOfDay> <humor> <gen>",
+   "Hello this evening, {name}. Relax and enjoy",
+   "wrong_slot"
+  ],
+  [
+   "<lateNight> <games> <timeOfDay> <plain> <gen>",
+   "Fresh morning! Your reading list is ready, {name}",
+   "wrong_slot"
+  ]
+ ]
+}

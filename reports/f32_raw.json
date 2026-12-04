@@ -1,0 +1,59 @@
+{
+ "temp": "0.7",
+ "force": false,
+ "per_slot": {
+  "morning": {
+   "n": 1000,
+   "pass": 0.999,
+   "reasons": {
+    "ok": 999,
+    "wrong_slot": 1
+   },
+   "novel_vs_train": 0.3333333333333333,
+   "unique": 482
+  },
+  "afternoon": {
+   "n": 1000,
+   "pass": 1.0,
+   "reasons": {
+    "ok": 1000
+   },
+   "novel_vs_train": 0.285,
+   "unique": 471
+  },
+  "evening": {
+   "n": 1000,
+   "pass": 1.0,
+   "reasons": {
+    "ok": 1000
+   },
+   "novel_vs_train": 0.282,
+   "unique": 396
+  },
+  "night": {
+   "n": 1000,
+   "pass": 1.0,
+   "reasons": {
+    "ok": 1000
+   },
+   "novel_vs_train": 0.356,
+   "unique": 501
+  },
+  "lateNight": {
+   "n": 1000,
+   "pass": 1.0,
+   "reasons": {
+    "ok": 1000
+   },
+   "novel_vs_train": 0.305,
+   "unique": 446
+  }
+ },
+ "fails": [
+  [
+   "morning",
+   "Hi, {name}! Midnight snack energy",
+   "wrong_slot"
+  ]
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "temp": "0.7",
+ "force": true,
+ "per_slot": {
+  "morning": {
+   "n": 1000,
+   "pass": 0.998,
+   "reasons": {
+    "ok": 998,
+    "bad_placeholder": 2
+   },
+   "novel_vs_train": 0.3777555110220441,
+   "unique": 423
+  },
+  "afternoon": {
+   "n": 1000,
+   "pass": 0.998,
+   "reasons": {
+    "ok": 998,
+    "unbalanced": 2
+   },
+   "novel_vs_train": 0.35370741482965934,
+   "unique": 350
+  },
+  "evening": {
+   "n": 1000,
+   "pass": 1.0,
+   "reasons": {
+    "ok": 1000
+   },
+   "novel_vs_train": 0.318,
+   "unique": 344
+  },
+  "night": {
+   "n": 1000,
+   "pass": 0.996,
+   "reasons": {
+    "bad_placeholder": 4,
+    "ok": 996
+   },
+   "novel_vs_train": 0.40160642570281124,
+   "unique": 379
+  },
+  "lateNight": {
+   "n": 1000,
+   "pass": 1.0,
+   "reasons": {
+    "ok": 1000
+   },
+   "novel_vs_train": 0.293,
+   "unique": 367
+  }
+ },
+ "fails": [
+  [
+   "morning",
+   "Morning! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Fresh morning, {name}. Your briefing has {count} items",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon! The to-do list is staring, {name done",
+   "unbalanced"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon! The to-do list is staring, {name done",
+   "unbalanced"
+  ],
+  [
+   "night",
+   "Hello tonight, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ]
+ ]
+}

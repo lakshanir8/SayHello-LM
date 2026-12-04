@@ -1,0 +1,52 @@
+{
+ "temp": "0.7",
+ "force": true,
+ "per_slot": {
+  "morning": {
+   "n": 1000,
+   "pass": 1.0,
+   "reasons": {
+    "ok": 1000
+   },
+   "novel_vs_train": 0.362,
+   "unique": 432
+  },
+  "afternoon": {
+   "n": 1000,
+   "pass": 1.0,
+   "reasons": {
+    "ok": 1000
+   },
+   "novel_vs_train": 0.294,
+   "unique": 366
+  },
+  "evening": {
+   "n": 1000,
+   "pass": 1.0,
+   "reasons": {
+    "ok": 1000
+   },
+   "novel_vs_train": 0.302,
+   "unique": 320
+  },
+  "night": {
+   "n": 1000,
+   "pass": 1.0,
+   "reasons": {
+    "ok": 1000
+   },
+   "novel_vs_train": 0.387,
+   "unique": 400
+  },
+  "lateNight": {
+   "n": 1000,
+   "pass": 1.0,
+   "reasons": {
+    "ok": 1000
+   },
+   "novel_vs_train": 0.285,
+   "unique": 367
+  }
+ },
+ "fails": []
+}

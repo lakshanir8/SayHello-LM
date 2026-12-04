@@ -1,0 +1,5 @@
+{"slot":"morning","app":"books","sit":"timeOfDay","tone":"humor","region":"in","text":"Good morning, {name}. Chai and one more chapter?"}
+{"slot":"evening","app":"fitness","sit":"timeOfDay","tone":"plain","region":"gen","text":"Good evening, {name}. A short walk before dinner?"}
+{"slot":"anytime","app":"learning","sit":"streak","tone":"plain","region":"in","text":"Shabash, {name}! {days} days of learning in a row"}
+{"slot":"anytime","app":"generic","sit":"returning","tone":"humor","region":"gen","text":"Oh, you're back, {name}! The app was getting lonely"}
+{"slot":"anytime","app":"news","sit":"count","tone":"plain","region":"in","text":"Aaj ki khabar, {name}. {count} new stories"}

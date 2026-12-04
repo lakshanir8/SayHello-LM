@@ -1,0 +1,2077 @@
+{
+ "temp": "0.7",
+ "force": false,
+ "per_slot": {
+  "morning": {
+   "n": 1000,
+   "pass": 0.97,
+   "reasons": {
+    "ok": 970,
+    "bad_placeholder": 17,
+    "wrong_slot": 6,
+    "repetition": 5,
+    "length": 1,
+    "unbalanced": 1
+   },
+   "novel_vs_train": 0.3917525773195876,
+   "unique": 474
+  },
+  "afternoon": {
+   "n": 1000,
+   "pass": 0.816,
+   "reasons": {
+    "ok": 816,
+    "bad_placeholder": 165,
+    "repetition": 8,
+    "wrong_slot": 2,
+    "repeated_placeholder": 3,
+    "length": 6
+   },
+   "novel_vs_train": 0.5171568627450981,
+   "unique": 428
+  },
+  "evening": {
+   "n": 1000,
+   "pass": 0.949,
+   "reasons": {
+    "bad_placeholder": 20,
+    "ok": 949,
+    "length": 14,
+    "unbalanced": 3,
+    "repetition": 3,
+    "wrong_slot": 11
+   },
+   "novel_vs_train": 0.5426765015806112,
+   "unique": 508
+  },
+  "night": {
+   "n": 1000,
+   "pass": 0.839,
+   "reasons": {
+    "ok": 839,
+    "repetition": 10,
+    "bad_placeholder": 140,
+    "bad_chars": 1,
+    "unbalanced": 3,
+    "length": 7
+   },
+   "novel_vs_train": 0.4636471990464839,
+   "unique": 473
+  },
+  "lateNight": {
+   "n": 1000,
+   "pass": 0.959,
+   "reasons": {
+    "ok": 959,
+    "repetition": 16,
+    "bad_placeholder": 18,
+    "unbalanced": 4,
+    "length": 3
+   },
+   "novel_vs_train": 0.3806047966631908,
+   "unique": 422
+  }
+ },
+ "fails": [
+  [
+   "morning",
+   "Hello this morning, {namename}. Time for a quick break",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Hey there, {name}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Hey there, {namename}! A new day, a clear list",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Hey there, {name}! Midnight snack energy",
+   "wrong_slot"
+  ],
+  [
+   "morning",
+   "Hey there, {name}. Midnight snack energy",
+   "wrong_slot"
+  ],
+  [
+   "morning",
+   "Morning! Your brain called, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Hello this morning, {name}! Time Time Time Time for a good read",
+   "repetition"
+  ],
+  [
+   "morning",
+   "Fresh morning, {name}! Midnight snack energy",
+   "wrong_slot"
+  ],
+  [
+   "morning",
+   "Rise and shine! Fresh start ahead, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Morning! Your Your Your news is fresh, {name}",
+   "repetition"
+  ],
+  [
+   "morning",
+   "Hello this morning, {namename}! Start small, finish strong",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Hey there, {name}. Midnight snack energy",
+   "wrong_slot"
+  ],
+  [
+   "morning",
+   "Hello this morning, {namename}! New challenges are in",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Rise and shine! Fresh start ahead, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Hey there, {name}! Time Time Time Time Time Time Timeereere to next?",
+   "repetition"
+  ],
+  [
+   "morning",
+   "Rise and shine! Your Your Your bookmark is waiting, {name}",
+   "repetition"
+  ],
+  [
+   "morning",
+   "Rise and shine, {namename}! A A A A new start awaits",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Hey there, {namename}. Fresh start ahead",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Hey there, {namename}. Your tasks are lined up",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Hello, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Hello this morning! Fresh start ahead, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Hello this morning, {namename}. Fresh start ahead",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Hello this morning! Your next chapter awaits, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Hello, {name}. Midnight snack energy",
+   "wrong_slot"
+  ],
+  [
+   "morning",
+   "Morning, {name}! Time Time Time Time Time Time Time Time for a quick break",
+   "length"
+  ],
+  [
+   "morning",
+   "Hello this morning! Fresh start ahead, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Hey there, {name}. Your Your Your news is fresh",
+   "repetition"
+  ],
+  [
+   "morning",
+   "Morning, {name}! Midnight snack energy",
+   "wrong_slot"
+  ],
+  [
+   "morning",
+   "Hello this morning, {namename}. Your focuscuscus list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "morning",
+   "Morning! Spoilility, {namereed, still you",
+   "unbalanced"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namename}! Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namenamenamename}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Your readingding list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Fresh afternoon, {namename}! Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Stay in the loop",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {name}! Your Your Your news is waiting",
+   "repetition"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Stay in the loud",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {namename}! Your budget is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}. Stay in the loop",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello tonight! Stay on track, {name}",
+   "wrong_slot"
+  ],
+  [
+   "afternoon",
+   "Hello, {namenamename}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {namename}. Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Your reading list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {namename}. Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namename}! Stay in the loop",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}. One task at a time",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {name}. Headphonesnesnesnesnesnes on, {name}",
+   "repeated_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {name}! A A A A A A A page or two?",
+   "repetition"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namenamename}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Halfway there",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namenamename}! Your bookmark is waiting",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Your high score awaits",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}. Stay in not not a break",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Plan your next escape",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namenamename}. Hungry for ideas?",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Let's end the day calmly",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}. Stay in the loud",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namename}. Let's end the day calmly",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Fresh afternoon, {namename}! Stay in the loud",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}. Time Time Time for a quick break",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {name}! Headphonesnesnes on, {name}! Show-off. We love it",
+   "repeated_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {name}. Time Time Time for a quick break",
+   "repetition"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon! Time for a quick break, {namepercentpercent}",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Let's get going",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {namename}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {namename}! Halfway there",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {name}. Your Your Your news is fresh",
+   "repetition"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Stay in the loud",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namenamename}! Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Afternoon, {name}. Your Your Your news is waiting",
+   "repetition"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namenamename}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namenamename}. Your high score awaits",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namename}. Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Time Time for a quick break",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Halfway there",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}. Your tunes are waiting",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namename}! Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Something tasty is waiting",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Fresh afternoon, {namename}. Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namename}! Your budgetged",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namenamename}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Stay in the loud",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namenamename}. Time Time Time Time for a good read",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namenamename}! Your high score awaits",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {name}! Your Your Your news is waiting",
+   "repetition"
+  ],
+  [
+   "afternoon",
+   "Fresh afternoon! Time for a quick break, {namepercentpercent} new new updates are waiting",
+   "length"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Time for a quick break",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Fresh p p p p picks wait for you",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Your Stay indo list is stard",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {name}! Your briefing has {appName} items",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {name}! Sweateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateat now, {namename",
+   "length"
+  ],
+  [
+   "afternoon",
+   "Hello, {namenamename}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Your tunes are waiting",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}. Time Timeere to next?",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Your tunes are waiting",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Your high score awaits",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Fresh afternoon, {namename}! Your Your reading list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {namename}. Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {name}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Let's keep moving",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namenamename}! Glad you're here",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namename}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Time for a quick break",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Let's end the day calmly",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Let's end the day calmly",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}. Let's pretend we'rere organised",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Your readingding list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Keep the momentum going",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {name}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}. Your bookmark is waiting",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namenamename}! Your reading list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}. Your news is waiting",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon! Stay in the loop, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Your focuscuscus list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {namename}! Your readingding list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Your budgetged",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {namename}. Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Your budgetged",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}. Stay in the loop",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Your reading list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namename}. Your budget is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Timeereereereereereereereere to left off",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Your budget is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon! Time Time Time Time for a quick break, {name}",
+   "repetition"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namename}. Your playlist is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Fresh afternoon, {namename}. Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Afternoon, {namename}! Find your sound",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Your briefing has been waiting for you",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {namenamename}. One more, then rest",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Stay in the loop",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}. Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {name}! Your Your Your Your news is fresh",
+   "repetition"
+  ],
+  [
+   "afternoon",
+   "Hello, {namenamename}. Your high score awaits",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! One more, then rest",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Curiosity pays off",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {namename}! Time Time Time Time Time Time Timeereere to left off",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Let's keep moving",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Time Time for a quick break",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Afternoon! Spoilillylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylyly cried a bittlele in",
+   "length"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Time for a quick break",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namenamename}. Stay in the loud clouds",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {name}. Time Time Time Time Time Timeere to left off",
+   "length"
+  ],
+  [
+   "afternoon",
+   "Hi, {namename}. Ready for a round?",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {namename}! Keep your streak going",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namenamename}! Your budgetging",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Your news is fresh",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Your budget is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Your budgetged",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}. Stay in the loop",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello tonight! Your high score awaits, {name}",
+   "wrong_slot"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Stay in the loop",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {namename}! Let's keep moving",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {namename}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namenamename}. New deals are in",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Fresh afternoon, {namenamename}. Your news is fresh",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}. Stay in the loud",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi, {namename}! Ready when you are",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namename}! Your budget is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Stay in the loud",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {name}! Spoillylylylylylylylylylylylylylylylylylylylylylylyly out there, {name}! Stay cosy",
+   "length"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Stay in the loop",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Afternoon, {namename}! Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}. Let's end the day calmly",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon! P> Afternoon! Snack o''clockclock approaches, {name}",
+   "length"
+  ],
+  [
+   "afternoon",
+   "Hi, {name}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon! Your next chapter awaits, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}. Stay in the loud",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Fresh afternoon, {namename}. Let's keep moving",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}. Time Time for a quick break",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Let's keep moving",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namename}! Halfway there",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Your reading list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Afternoon, {namenamename}. Stay in the loud clouds",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {name}. Headphones on, {name}",
+   "repeated_placeholder"
+  ],
+  [
+   "afternoon",
+   "Fresh afternoon, {namename}! Let's pretend we're organised",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Keep your streak going",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hi this afternoon, {namename}! Let's keep moving",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namename}! Stay on track",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Welcome, {namename}. Stay in the loop",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Your high score awaits",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}! Let's end the day day",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hey there, {namename}. Top stories are in",
+   "bad_placeholder"
+  ],
+  [
+   "afternoon",
+   "Hello, {namename}! Your budget is ready",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Hello, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Hey there, {name}! Time Time Time Time Time Time Time Time Time for a quick break",
+   "length"
+  ],
+  [
+   "evening",
+   "Welcome back this evening! The> Welcome back, {name Whohones s showing",
+   "unbalanced"
+  ],
+  [
+   "evening",
+   "Hello this evening, {namename}. New challenges are in",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Hello, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Hello this evening, {namename}! Your brain called",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Hey there, {namename}! Your news is fresh",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Hello this evening, {namename}! Your readingding list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Hello this evening, {namename}. Let's build your skills",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Welcome back this evening, {name}! Your briefing has been waiting for you",
+   "length"
+  ],
+  [
+   "evening",
+   "Welcome back this evening, {name}. Sweateateateateateateateateateateateateateateateat now, {name}! Take an umbrrrrrrrrrrin",
+   "length"
+  ],
+  [
+   "evening",
+   "Welcome back this evening! Ta---------------dot hit, {name}. Victory dance approved",
+   "length"
+  ],
+  [
+   "evening",
+   "Hello, {name}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Hello this evening, {namename}! How did the day go?",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Evening! Your brain called, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Hey there, {name}. Procrastinaww, now, {name}! Sptthursday> <plain> <gen> It's Thursday, {namenamenamenamenamenamenamename",
+   "length"
+  ],
+  [
+   "evening",
+   "Evening! Your tuuuuuggy outside, {namename hit",
+   "unbalanced"
+  ],
+  [
+   "evening",
+   "Hello this evening, {name}! Time Time Time for a quick break",
+   "repetition"
+  ],
+  [
+   "evening",
+   "Hello this evening! Let's wrap up too late, {name}",
+   "wrong_slot"
+  ],
+  [
+   "evening",
+   "Hello this evening! P P P Proccccccccrastinawww, {name}! Enjoy dance approved",
+   "length"
+  ],
+  [
+   "evening",
+   "Hello this evening, {namename}! Time to wind down",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Hello this evening, {name}. Time Time Time Time Time Time Time Time Time for a quick break",
+   "length"
+  ],
+  [
+   "evening",
+   "Hello this evening! Let's wrap up too late, {name}",
+   "wrong_slot"
+  ],
+  [
+   "evening",
+   "Hello this evening, {namename}! Time Time to wind down",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Welcome back this evening, {name}. Your briefing has been waiting for you",
+   "length"
+  ],
+  [
+   "evening",
+   "Hello this evening! Your brain called, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Hello this evening! Let's wrap up too late, {name}",
+   "wrong_slot"
+  ],
+  [
+   "evening",
+   "Hello this evening, {namename}! Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Welcome back this evening, {name}! Let's wrap up too late",
+   "wrong_slot"
+  ],
+  [
+   "evening",
+   "Hello this evening! Your next chapter awaits, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Welcome back this evening! The> Hey out out there, {name}! The sunchch slump incoming",
+   "length"
+  ],
+  [
+   "evening",
+   "Evening, {name}! Let's wrap up too late",
+   "wrong_slot"
+  ],
+  [
+   "evening",
+   "Good evening! Sweateateateateateateateateateateateateateateateat now, {name}. Stay hydrated",
+   "length"
+  ],
+  [
+   "evening",
+   "Hello, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Hello this evening! Let's wrap up too late, {name}",
+   "wrong_slot"
+  ],
+  [
+   "evening",
+   "Welcome back this evening, {name}! Let's wrap up too late",
+   "wrong_slot"
+  ],
+  [
+   "evening",
+   "Hello this evening, {name}! Your Your briefing has been waiting a nice work",
+   "length"
+  ],
+  [
+   "evening",
+   "Welcome, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Evening! Your brain called, {name> <learning> <timeOfDay> <plain> <gen> Hello, {name}! Time for a good read",
+   "length"
+  ],
+  [
+   "evening",
+   "Hello this evening! Let's wrap up too late, {name}",
+   "wrong_slot"
+  ],
+  [
+   "evening",
+   "Hello this evening! Your stood a chapter, {name stoills?",
+   "unbalanced"
+  ],
+  [
+   "evening",
+   "Hello this evening! Let's wrap up too late, {name}",
+   "wrong_slot"
+  ],
+  [
+   "evening",
+   "Welcome back this evening! Your st st st st staring, {name}",
+   "repetition"
+  ],
+  [
+   "evening",
+   "Hey there, {name}. Time Time Time Time Time Time Time Time Time Time Time for a quick break",
+   "length"
+  ],
+  [
+   "evening",
+   "Hello this evening, {name}! Your Your briefing has been waiting for you",
+   "length"
+  ],
+  [
+   "evening",
+   "Hello this evening, {namename}! Your wishlist is ready",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Welcome back this evening, {name}! Let's wrap up too late",
+   "wrong_slot"
+  ],
+  [
+   "evening",
+   "Hello this evening, {namename}. Your tunes are waiting",
+   "bad_placeholder"
+  ],
+  [
+   "evening",
+   "Evening, {name}! Let's wrap up too late",
+   "wrong_slot"
+  ],
+  [
+   "evening",
+   "Welcome back this evening, {name}! Time Time Time Time Make today",
+   "repetition"
+  ],
+  [
+   "evening",
+   "Hey there, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening! Nearly time time time time, {name}",
+   "repetition"
+  ],
+  [
+   "night",
+   "Hi tonight, {namenamename}! Take care outside",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namenamename}! Timeereereereere to next?",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Quiet night! Your next chapter awaits, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namename}! Your briefing has beengry",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight! The> Hi tonight, {namecount}",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening! Your next chapter awaits, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namename}! Nearly time time to rest",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namenamename}! Your news is waiting",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening, {namename}! Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namenamename}. Your high score awaits",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}. Your reading list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namename}! A A A A A A A A A A A A A new start awaits",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {name}. Nearly time time time",
+   "repetition"
+  ],
+  [
+   "night",
+   "Hi tonight, {name}. Pick up \"{resumeTitle}\", {percent} complete",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi, {name}! Your briefing has {appName} items",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namenamename}! Timeereereere to next?",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Quiet night, {name}. Your starditititititititit,  zero time",
+   "bad_chars"
+  ],
+  [
+   "night",
+   "Hey there, {namename}! One more, then rest",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Quiet night! Nearly time time time",
+   "repetition"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}! Let's build your skills",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namename}! Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namenamename}. Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening, {namename}. Your Your news is waiting",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight! Your reading list is ready, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namenamename}! Your wishlist is ready",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namenamename}! Let's end the day calmly",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namenamename}! A page or two?",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}. Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {name}. Headphonesnesnesnesnesnesnes on, {percent}",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight! Take it easy, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Quiet night! Smarter in in, {nameales are incoming",
+   "unbalanced"
+  ],
+  [
+   "night",
+   "Late evening, {namename}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late night! Let's Saturday, {name m m make it a good one",
+   "unbalanced"
+  ],
+  [
+   "night",
+   "Hey there, {namename}. Let's end the day calmly",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Quiet night, {namename}. Your bookmark is waiting",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}. Your reading list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Quiet night, {namenamename}! Nearly time time to rest",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namenamename}! Stay in the loop",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight! Take it easy, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namenamename}. Nearly time time to rest",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening, {namenamename}. Time for a quick break",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight! Time Time Time Time Time Time Time Time Time Time Time Time Time Time Time Time Time Time Time Time Time for a quick break",
+   "length"
+  ],
+  [
+   "night",
+   "Late evening, {namename}. Your bookmark is waiting",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}. One more, then rest",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namenamename}. Find something o'clock approaches",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening, {namenamename}! Let's end the day calmly",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight! Your reading list is ready, {namepercentpercent} days. Soilers",
+   "length"
+  ],
+  [
+   "night",
+   "Hi tonight, {namename}! New deals are in",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namename}! Yourhereere to next?",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late night, {namenamename}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namenamename}! Time Time Time Time for a good read",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Quiet night! The> Hello this evening, {namecount}",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening! The> Hello tonight, {namecount}",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}! Curiosity pays off",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening, {namename}. Time for a quick break",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namename}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namename}! Let's build your skills",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namename}. Let's end the day calmly",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}! Your wishlist is ready",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening, {namename}. Time for a quick break",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight! Keep your streak going, {namepercentpercent}",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi, {namenamename}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namename}! Your readingding list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}! Your high score awaits",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi, {namename}! A A A A A A A A A A A new start awaits",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namename}! Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening, {namename}! Your bookmark is waiting",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namename}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}! Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namename}! Your reading list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening, {namenamename}! Your readingding list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening, {namenamename}. Your Your news is waiting",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namename}. Nearly time time time",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namenamename}. Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}. Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Quiet night, {name}. Time Time Time Time Time Time Time Time Time for a quick break",
+   "length"
+  ],
+  [
+   "night",
+   "Hi tonight, {name}. Nearly time time time",
+   "repetition"
+  ],
+  [
+   "night",
+   "Hey there, {namename}! New deals are in",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening, {namenamename}! Time Time Time Time for a good read",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namename}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namename}. Nearly time time to rest",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namenamename}. One more, then rest",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Quiet night, {name}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namenamename}. Time Time for a good read",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namename}! Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namenamename}. Glad you'rere here",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening, {name}! Nearly time time time",
+   "repetition"
+  ],
+  [
+   "night",
+   "Hey there, {namenamename}. Stay in the loop",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi, {namename}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}. Let's end the day calmly",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namename}. Your Your high score awaits",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Quiet night, {namename}! Find your sound",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}! Your reading list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namename}! Pillow is getting jealous",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namename}. Nearly time to rest",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}! Check in only cried a walk",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namename}! Time Timeereereereereereereere to left off",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namenamename}! Your high score awaits",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namenamename}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Quiet night! Nearly time time time to rest, {namepercentpercentpercentpercentpercent}",
+   "length"
+  ],
+  [
+   "night",
+   "Hi tonight, {namename}! Pick up where you left off",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi, {namenamename}. Plan your next escape",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Quiet night, {namename}. Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Quiet night, {namename}! Time Time Time Time Time Time Time Time Time Time Time Timeere to celebrate",
+   "length"
+  ],
+  [
+   "night",
+   "Quiet night! Your your your book, {name}",
+   "repetition"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}. Time for a quick break",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namenamename}. Your Your Your bookmark is waiting",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namenamename}. Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight! Time Time Time Time Time Time Time Time Time Time Time Time Time Time Time Timeere to next?, {name}",
+   "length"
+  ],
+  [
+   "night",
+   "Hello tonight! Sleep is calling, {name Blanket mode: loading",
+   "unbalanced"
+  ],
+  [
+   "night",
+   "Late evening, {namenamename}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Late evening! P P P P Pillow is getting jealous, {name}",
+   "repetition"
+  ],
+  [
+   "night",
+   "Hello tonight! Take it easy, {namepercent}",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namename}! Your tunes are waiting",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Quiet night, {namename}. Glad you'rere here",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}! Your Your Your Your news is waiting",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namename}! Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi, {namename}! One more, then rest",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}. Let's keep moving",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight! Nearly time time time time, {name}",
+   "repetition"
+  ],
+  [
+   "night",
+   "Hey there, {namename}! Let's end the day calmly",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namenamename}. Your reading list is ready",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namename}! Your bookmark is waiting",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}. Let's end the day calmly",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namenamename}! Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hey there, {namename}! Your bookmark is waiting",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello tonight, {namename}! Let's end the day day",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight! Your Your Your bookmark is waiting, {name}",
+   "repetition"
+  ],
+  [
+   "night",
+   "Hello tonight, {namenamename}! Your hair says hello",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namename}! Take it easy",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namename}. Your next lesson awaits",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hi tonight, {namenamename}. Let's explore {appName} together",
+   "bad_placeholder"
+  ],
+  [
+   "night",
+   "Hello, {namename}! Let's end the day calmly",
+   "bad_placeholder"
+  ]
+ ]
+}
