@@ -33,7 +33,7 @@ def main():
     ap.add_argument("--out", required=True); ap.add_argument("--per-sit", type=int, default=40); ap.add_argument("--seeds", type=int, default=3)
     ap.add_argument("--temp", default="0.7"); ap.add_argument("--train", default=os.path.join(ROOT, "data/v5/train.txt"))
     ap.add_argument("--val", default=os.path.join(ROOT, "data/v5/val.txt")); ap.add_argument("--unseen", default=os.path.join(ROOT, "data/v5/test_unseen.txt"))
-    ap.add_argument("--old-train", default=os.path.join(ROOT, "data/train.txt")); ap.add_argument("--situations", default="")
+    ap.add_argument("--old-train", default=os.path.join(ROOT, "data/train.txt")); ap.add_argument("--situations", default=""); ap.add_argument("--regions", default=""); ap.add_argument("--mode", default="strict")
     a = ap.parse_args()
     tags = json.load(open(os.path.join(ROOT, "grammar/tags.json")))
     train_t = {split(l)[1] for l in read_lines(a.train)}
@@ -41,7 +41,9 @@ def main():
     old_sits = {split(l)[0][2] for l in read_lines(a.old_train)}
     by_sit = collections.defaultdict(set)
     for l in read_lines(a.unseen):
-        t, _ = split(l); by_sit[t[2]].add(tuple(t))
+        t, _ = split(l)
+        if a.regions and t[4] not in a.regions.split(','): continue
+        by_sit[t[2]].add(tuple(t))
     rng = random.Random(0)
     wanted = set(a.situations.split(",")) if a.situations else None
     res = {}; fails = []; uniq = set(); nov_train = nov_all = n_pass = 0
@@ -68,7 +70,7 @@ def main():
                 body = txt.strip()
                 lead = " ".join("<%s>" % x for x in t)
                 body = body[len(lead):].strip() if body.startswith(lead) else re.sub(r"^(\s*<[^<>\s]+>\s*){5}", "", body).strip()
-                ok, r = validate(body, sit, t[1], t[0], t[3], t[4], "strict")
+                ok, r = validate(body, sit, t[1], t[0], t[3], t[4], a.mode)
                 reasons[r] += 1; totals[r] += 1; totals["_n"] += 1
                 if seed == 1 and ok: raw += 1
                 if ok:

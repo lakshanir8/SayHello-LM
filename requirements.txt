@@ -1,0 +1,5 @@
+torch==2.14.1
+numpy==2.2.6
+sentencepiece==0.2.3
+# validators, tests and the grammar tools use only the Python standard library.
+# Node 22 for validators/js and weather; Kotlin 2.0 / JDK 11 for validators/kotlin and the Kotlin weather client.

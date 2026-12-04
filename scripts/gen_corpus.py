@@ -69,16 +69,6 @@ def split(text, sit): return int(hashlib.md5((sit + text).encode()).hexdigest(),
 def line_id(r): return hashlib.sha1("|".join(r).encode()).hexdigest()[:10]
 
 
-def review_markers():
-    # tokens that are not plain English: Hindi/Tamil words and festival names
-    toks = set()
-    for r in GRAMMAR["rules"]:
-        w = r["where"]
-        if w["region"][0] in ("ta", "hi", "in") or w["sit"][0].startswith("holiday_"):
-            pass
-    return toks
-
-
 NON_EN = None
 
 
