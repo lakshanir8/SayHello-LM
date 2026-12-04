@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="SayHello-LM" width="100%"></p>
 
+[![ci](https://github.com/lakshanir8/SayHello-LM/actions/workflows/ci.yml/badge.svg)](https://github.com/lakshanir8/SayHello-LM/actions/workflows/ci.yml) [![licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 **SayHello-LM** is a tiny generative language model (not an LLM) that writes one-line app greetings. A prompt of five control tags goes in, one short line comes out, a validator checks it, and a template line is the fallback. The model has 292,800 parameters, is 1.17 MB as float32 (332 KB as int8), and runs with Andrej Karpathy's llama2.c. This is version v3, English only.
 
 > **Status in one line:** on the validator, v3 passes 99.9 to 100% of raw lines per time slot (float32, 1,000 lines per slot, one try). Passing the validator does not mean a line is good writing. Phone speed is not measured. See [Limits](#limits).
