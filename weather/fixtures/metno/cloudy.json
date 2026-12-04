@@ -1,0 +1,30 @@
+{
+  "type": "Feature",
+  "properties": {
+    "meta": {
+      "units": {
+        "air_temperature": "celsius",
+        "wind_speed": "m/s"
+      }
+    },
+    "timeseries": [
+      {
+        "time": "2026-12-04T10:00:00Z",
+        "data": {
+          "instant": {
+            "details": {
+              "air_temperature": 22,
+              "relative_humidity": 60,
+              "wind_speed": 2.8
+            }
+          },
+          "next_1_hours": {
+            "summary": {
+              "symbol_code": "cloudy"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

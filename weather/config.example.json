@@ -1,0 +1,18 @@
+{
+  "commercial": true,
+  "providers": ["metno", "weatherapi", "openmeteo"],
+  "cacheTtlMinutes": 60,
+  "staleMaxMinutes": 180,
+  "coordinateDecimals": 1,
+  "backoffMinutes": 5,
+  "timeoutMs": 3000,
+  "thresholds": {
+    "hotC": 35, "heatwaveC": 40, "coldC": 10,
+    "humidPercent": 80, "humidMinC": 28,
+    "windyKmh": 30,
+    "pleasantMinC": 20, "pleasantMaxC": 30, "pleasantMaxHumidity": 70, "pleasantMaxWindKmh": 20,
+    "smoggyAqi": 150
+  },
+  "severeTags": ["storm", "heatwave", "smoggy"],
+  "chance": { "normal": 0.33, "severe": 0.6 }
+}

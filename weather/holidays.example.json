@@ -1,0 +1,6 @@
+{
+  "dates_pending": true,
+  "note": "Festival dates change every year and were NOT verified against an official calendar. No date is listed. Fill from an official source, cite it in docs/WEATHER.md, then set dates_pending to false.",
+  "year": null,
+  "dates": {}
+}

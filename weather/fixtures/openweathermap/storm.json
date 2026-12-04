@@ -1,0 +1,16 @@
+{
+  "weather": [
+    {
+      "id": 211,
+      "main": "thunderstorm",
+      "description": "thunderstorm"
+    }
+  ],
+  "main": {
+    "temp": 27,
+    "humidity": 85
+  },
+  "wind": {
+    "speed": 8.3
+  }
+}

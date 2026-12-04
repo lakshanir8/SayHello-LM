@@ -1,0 +1,14 @@
+{
+  "location": {
+    "name": "Fixture"
+  },
+  "current": {
+    "temp_c": 20,
+    "humidity": 85,
+    "wind_kph": 8,
+    "condition": {
+      "text": "Light drizzle",
+      "code": 1153
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "weather": [
+    {
+      "id": 741,
+      "main": "fog",
+      "description": "fog"
+    }
+  ],
+  "main": {
+    "temp": 14,
+    "humidity": 98
+  },
+  "wind": {
+    "speed": 1.1
+  }
+}

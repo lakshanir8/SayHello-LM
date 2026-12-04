@@ -1,0 +1,9 @@
+{
+  "current": {
+    "time": "2026-12-04T10:00",
+    "temperature_2m": 28,
+    "weather_code": 3,
+    "relative_humidity_2m": 80,
+    "wind_speed_10m": 10
+  }
+}

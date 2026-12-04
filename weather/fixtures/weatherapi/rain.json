@@ -1,0 +1,14 @@
+{
+  "location": {
+    "name": "Fixture"
+  },
+  "current": {
+    "temp_c": 24,
+    "humidity": 90,
+    "wind_kph": 12,
+    "condition": {
+      "text": "Moderate rain",
+      "code": 1189
+    }
+  }
+}

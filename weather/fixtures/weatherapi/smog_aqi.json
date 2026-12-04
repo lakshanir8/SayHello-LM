@@ -1,0 +1,15 @@
+{
+  "current": {
+    "temp_c": 30,
+    "humidity": 40,
+    "wind_kph": 8,
+    "condition": {
+      "text": "Sunny",
+      "code": 1000
+    },
+    "air_quality": {
+      "us-epa-index": 4,
+      "pm2_5": 80.2
+    }
+  }
+}

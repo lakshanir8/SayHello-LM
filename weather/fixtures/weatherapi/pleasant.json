@@ -1,0 +1,14 @@
+{
+  "location": {
+    "name": "Fixture"
+  },
+  "current": {
+    "temp_c": 23,
+    "humidity": 55,
+    "wind_kph": 10,
+    "condition": {
+      "text": "Sunny",
+      "code": 1000
+    }
+  }
+}

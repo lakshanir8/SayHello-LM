@@ -1,0 +1,14 @@
+{
+  "location": {
+    "name": "Fixture"
+  },
+  "current": {
+    "temp_c": 27,
+    "humidity": 85,
+    "wind_kph": 30,
+    "condition": {
+      "text": "Moderate or heavy rain with thunder",
+      "code": 1276
+    }
+  }
+}

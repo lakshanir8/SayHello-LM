@@ -1,0 +1,14 @@
+{
+  "location": {
+    "name": "Fixture"
+  },
+  "current": {
+    "temp_c": 14,
+    "humidity": 98,
+    "wind_kph": 4,
+    "condition": {
+      "text": "Fog",
+      "code": 1135
+    }
+  }
+}

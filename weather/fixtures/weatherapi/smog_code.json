@@ -1,0 +1,11 @@
+{
+  "current": {
+    "temp_c": 30,
+    "humidity": 40,
+    "wind_kph": 8,
+    "condition": {
+      "text": "Smog",
+      "code": 1039
+    }
+  }
+}

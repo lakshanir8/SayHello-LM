@@ -1,0 +1,15 @@
+{
+  "weather": [
+    {
+      "id": 721,
+      "main": "Haze"
+    }
+  ],
+  "main": {
+    "temp": 30,
+    "humidity": 40
+  },
+  "wind": {
+    "speed": 2.2
+  }
+}
