@@ -1,0 +1,3630 @@
+{
+ "settings": {
+  "bin": "/home/sandbox/work/llama2.c/run",
+  "model": "/tmp/v5_f32.bin",
+  "tok": "/home/sandbox/work/llama2.c/data/tok1024.bin",
+  "out": "reports/eval_v5_f32_oldgen.json",
+  "per_sit": 40,
+  "seeds": 3,
+  "temp": "0.7",
+  "train": "/home/sandbox/work/SayHello-LM/scripts/../data/v5/train.txt",
+  "val": "/home/sandbox/work/SayHello-LM/scripts/../data/v5/val.txt",
+  "unseen": "/home/sandbox/work/SayHello-LM/scripts/../data/v5/test_unseen.txt",
+  "old_train": "/home/sandbox/work/SayHello-LM/scripts/../data/train.txt",
+  "situations": "birthday,briefing,completed,count,day_friday,day_monday,day_saturday,day_sunday,day_thursday,day_tuesday,day_wednesday,day_weekend,firstVisit,goalReached,holiday_christmas,holiday_eid,holiday_newYear,milestone,resume,returning,streak,streakBroken,timeOfDay,weather_clear,weather_cloudy,weather_cold,weather_fog,weather_hot,weather_humid,weather_rain,weather_snow,weather_storm",
+  "regions": "gen",
+  "mode": "strict"
+ },
+ "summary": {
+  "outputs": 2889,
+  "pass_rate_all_seeds": 0.8407753547940464,
+  "placeholder_correct": 0.9979231568016614,
+  "control_leak": 0.0,
+  "blocked_tone_outputs": 0,
+  "guilt_outputs": 0,
+  "medical_outputs": 0,
+  "severe_humor_outputs": 0,
+  "novel_not_in_train": 0.24578015644298065,
+  "novel_not_in_train_val_test": 0.0,
+  "unique_per_1000_passing": 99.21778509674763,
+  "weakest_new": null,
+  "weakest_old": [
+   "holiday_newYear",
+   0.11764705882352941,
+   0.11764705882352941
+  ],
+  "reason_totals": {
+   "template_not_in_grammar": 344,
+   "exclamation_not_allowed": 47,
+   "tail_not_for_slot": 60,
+   "opener_not_for_slot": 3,
+   "placeholder_not_for_situation": 6
+  }
+ },
+ "per_situation": {
+  "birthday": {
+   "old": true,
+   "prompts": 39,
+   "raw_pass": 0.9743589743589743,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 16,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "briefing": {
+   "old": true,
+   "prompts": 31,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  },
+  "completed": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "count": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_friday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.21875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 31,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_monday": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 2,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_saturday": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 0.9444444444444444,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_sunday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_thursday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "day_tuesday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "day_wednesday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.9375,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 11,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_weekend": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  },
+  "firstVisit": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 14,
+    "exclamation_not_allowed": 1
+   }
+  },
+  "goalReached": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.9,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 6,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "holiday_christmas": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "holiday_eid": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 0.9444444444444444,
+   "best_of_3": 0.9444444444444444,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 18,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "holiday_newYear": {
+   "old": true,
+   "prompts": 17,
+   "raw_pass": 0.11764705882352941,
+   "best_of_3": 0.11764705882352941,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 49
+   }
+  },
+  "milestone": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "resume": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.4375,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 29
+   }
+  },
+  "returning": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.675,
+   "best_of_3": 0.975,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 14,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "streak": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.425,
+   "best_of_3": 0.9,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 31,
+    "exclamation_not_allowed": 1
+   }
+  },
+  "streakBroken": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.4375,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 18,
+    "exclamation_not_allowed": 1
+   }
+  },
+  "timeOfDay": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.375,
+   "best_of_3": 0.5,
+   "placeholder_ok": 0.95,
+   "control_leak": 0.0,
+   "reasons": {
+    "tail_not_for_slot": 60,
+    "opener_not_for_slot": 3,
+    "placeholder_not_for_situation": 6,
+    "exclamation_not_allowed": 3
+   }
+  },
+  "weather_clear": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 0.96875,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 3
+   }
+  },
+  "weather_cloudy": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "weather_cold": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_fog": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.75,
+   "best_of_3": 0.75,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 52,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_hot": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.625,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 26,
+    "exclamation_not_allowed": 1
+   }
+  },
+  "weather_humid": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "weather_rain": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_snow": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.5625,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 27,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_storm": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  }
+ },
+ "fails": [
+  [
+   "birthday",
+   "anytime notes birthday formal gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime learning birthday humor gen",
+   3,
+   "Many happy returns, {name}. We'll be right here",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime shopping birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime notes birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime music birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime generic birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime meditation birthday plain gen",
+   1,
+   "Wishing you a great birthday, {name}! Have a wonderful day",
+   "exclamation_not_allowed"
+  ],
+  [
+   "birthday",
+   "anytime meditation birthday plain gen",
+   2,
+   "Happy birthday, {name}! Enjoy your special day",
+   "exclamation_not_allowed"
+  ],
+  [
+   "birthday",
+   "anytime food birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime travel birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime fitness birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime social birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime games birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime news birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime productivity birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime productivity birthday formal gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime video birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime books birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "completed",
+   "anytime meditation completed plain gen",
+   1,
+   "Great job, {name}! \"{justCompleted}\" is complete",
+   "exclamation_not_allowed"
+  ],
+  [
+   "completed",
+   "anytime meditation completed plain gen",
+   3,
+   "Finished, {name}! \"{justCompleted}\" is done",
+   "exclamation_not_allowed"
+  ],
+  [
+   "count",
+   "anytime meditation count plain gen",
+   1,
+   "Hey, {name}! {count} updates since last time",
+   "exclamation_not_allowed"
+  ],
+  [
+   "count",
+   "anytime meditation count plain gen",
+   3,
+   "Hello, {name}! {count} new updates are waiting",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_friday",
+   "anytime books day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime ride day_friday plain gen",
+   3,
+   "Happy Friday, {name}! Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime games day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime fitness day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime productivity day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime games day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime health day_friday plain gen",
+   3,
+   "Happy Friday, {name}! Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime food day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime generic day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime learning day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime video day_friday plain gen",
+   3,
+   "Happy Friday, {name}! Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime travel day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime fitness day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime social day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime productivity day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime finance day_friday plain gen",
+   3,
+   "Happy Friday, {name}! Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime books day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime news day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime video day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime notes day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime generic day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime shopping day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime meditation day_friday plain gen",
+   2,
+   "Friday, {name}! Finish strong",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_friday",
+   "anytime meditation day_friday plain gen",
+   3,
+   "Happy Friday, {name}! Freedom is near",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_friday",
+   "anytime food day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime social day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime music day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime music day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime shopping day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime notes day_friday humor gen",
+   2,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime learning day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime travel day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime news day_friday plain gen",
+   3,
+   "Happy Friday, {name}! Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime notes day_monday plain gen",
+   2,
+   "Happy Monday, {name}! Weekend is knocking",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime productivity day_monday plain gen",
+   2,
+   "Happy Monday, {name}! Weekend is knocking",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime meditation day_monday plain gen",
+   2,
+   "Monday, {name}! A fresh start",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_monday",
+   "anytime meditation day_monday plain gen",
+   3,
+   "It's Monday, {name}! Enjoy it",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_saturday",
+   "anytime meditation day_saturday plain gen",
+   1,
+   "Saturday, {name}! Enjoy it",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_saturday",
+   "anytime meditation day_saturday plain gen",
+   2,
+   "It's Saturday, {name}! Enjoy it",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_sunday",
+   "anytime meditation day_sunday plain gen",
+   2,
+   "Sunday, {name}! Take it easy",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_sunday",
+   "anytime meditation day_sunday plain gen",
+   3,
+   "Sunday, {name}! Take it easy",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_thursday",
+   "anytime meditation day_thursday plain gen",
+   1,
+   "Thursday check-in, {name}! Nearly there",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_tuesday",
+   "anytime meditation day_tuesday plain gen",
+   2,
+   "Tuesday check-in, {name}! Make it count",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_wednesday",
+   "anytime books day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime learning day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime productivity day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime notes day_wednesday humor gen",
+   1,
+   "Wednesday has arrived, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime fitness day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime news day_wednesday humor gen",
+   1,
+   "Wednesday has arrived, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime news day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime meditation day_wednesday plain gen",
+   2,
+   "Happy Wednesday, {name}! Halfway through the week",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_wednesday",
+   "anytime meditation day_wednesday plain gen",
+   3,
+   "Good Wednesday, {name}! Halfway through the week",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_wednesday",
+   "anytime games day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime music day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime travel day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime generic day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime books firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime video firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime social firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime notes firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime travel firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime food firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime generic firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime music firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime news firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime fitness firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime learning firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime games firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime productivity firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime shopping firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime meditation firstVisit plain gen",
+   2,
+   "Hey there, {name}! Let's explore {appName} together",
+   "exclamation_not_allowed"
+  ],
+  [
+   "goalReached",
+   "anytime learning goalReached motivational gen",
+   1,
+   "Goal reached, {name}! Proud of you",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime learning goalReached motivational gen",
+   2,
+   "Goal complete, {name}! Show-off. We love it",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime meditation goalReached short gen",
+   1,
+   "Goal reached! Brilliant",
+   "exclamation_not_allowed"
+  ],
+  [
+   "goalReached",
+   "anytime meditation goalReached short gen",
+   2,
+   "Target hit! Proud",
+   "exclamation_not_allowed"
+  ],
+  [
+   "goalReached",
+   "anytime productivity goalReached motivational gen",
+   1,
+   "Goal reached, {name}! Proud of you",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime productivity goalReached motivational gen",
+   2,
+   "Goal complete, {name}! Show-off. We love it",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime books goalReached motivational gen",
+   1,
+   "Goal reached, {name}! Proud of you",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime books goalReached motivational gen",
+   2,
+   "Goal complete, {name}! Show-off. We love it",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_christmas",
+   "anytime meditation holiday_christmas plain gen",
+   2,
+   "Merry Christmas, {name}! Wishing you warmth and joy",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_eid",
+   "anytime food holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime social holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime games holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime music holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime health holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime news holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime productivity holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime ride holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime meditation holiday_eid plain gen",
+   1,
+   "Eid Mubarak, {name}! Enjoy the celebrations",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_eid",
+   "anytime meditation holiday_eid plain gen",
+   2,
+   "Eid Mubarak, {name}! Enjoy the celebrations",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_eid",
+   "anytime meditation holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime learning holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime generic holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime notes holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime video holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime shopping holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime finance holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime fitness holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime books holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime travel holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime books holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime books holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime books holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime notes holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime notes holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime notes holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime productivity holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime productivity holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime social holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime social holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime social holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime generic holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime generic holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime generic holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime ride holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime ride holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime ride holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime video holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime video holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime video holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime music holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime music holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime music holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime fitness holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime fitness holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime fitness holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime games holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime games holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime games holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime learning holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime learning holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime finance holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime finance holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime finance holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime food holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime food holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime food holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime news holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime news holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime news holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime health holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime health holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime health holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime shopping holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime shopping holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime shopping holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime travel holiday_newYear plain gen",
+   1,
+   "Happy New Year, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime travel holiday_newYear plain gen",
+   2,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_newYear",
+   "anytime travel holiday_newYear plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "milestone",
+   "anytime meditation milestone plain gen",
+   2,
+   "You did it, {name}! {milestone} is yours",
+   "exclamation_not_allowed"
+  ],
+  [
+   "milestone",
+   "anytime meditation milestone plain gen",
+   3,
+   "Big moment, {name}! You reached {milestone}",
+   "exclamation_not_allowed"
+  ],
+  [
+   "resume",
+   "anytime social resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime shopping resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime shopping resume plain gen",
+   3,
+   "Welcome back, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime news resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime music resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime games resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime generic resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime generic resume plain gen",
+   3,
+   "Welcome back, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime finance resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime finance resume plain gen",
+   3,
+   "Welcome back, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime travel resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime learning resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime learning resume plain gen",
+   3,
+   "Welcome back, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime fitness resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime fitness resume plain gen",
+   3,
+   "Welcome back, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime food resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime video resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime notes resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime notes resume plain gen",
+   3,
+   "Welcome back, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime productivity resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime productivity resume plain gen",
+   3,
+   "Welcome back, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime books resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime books resume plain gen",
+   3,
+   "Welcome back, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime ride resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime ride resume plain gen",
+   3,
+   "Welcome back, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime health resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime health resume plain gen",
+   3,
+   "Welcome back, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime meditation resume plain gen",
+   1,
+   "Hey, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "resume",
+   "anytime meditation resume plain gen",
+   3,
+   "Welcome back, {name}. Pick up \"{resumeTitle}\", {percent} done",
+   "template_not_in_grammar"
+  ],
+  [
+   "returning",
+   "anytime meditation returning plain gen",
+   1,
+   "Hey, you're back, {name}. Glad you're here",
+   "template_not_in_grammar"
+  ],
+  [
+   "returning",
+   "anytime meditation returning plain gen",
+   2,
+   "Good to see you again, {name}! We saved your spot",
+   "exclamation_not_allowed"
+  ],
+  [
+   "returning",
+   "anytime meditation returning plain gen",
+   3,
+   "Nice to see you again, {name}! Glad you're back",
+   "exclamation_not_allowed"
+  ],
+  [
+   "returning",
+   "anytime travel returning plain gen",
+   1,
+   "Hey, you're back, {name}. Glad you're here",
+   "template_not_in_grammar"
+  ],
+  [
+   "returning",
+   "anytime video returning plain gen",
+   1,
+   "Hey, you're back, {name}. Glad you're here",
+   "template_not_in_grammar"
+  ],
+  [
+   "returning",
+   "anytime music returning plain gen",
+   1,
+   "Hey, you're back, {name}. Glad you're here",
+   "template_not_in_grammar"
+  ],
+  [
+   "returning",
+   "anytime learning returning plain gen",
+   1,
+   "Hey, you're back, {name}. Glad you're here",
+   "template_not_in_grammar"
+  ],
+  [
+   "returning",
+   "anytime social returning plain gen",
+   1,
+   "Hey, you're back, {name}. Glad you're here",
+   "template_not_in_grammar"
+  ],
+  [
+   "returning",
+   "anytime books returning plain gen",
+   1,
+   "Hey, you're back, {name}. Glad you're here",
+   "template_not_in_grammar"
+  ],
+  [
+   "returning",
+   "anytime books returning plain gen",
+   2,
+   "Good to see you again, {name}! Glad you're here",
+   "template_not_in_grammar"
+  ],
+  [
+   "returning",
+   "anytime health returning plain gen",
+   1,
+   "Hey, you're back, {name}. Glad you're here",
+   "template_not_in_grammar"
+  ],
+  [
+   "returning",
+   "anytime food returning plain gen",
+   1,
+   "Hey, you're back, {name}. Glad you're here",
+   "template_not_in_grammar"
+  ],
+  [
+   "returning",
+   "anytime notes returning plain gen",
+   1,
+   "Hey, you're back, {name}. Glad you're here",
+   "template_not_in_grammar"
+  ],
+  [
+   "returning",
+   "anytime shopping returning plain gen",
+   1,
+   "Hey, you're back, {name}. Glad you're here",
+   "template_not_in_grammar"
+  ],
+  [
+   "returning",
+   "anytime generic returning plain gen",
+   1,
+   "Hey, you're back, {name}. Glad you're here",
+   "template_not_in_grammar"
+  ],
+  [
+   "returning",
+   "anytime news returning plain gen",
+   1,
+   "Hey, you're back, {name}. Glad you're here",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime music streak humor gen",
+   1,
+   "On a roll, {name}! {days} days, one tap to continue",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime travel streak humor gen",
+   1,
+   "On a roll, {name}! {days} days, one tap to continue",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime productivity streak humor gen",
+   1,
+   "On a roll, {name}! {days} days, one tap to continue",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime books streak motivational gen",
+   1,
+   "Steady wins, {name}! {days} days of fame are waiting",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime books streak motivational gen",
+   2,
+   "Keep it up, {name}. {days} days and counting",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime books streak motivational gen",
+   3,
+   "On a roll, {name}. {days} days and counting",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime generic streak humor gen",
+   1,
+   "On a roll, {name}! {days} days, one tap to continue",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime fitness streak humor gen",
+   1,
+   "On a roll, {name}! {days} days, one tap to continue",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime news streak formal gen",
+   1,
+   "Streak update. {days} days of steady effort, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime notes streak humor gen",
+   1,
+   "On a roll, {name}! {days} days, one tap to continue",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime productivity streak formal gen",
+   1,
+   "Streak update. {days} days of steady effort, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime news streak humor gen",
+   1,
+   "On a roll, {name}! {days} days, one tap to continue",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime finance streak formal gen",
+   1,
+   "Streak update. {days} days of steady effort, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime video streak humor gen",
+   1,
+   "On a roll, {name}! {days} days, one tap to continue",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime learning streak formal gen",
+   1,
+   "Streak update. {days} days of steady effort, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime productivity streak motivational gen",
+   1,
+   "Streak alive, {name}. {days} days of fame are waiting",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime productivity streak motivational gen",
+   2,
+   "Keep it up, {name}. {days} days and counting",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime productivity streak motivational gen",
+   3,
+   "On a roll, {name}. {days} days and counting",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime shopping streak humor gen",
+   1,
+   "On a roll, {name}! {days} days, one tap to continue",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime fitness streak motivational gen",
+   1,
+   "Steady wins, {name}! {days} days of fame are waiting",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime fitness streak motivational gen",
+   2,
+   "Keep it up, {name}. {days} days and counting",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime fitness streak motivational gen",
+   3,
+   "On a roll, {name}. {days} days and counting",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime meditation streak plain gen",
+   3,
+   "On a roll, {name}! {days} days and counting",
+   "exclamation_not_allowed"
+  ],
+  [
+   "streak",
+   "anytime generic streak formal gen",
+   1,
+   "Streak update. {days} days of steady effort, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime health streak formal gen",
+   1,
+   "Streak update. {days} days of steady effort, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime books streak humor gen",
+   1,
+   "On a roll, {name}! {days} days, one tap to continue",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime notes streak formal gen",
+   1,
+   "Streak update. {days} days of steady effort, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime learning streak motivational gen",
+   1,
+   "Streak alive, {name}. {days} days of fame are waiting",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime learning streak motivational gen",
+   2,
+   "Keep it up, {name}. {days} days and counting",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime learning streak motivational gen",
+   3,
+   "On a roll, {name}. {days} days and counting",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime social streak humor gen",
+   1,
+   "On a roll, {name}! {days} days, one tap to continue",
+   "template_not_in_grammar"
+  ],
+  [
+   "streak",
+   "anytime learning streak humor gen",
+   1,
+   "On a roll, {name}! {days} days, one tap to continue",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime notes streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime ride streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime games streakBroken plain gen",
+   1,
+   "Fresh start, {name}. Streaks reboot, so do we",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime finance streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime health streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime social streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime productivity streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime video streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime shopping streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime news streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime books streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime music streakBroken plain gen",
+   1,
+   "Fresh start, {name}. Streaks reboot, so do we",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime fitness streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime learning streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime travel streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime meditation streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime meditation streakBroken plain gen",
+   3,
+   "Let's go again, {name}! Let's build it back",
+   "exclamation_not_allowed"
+  ],
+  [
+   "streakBroken",
+   "anytime food streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "streakBroken",
+   "anytime generic streakBroken plain gen",
+   1,
+   "Fresh start, {name}. New places to explore",
+   "template_not_in_grammar"
+  ],
+  [
+   "timeOfDay",
+   "morning shopping timeOfDay humor gen",
+   1,
+   "Hello, {name}. The couch can wait",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning shopping timeOfDay humor gen",
+   2,
+   "Good morning, {name}. The moon says go to bed",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning shopping timeOfDay humor gen",
+   3,
+   "Rise and shine! Your watchlist is ready, {name}",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "night books timeOfDay humor gen",
+   1,
+   "Hi tonight, {name}! Pyjamas are calling",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "evening finance timeOfDay plain gen",
+   1,
+   "Welcome, {name}. Nearly time to rest",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "evening finance timeOfDay plain gen",
+   2,
+   "Hello this evening, {name}. Your playlist is ready",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "evening finance timeOfDay plain gen",
+   3,
+   "Hey there, {name}. Your trip options are ready",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "afternoon games timeOfDay humor gen",
+   1,
+   "Hi this afternoon, {name}! Brain still booting",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "afternoon games timeOfDay humor gen",
+   2,
+   "Fresh afternoon, {name}. Brain still booting",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "afternoon games timeOfDay humor gen",
+   3,
+   "Hello this afternoon! Post-lunch slump incoming, {name}",
+   "opener_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "evening productivity timeOfDay plain gen",
+   1,
+   "Welcome, {name}. Pick up where you left off",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "evening productivity timeOfDay plain gen",
+   3,
+   "Hey there, {name}. Your briefing has {count} items",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "morning books timeOfDay plain gen",
+   1,
+   "Fresh morning, {name}. Small steps add up",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning books timeOfDay plain gen",
+   2,
+   "Morning, {name}. Pace yourself",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning books timeOfDay plain gen",
+   3,
+   "Rise and shine! Let's keep moving, {name}",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight shopping timeOfDay humor gen",
+   1,
+   "Burning the midnight oil, {name}! Your briefing has {count} items",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "lateNight shopping timeOfDay humor gen",
+   2,
+   "Night owl, {name}! Pillow is getting jealous",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight shopping timeOfDay humor gen",
+   3,
+   "Hey there, {name}. Breakfast counts as progress",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning video timeOfDay plain gen",
+   1,
+   "Fresh morning, {name}. Pace yourself",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning video timeOfDay plain gen",
+   2,
+   "Morning, {name}. Pace yourself",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning video timeOfDay plain gen",
+   3,
+   "Rise and shine! Let's keep moving, {name}",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight learning timeOfDay plain gen",
+   2,
+   "Late night, {name}. Let's end the day calmly",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight learning timeOfDay plain gen",
+   3,
+   "Hello, {name}! Time to unwind",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight meditation timeOfDay plain gen",
+   1,
+   "Night owl, {name}. Rest is important too",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight meditation timeOfDay plain gen",
+   2,
+   "Late night, {name}. Let's end the day calmly",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight meditation timeOfDay plain gen",
+   3,
+   "Hello, {name}! One more, then rest",
+   "exclamation_not_allowed"
+  ],
+  [
+   "timeOfDay",
+   "night notes timeOfDay humor gen",
+   1,
+   "Hi tonight, {name}! Pyjamas are calling",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight productivity timeOfDay plain gen",
+   1,
+   "Night owl, {name}. Time to unwind",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight productivity timeOfDay plain gen",
+   2,
+   "Late night, {name}. Let's end the day calmly",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight productivity timeOfDay plain gen",
+   3,
+   "Hello, {name}! Time to unwind",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "afternoon social timeOfDay humor gen",
+   1,
+   "Hi this afternoon, {name}! Brain still booting",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "afternoon social timeOfDay humor gen",
+   2,
+   "Fresh afternoon, {name}. Brain still booting",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "afternoon social timeOfDay humor gen",
+   3,
+   "Hello this afternoon! Post-lunch slump incoming, {name}",
+   "opener_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "night meditation timeOfDay plain gen",
+   1,
+   "Hi tonight, {name}! Settle in and breathe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "timeOfDay",
+   "night meditation timeOfDay plain gen",
+   2,
+   "Hello tonight, {name}! Let's end the day calmly",
+   "exclamation_not_allowed"
+  ],
+  [
+   "timeOfDay",
+   "night meditation timeOfDay plain gen",
+   3,
+   "Quiet night, {name}. Your tasks are lined up",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight news timeOfDay humor gen",
+   1,
+   "Burning the midnight oil, {name}! Your briefing has {count} items",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "lateNight news timeOfDay humor gen",
+   2,
+   "Night owl, {name}! Pillow is getting jealous",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight news timeOfDay humor gen",
+   3,
+   "Hey there, {name}. Breakfast counts as progress",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "evening generic timeOfDay plain gen",
+   1,
+   "Welcome, {name}. Nearly time to rest",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "evening generic timeOfDay plain gen",
+   2,
+   "Hello this evening, {name}. Your playlist is ready",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "evening generic timeOfDay plain gen",
+   3,
+   "Hey there, {name}. Your briefing has {count} items",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "morning fitness timeOfDay plain gen",
+   1,
+   "Fresh morning, {name}. Small steps add up",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning fitness timeOfDay plain gen",
+   2,
+   "Good morning, {name}. Let's end the day calmly",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning fitness timeOfDay plain gen",
+   3,
+   "Rise and shine! Let's keep moving, {name}",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "evening games timeOfDay humor gen",
+   1,
+   "Hello this evening, {name}! Your summary is ready",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "evening games timeOfDay humor gen",
+   2,
+   "Welcome back this evening, {name}. Plot twist: you're here",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "evening games timeOfDay humor gen",
+   3,
+   "Evening, {name}. Your notes are feeling neglected",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "evening social timeOfDay plain gen",
+   1,
+   "Welcome back this evening, {name}! Your focus list is ready",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "evening social timeOfDay plain gen",
+   2,
+   "Hello this evening, {name}. Your playlist is ready",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "evening social timeOfDay plain gen",
+   3,
+   "Hey there, {name}. Your briefing has {count} items",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "lateNight notes timeOfDay humor gen",
+   1,
+   "Burning the midnight oil, {name}! Your briefing has {count} items",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "lateNight notes timeOfDay humor gen",
+   2,
+   "Night owl, {name}! Pillow is getting jealous",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight notes timeOfDay humor gen",
+   3,
+   "Hey there, {name}. Breakfast counts as progress",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight books timeOfDay plain gen",
+   2,
+   "Late night, {name}. Let's end the day calmly",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight books timeOfDay plain gen",
+   3,
+   "Hello, {name}! Time to unwind",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "night productivity timeOfDay plain gen",
+   1,
+   "Hi tonight, {name}! Settle in and breathe",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "night shopping timeOfDay humor gen",
+   1,
+   "Hi tonight, {name}! Pyjamas are calling",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning fitness timeOfDay humor gen",
+   2,
+   "Good morning, {name}. The moon says go to bed",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning fitness timeOfDay humor gen",
+   3,
+   "Rise and shine! Your watchlist is judging you, {name}",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning music timeOfDay humor gen",
+   1,
+   "Hello, {name}. The couch can wait",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning music timeOfDay humor gen",
+   2,
+   "Good morning, {name}. The moon says go to bed",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning music timeOfDay humor gen",
+   3,
+   "Rise and shine! Your watchlist is ready, {name}",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning generic timeOfDay humor gen",
+   1,
+   "Hello, {name}. The couch can wait",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning generic timeOfDay humor gen",
+   2,
+   "Good morning, {name}. The moon says go to bed",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "morning generic timeOfDay humor gen",
+   3,
+   "Rise and shine! Your watchlist is ready, {name}",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "afternoon notes timeOfDay humor gen",
+   1,
+   "Hi this afternoon, {name}! Brain still booting",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "afternoon notes timeOfDay humor gen",
+   2,
+   "Afternoon, {name}. Brain still booting",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "afternoon notes timeOfDay humor gen",
+   3,
+   "Hello this afternoon! Post-lunch slump incoming, {name}",
+   "opener_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "night learning timeOfDay motivational gen",
+   1,
+   "Hi, {name}. Adventure is calling",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "night learning timeOfDay motivational gen",
+   2,
+   "Hello tonight, {name}! Small savings add up",
+   "tail_not_for_slot"
+  ],
+  [
+   "timeOfDay",
+   "night learning timeOfDay motivational gen",
+   3,
+   "Quiet night, {name}! Your news is fresh",
+   "tail_not_for_slot"
+  ],
+  [
+   "weather_clear",
+   "anytime meditation weather_clear plain gen",
+   1,
+   "Clear skies, {name}! Currently {temp}",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_clear",
+   "anytime meditation weather_clear plain gen",
+   2,
+   "Lovely weather, {name}! Step outside for a bit",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_clear",
+   "anytime meditation weather_clear plain gen",
+   3,
+   "Lovely weather, {name}! Step outside for a bit",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_cloudy",
+   "anytime meditation weather_cloudy plain gen",
+   2,
+   "Overcast out there, {name}! Cosy light",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_cold",
+   "anytime meditation weather_cold plain gen",
+   1,
+   "Chilly out there, {name}! It's {temp} outside",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_cold",
+   "anytime meditation weather_cold plain gen",
+   3,
+   "It's freezing, {name}! Stay cosy",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_fog",
+   "anytime news weather_fog humor gen",
+   2,
+   "Misty outside, {name}. Perfect",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime news weather_fog humor gen",
+   3,
+   "Low visibility, {name}! Drive safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime games weather_fog humor gen",
+   2,
+   "Misty outside, {name}. Perfect",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime games weather_fog humor gen",
+   3,
+   "Low visibility, {name}! Drive safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime books weather_fog humor gen",
+   1,
+   "Misty outside, {name}! The clouds are just sprinkling",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime books weather_fog humor gen",
+   2,
+   "Misty outside, {name}. Perfect",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime books weather_fog humor gen",
+   3,
+   "Low visibility, {name}! Drive safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime fitness weather_fog humor gen",
+   1,
+   "Misty outside, {name}! The clouds are just sprinkling",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime fitness weather_fog humor gen",
+   2,
+   "Misty outside, {name}. Perfect",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime fitness weather_fog humor gen",
+   3,
+   "Low visibility, {name}! Drive safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime notes weather_fog humor gen",
+   1,
+   "Misty outside, {name}! The clouds are just sprinkling",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime notes weather_fog humor gen",
+   2,
+   "Misty outside, {name}. Perfect",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime notes weather_fog humor gen",
+   3,
+   "Low visibility, {name}! Drive safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime shopping weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime productivity weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime travel weather_fog humor gen",
+   2,
+   "Misty outside, {name}. Perfect",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime travel weather_fog humor gen",
+   3,
+   "Low visibility, {name}! Drive safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime food weather_fog humor gen",
+   2,
+   "Misty outside, {name}. Perfect",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime food weather_fog humor gen",
+   3,
+   "Low visibility, {name}! Drive safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime learning weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime video weather_fog humor gen",
+   2,
+   "Misty outside, {name}. Rain, but make it gentle",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime video weather_fog humor gen",
+   3,
+   "Low visibility, {name}! Drive safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime food weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime generic weather_fog humor gen",
+   1,
+   "Misty outside, {name}! The clouds are just sprinkling",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime generic weather_fog humor gen",
+   2,
+   "Misty outside, {name}. Perfect",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime generic weather_fog humor gen",
+   3,
+   "Low visibility, {name}! Drive safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime travel weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime video weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime music weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime social weather_fog humor gen",
+   2,
+   "Misty outside, {name}. Rain, but make it gentle",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime social weather_fog humor gen",
+   3,
+   "Low visibility, {name}! Drive safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime music weather_fog humor gen",
+   2,
+   "Misty outside, {name}. Rain, but make it gentle",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime music weather_fog humor gen",
+   3,
+   "Low visibility, {name}! Drive safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime news weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime books weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime generic weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime fitness weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime learning weather_fog humor gen",
+   1,
+   "Misty outside, {name}! The clouds are just sprinkling",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime learning weather_fog humor gen",
+   2,
+   "Misty outside, {name}. Perfect",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime learning weather_fog humor gen",
+   3,
+   "Low visibility, {name}! Drive safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime ride weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime games weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime productivity weather_fog humor gen",
+   1,
+   "Misty outside, {name}! The clouds are just sprinkling",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime productivity weather_fog humor gen",
+   2,
+   "Misty outside, {name}. Perfect",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime productivity weather_fog humor gen",
+   3,
+   "Low visibility, {name}! Drive safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime social weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime finance weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime meditation weather_fog plain gen",
+   1,
+   "Misty outside, {name}! Take care",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_fog",
+   "anytime meditation weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime meditation weather_fog plain gen",
+   3,
+   "Foggy out there, {name}! Drive safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_fog",
+   "anytime shopping weather_fog humor gen",
+   1,
+   "Misty outside, {name}! The clouds are just sprinkling",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime shopping weather_fog humor gen",
+   2,
+   "Misty outside, {name}. Perfect",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime shopping weather_fog humor gen",
+   3,
+   "Low visibility, {name}! Drive safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_fog",
+   "anytime health weather_fog plain gen",
+   2,
+   "Low visibility, {name}. Stay hydrated",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime generic weather_hot humor gen",
+   1,
+   "Hot out there, {name}! Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime generic weather_hot humor gen",
+   2,
+   "Hot out there, {name}. Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime productivity weather_hot humor gen",
+   2,
+   "Hot out there, {name}. Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime games weather_hot humor gen",
+   1,
+   "Hot out there, {name}! Sun's out, snacks out",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime games weather_hot humor gen",
+   2,
+   "Hot out there, {name}. Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime music weather_hot humor gen",
+   1,
+   "Hot out there, {name}! Sun's out, snacks out",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime music weather_hot humor gen",
+   2,
+   "Hot out there, {name}. Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime food weather_hot humor gen",
+   1,
+   "Hot out there, {name}! Sun's out, snacks out",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime food weather_hot humor gen",
+   2,
+   "Hot out there, {name}. Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime books weather_hot humor gen",
+   1,
+   "Hot out there, {name}! Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime books weather_hot humor gen",
+   2,
+   "Hot out there, {name}. Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime news weather_hot humor gen",
+   2,
+   "Hot out there, {name}. Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime news weather_hot humor gen",
+   3,
+   "It's a scorcher, {name}. Rain, but make it gentle",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime video weather_hot humor gen",
+   1,
+   "Hot out there, {name}! Sun's out, snacks out",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime video weather_hot humor gen",
+   2,
+   "Hot out there, {name}. Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime shopping weather_hot humor gen",
+   1,
+   "Hot out there, {name}! Sun's out, snacks out",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime shopping weather_hot humor gen",
+   2,
+   "Hot out there, {name}. Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime travel weather_hot humor gen",
+   1,
+   "Hot out there, {name}! Sun's out, snacks out",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime travel weather_hot humor gen",
+   2,
+   "Hot out there, {name}. Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime learning weather_hot humor gen",
+   1,
+   "Hot out there, {name}! Please stay safe",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime learning weather_hot humor gen",
+   2,
+   "Hot out there, {name}. Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime notes weather_hot humor gen",
+   2,
+   "Hot out there, {name}. Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime fitness weather_hot humor gen",
+   1,
+   "Hot out there, {name}! Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime fitness weather_hot humor gen",
+   2,
+   "Hot out there, {name}. Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime meditation weather_hot plain gen",
+   1,
+   "Hot in {city}, {name}! Currently {temp}",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_hot",
+   "anytime social weather_hot humor gen",
+   1,
+   "Hot out there, {name}! Sun's out, snacks out",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_hot",
+   "anytime social weather_hot humor gen",
+   2,
+   "Hot out there, {name}. Your hair says hello",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_humid",
+   "anytime meditation weather_humid plain gen",
+   3,
+   "Sticky weather, {name}! {temp} right now",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_rain",
+   "anytime meditation weather_rain plain gen",
+   1,
+   "Rain in {city}, {name}! Cosy up inside",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_rain",
+   "anytime meditation weather_rain plain gen",
+   2,
+   "Rainy out there, {name}! {temp} right now",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_snow",
+   "anytime productivity weather_snow humor gen",
+   1,
+   "Snow outside, {name}. Brrr, we meant it",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime productivity weather_snow humor gen",
+   3,
+   "It's snowing, {name}. Blanket burrito time",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime food weather_snow humor gen",
+   1,
+   "Snow outside, {name}. Brrr, we meant it",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime food weather_snow humor gen",
+   3,
+   "It's snowing, {name}. Blanket burrito time",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime generic weather_snow humor gen",
+   1,
+   "Snow outside, {name}. Brrr, we meant it",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime generic weather_snow humor gen",
+   3,
+   "It's snowing, {name}. Blanket burrito time",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime books weather_snow humor gen",
+   1,
+   "Snow outside, {name}. Brrr, we meant it",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime books weather_snow humor gen",
+   3,
+   "It's snowing, {name}. Blanket burrito time",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime video weather_snow humor gen",
+   1,
+   "Snow outside, {name}. Brrr, we meant it",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime video weather_snow humor gen",
+   3,
+   "It's snowing, {name}. Blanket burrito time",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime news weather_snow humor gen",
+   1,
+   "Snow outside, {name}. Brrr, we meant it",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime news weather_snow humor gen",
+   3,
+   "It's snowing, {name}. Blanket burrito time",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime social weather_snow humor gen",
+   1,
+   "Snow outside, {name}. Brrr, we meant it",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime social weather_snow humor gen",
+   3,
+   "It's snowing, {name}. Blanket burrito time",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime music weather_snow humor gen",
+   1,
+   "Snow outside, {name}. Brrr, we meant it",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime music weather_snow humor gen",
+   3,
+   "It's snowing, {name}. Blanket burrito time",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime shopping weather_snow humor gen",
+   1,
+   "Snow outside, {name}. Brrr, we meant it",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime shopping weather_snow humor gen",
+   3,
+   "It's snowing, {name}. Blanket burrito time",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime fitness weather_snow humor gen",
+   1,
+   "Snow outside, {name}. Brrr, we meant it",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime fitness weather_snow humor gen",
+   3,
+   "It's snowing, {name}. Blanket burrito time",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime meditation weather_snow plain gen",
+   1,
+   "It's snowing, {name}! Stay warm",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_snow",
+   "anytime meditation weather_snow plain gen",
+   3,
+   "Snow outside, {name}! Stay warm",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_snow",
+   "anytime travel weather_snow humor gen",
+   1,
+   "Snow outside, {name}. Brrr, we meant it",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime travel weather_snow humor gen",
+   3,
+   "It's snowing, {name}. Blanket burrito time",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime learning weather_snow humor gen",
+   1,
+   "Snow outside, {name}. Brrr, we meant it",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime learning weather_snow humor gen",
+   3,
+   "It's snowing, {name}. Blanket burrito time",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime notes weather_snow humor gen",
+   3,
+   "It's snowing, {name}. Blanket burrito time",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime games weather_snow humor gen",
+   1,
+   "Snow outside, {name}. Brrr, we meant it",
+   "template_not_in_grammar"
+  ],
+  [
+   "weather_snow",
+   "anytime games weather_snow humor gen",
+   3,
+   "It's snowing, {name}. Blanket burrito time",
+   "template_not_in_grammar"
+  ]
+ ]
+}

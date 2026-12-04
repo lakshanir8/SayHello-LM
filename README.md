@@ -4,6 +4,9 @@
 
 > **Status in one line:** on the validator, v3 passes 99.9 to 100% of raw lines per time slot (float32, 1,000 lines per slot, one try). Passing the validator does not mean a line is good writing. Phone speed is not measured. See [Limits](#limits).
 
+## v5 experiment (branch tags-weather)
+A tags_version 2 registry, a weather module and a v5 experimental model are on this branch. The v5 model did not meet the strict targets and is not the default. Details: [`reports/REPORT_tags_weather.md`](reports/REPORT_tags_weather.md), [`docs/WEATHER.md`](docs/WEATHER.md), [`CHANGELOG.md`](CHANGELOG.md).
+
 ## Base files
 
 The project started from the original dataset, the original task guide, and
