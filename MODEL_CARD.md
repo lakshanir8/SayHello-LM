@@ -3,7 +3,11 @@
 Source for every number below: reports/REPORT_v3.md and the JSON files in reports/. Nothing here was re-measured outside those files, except parameter count and file sizes, which come from the files themselves.
 
 ## Base files
-Per the owner (Lakshan, WhatsApp, Dec 4, 2026): the original dataset zip, the original task guide and prepare_for_llama2c.py were the base of the whole project. They are kept in data/original/, docs/original-guide/ and scripts/original/.
+
+The project started from the original dataset, the original task guide, and
+prepare_for_llama2c.py. They are kept unchanged in data/original/,
+docs/original-guide/ and scripts/original/. MODEL_CARD.md lists where this
+version differs from the guide.
 
 ## Model
 - Architecture: llama2.c transformer, dim 64, hidden 172, 5 layers, 8 heads, 4 KV heads, vocab 1024, max sequence 64. Shared input and output embeddings.
@@ -72,7 +76,7 @@ Pass rate by slot, morning / afternoon / evening / night / lateNight, in percent
 | int8, group 32 | 332 KB | 100 / 100 / 99.7 / 99.8 / 99.9 | 99.8 / 99.8 / 100 / 99.6 / 100 |
 | int8, group 64 | 313 KB | 97.0 / 81.6 / 94.9 / 83.9 / 95.9 | 97.1 / 85.7 / 95.8 / 86.6 / 97.3 |
 
-- Novelty against training lines: about 28 to 40 percent for float32 and int8 group 32 (raw).
+- Novelty against the train file: about 28 to 40 percent (float32 and int8 group 32, raw). Against train, val and test together: about 5 percent (float32, 5,000 lines, temp 0.7, top-p 0.9). Most lines are held-out grammar lines, not new ones.
 - Unique lines per 1,000: 400 to 500 raw, 320 to 430 forced.
 - Int8 group 64 loses quality, mostly bad placeholder output. Use model_q8.bin (group 32).
 - v2 for comparison: raw output had about one in three lines in the wrong slot (see reports/v2-history/REPORT_v2.md).

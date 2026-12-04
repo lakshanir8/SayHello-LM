@@ -5,7 +5,11 @@
 > **Status in one line:** on the validator, v3 passes 99.9 to 100% of raw lines per time slot (float32, 1,000 lines per slot, one try). Passing the validator does not mean a line is good writing. Phone speed is not measured. See [Limits](#limits).
 
 ## Base files
-Per the owner (Lakshan, WhatsApp, Dec 4, 2026): the original dataset zip, the original task guide and `prepare_for_llama2c.py` were the base of the whole project. They are kept in [`data/original/`](data/original/), [`docs/original-guide/`](docs/original-guide/TASK_GUIDE_tiny_greeting_model.md) and [`scripts/original/`](scripts/original/prepare_for_llama2c.py). This project follows that llama2.c guide. [MODEL_CARD.md](MODEL_CARD.md) lists where v3 differs from it.
+
+The project started from the original dataset, the original task guide, and
+prepare_for_llama2c.py. They are kept unchanged in data/original/,
+docs/original-guide/ and scripts/original/. MODEL_CARD.md lists where this
+version differs from the guide.
 
 ## Contents
 [How it works](#how-it-works) · [How it phrases](#how-it-phrases) · [Architecture](#architecture) · [Training](#training) · [Results](#results) · [Dataset](#dataset) · [Libraries and tools](#libraries-and-tools) · [Run it](#run-it) · [Limits](#limits) · [Repo layout](#repo-layout) · [Licence](#licence)
@@ -88,9 +92,9 @@ Method: 1,000 lines per time slot, 12 apps, plain and humor, temperature 0.7, to
 
 "Forced opener" fixes the first words in the prompt from a list of openers that belong to one slot. The int8 group-64 export loses quality, mostly through bad placeholders, so `model_q8.bin` is the group-32 export.
 
-<p align="center"><img src="assets/novelty.png" alt="Novelty against training lines" width="85%"></p>
+<p align="center"><img src="assets/novelty.png" alt="Novelty of v3 lines against the train file and against train, val and test" width="85%"></p>
 
-Novelty is the share of passing lines that are not a verbatim training line: about 28 to 40% for v3 float32 and int8 group 32. Unique lines per 1,000: 400 to 500 raw. The grammar is small, so new lines are mostly recombinations of training phrases.
+Novelty against the train file only is about 28 to 40% for v3 float32 and int8 group 32, but the dataset also holds val and test lines from the same grammar. Counted against train, val and test together, only about 5% of passing lines (5,000 greetings, temp 0.7, top-p 0.9, float32) are new; at temp 1.0, top-p 0.95 about 9%. Unique lines per 1,000: 400 to 500 raw. The grammar is small, so new lines are mostly recombinations of training phrases.
 
 ## Dataset
 Two datasets are in the repo.

@@ -9,5 +9,5 @@ Method: 1,000 lines per slot, 12 apps, plain+humor, temp 0.7, top-p 0.9, one try
 | int8 group 64 (313 KB, model_q8_gs64.bin) | 97.0 / 81.6 / 94.9 / 83.9 / 95.9 | 97.1 / 85.7 / 95.8 / 86.6 / 97.3 |
 
 Int8 with group size 64 loses quality (mostly bad {placeholder} output), so model_q8.bin is the group-32 export. Check that the phone runtime reads the group size from the file header (llama2.c does).
-Novelty vs training lines: about 28-40% (raw, float32/int8 g32). Unique lines per 1,000: 400-500 raw, 320-430 forced (forced openers cut variety, the grammar is small).
+Novelty vs the train file: about 28-40% (raw, float32/int8 g32). Correction: against train+val+test together it is about 5% (float32, 5,000 lines, temp 0.7). Unique lines per 1,000: 400-500 raw, 320-430 forced (forced openers cut variety, the grammar is small).
 Not verified: phone speed, Kotlin/validator.js not updated to v2 rules, group-32 int8 in the Android runner, non-timeOfDay situations, Hindi/Tamil (dropped). Nothing deployed.
