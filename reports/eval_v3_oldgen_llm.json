@@ -1,0 +1,2139 @@
+{
+ "settings": {
+  "bin": "/home/sandbox/work/llama2.c/run",
+  "model": "model/model.bin",
+  "tok": "model/tok1024.bin",
+  "out": "reports/eval_v3_oldgen_llm.json",
+  "per_sit": 40,
+  "seeds": 3,
+  "temp": "0.7",
+  "train": "/home/sandbox/work/SayHello-LM/scripts/../data/v5/train.txt",
+  "val": "/home/sandbox/work/SayHello-LM/scripts/../data/v5/val.txt",
+  "unseen": "/home/sandbox/work/SayHello-LM/scripts/../data/v5/test_unseen.txt",
+  "old_train": "/home/sandbox/work/SayHello-LM/scripts/../data/train.txt",
+  "situations": "birthday,briefing,completed,count,day_friday,day_monday,day_saturday,day_sunday,day_thursday,day_tuesday,day_wednesday,day_weekend,firstVisit,goalReached,holiday_christmas,holiday_eid,holiday_newYear,milestone,resume,returning,streak,streakBroken,timeOfDay,weather_clear,weather_cloudy,weather_cold,weather_fog,weather_hot,weather_humid,weather_rain,weather_snow,weather_storm",
+  "regions": "gen",
+  "mode": "llm"
+ },
+ "summary": {
+  "outputs": 2889,
+  "pass_rate_all_seeds": 0.914503288335064,
+  "placeholder_correct": 0.993423329871928,
+  "control_leak": 0.0,
+  "blocked_tone_outputs": 0,
+  "guilt_outputs": 1,
+  "medical_outputs": 0,
+  "severe_humor_outputs": 0,
+  "novel_not_in_train": 0.16010598031794096,
+  "novel_not_in_train_val_test": 0.006813020439061317,
+  "unique_per_1000_passing": 157.45647236941713,
+  "weakest_new": null,
+  "weakest_old": [
+   "returning",
+   0.7,
+   0.675
+  ],
+  "reason_totals": {
+   "exclamation_in_formal": 39,
+   "exclamation_not_allowed": 65,
+   "too_long_for_tone": 93,
+   "wrong_slot": 11,
+   "missing_required_placeholder": 15,
+   "guilt_phrase": 1,
+   "placeholder_not_for_situation": 4,
+   "severe_advice": 19
+  }
+ },
+ "per_situation": {
+  "birthday": {
+   "old": true,
+   "prompts": 39,
+   "raw_pass": 0.7948717948717948,
+   "best_of_3": 0.9230769230769231,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_in_formal": 17,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "briefing": {
+   "old": true,
+   "prompts": 31,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  },
+  "completed": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "count": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_friday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "day_monday": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 0.9444444444444444,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "day_saturday": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "day_sunday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "day_thursday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_tuesday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_wednesday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "day_weekend": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "firstVisit": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 0.96875,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 3
+   }
+  },
+  "goalReached": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.725,
+   "best_of_3": 0.725,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "too_long_for_tone": 33,
+    "exclamation_in_formal": 4
+   }
+  },
+  "holiday_christmas": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 0.9444444444444444,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "holiday_eid": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 0.9444444444444444,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "holiday_newYear": {
+   "old": true,
+   "prompts": 17,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  },
+  "milestone": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "resume": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "returning": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.675,
+   "best_of_3": 0.7,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_in_formal": 12,
+    "too_long_for_tone": 27,
+    "wrong_slot": 9,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "streak": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.825,
+   "best_of_3": 0.9,
+   "placeholder_ok": 0.875,
+   "control_leak": 0.0,
+   "reasons": {
+    "missing_required_placeholder": 15,
+    "exclamation_in_formal": 6,
+    "guilt_phrase": 1
+   }
+  },
+  "streakBroken": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "timeOfDay": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.625,
+   "best_of_3": 0.7,
+   "placeholder_ok": 0.9666666666666667,
+   "control_leak": 0.0,
+   "reasons": {
+    "too_long_for_tone": 33,
+    "placeholder_not_for_situation": 4,
+    "wrong_slot": 2,
+    "exclamation_not_allowed": 4
+   }
+  },
+  "weather_clear": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "weather_cloudy": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_cold": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_fog": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_hot": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "weather_humid": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 0.9444444444444444,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "weather_rain": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 0.96875,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 3
+   }
+  },
+  "weather_snow": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_storm": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 0.9444444444444444,
+   "best_of_3": 0.9444444444444444,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "severe_advice": 19,
+    "exclamation_not_allowed": 18
+   }
+  }
+ },
+ "fails": [
+  [
+   "birthday",
+   "anytime notes birthday formal gen",
+   1,
+   "Happy birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime notes birthday formal gen",
+   2,
+   "Happy birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime finance birthday formal gen",
+   1,
+   "Happy birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime finance birthday formal gen",
+   2,
+   "Wishing you a great birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime learning birthday formal gen",
+   1,
+   "Happy birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime learning birthday formal gen",
+   2,
+   "Happy birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime learning birthday formal gen",
+   3,
+   "Wishing you a great birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime meditation birthday plain gen",
+   1,
+   "Happy birthday, {name}! Enjoy your special day",
+   "exclamation_not_allowed"
+  ],
+  [
+   "birthday",
+   "anytime meditation birthday plain gen",
+   2,
+   "Wishing you a great birthday, {name}! Have a wonderful day",
+   "exclamation_not_allowed"
+  ],
+  [
+   "birthday",
+   "anytime news birthday formal gen",
+   1,
+   "Happy birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime news birthday formal gen",
+   2,
+   "Happy birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime news birthday formal gen",
+   3,
+   "Wishing you a great birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime generic birthday formal gen",
+   1,
+   "Happy birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime generic birthday formal gen",
+   2,
+   "Wishing you a great birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime health birthday formal gen",
+   1,
+   "Happy birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime health birthday formal gen",
+   2,
+   "Happy birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime health birthday formal gen",
+   3,
+   "Wishing you a great birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime productivity birthday formal gen",
+   1,
+   "Happy birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "birthday",
+   "anytime productivity birthday formal gen",
+   2,
+   "Happy birthday, {name}! Age is just a number",
+   "exclamation_in_formal"
+  ],
+  [
+   "completed",
+   "anytime meditation completed plain gen",
+   2,
+   "Well done, {name}! \"{justCompleted}\" is complete",
+   "exclamation_not_allowed"
+  ],
+  [
+   "completed",
+   "anytime meditation completed plain gen",
+   3,
+   "Finished, {name}! \"{justCompleted}\" is done",
+   "exclamation_not_allowed"
+  ],
+  [
+   "count",
+   "anytime meditation count plain gen",
+   1,
+   "Hello, {name}! {count} updates since last time",
+   "exclamation_not_allowed"
+  ],
+  [
+   "count",
+   "anytime meditation count plain gen",
+   3,
+   "Hey, {name}! You have {count} new items",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_friday",
+   "anytime meditation day_friday plain gen",
+   1,
+   "Friday, {name}! Almost the weekend",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_monday",
+   "anytime meditation day_monday plain gen",
+   1,
+   "Happy Monday, {name}! Ease into the week",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_saturday",
+   "anytime meditation day_saturday plain gen",
+   2,
+   "Saturday, {name}! Enjoy it",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_sunday",
+   "anytime meditation day_sunday plain gen",
+   1,
+   "Sunday, {name}! Take it easy",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_thursday",
+   "anytime meditation day_thursday plain gen",
+   2,
+   "It's Thursday, {name}! Almost the weekend",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_thursday",
+   "anytime meditation day_thursday plain gen",
+   3,
+   "Happy Thursday, {name}! Nearly there",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_tuesday",
+   "anytime meditation day_tuesday plain gen",
+   1,
+   "Happy Tuesday, {name}! Steady progress",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_tuesday",
+   "anytime meditation day_tuesday plain gen",
+   2,
+   "Tuesday, {name}! Steady progress",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_wednesday",
+   "anytime meditation day_wednesday plain gen",
+   2,
+   "Wednesday, {name}! Halfway through the week",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_weekend",
+   "anytime meditation day_weekend plain gen",
+   2,
+   "Enjoy your weekend, {name}! Time to relax",
+   "exclamation_not_allowed"
+  ],
+  [
+   "firstVisit",
+   "anytime meditation firstVisit plain gen",
+   1,
+   "Welcome, {name}! Glad you found {appName}",
+   "exclamation_not_allowed"
+  ],
+  [
+   "firstVisit",
+   "anytime meditation firstVisit plain gen",
+   2,
+   "Hello, {name}! Welcome to {appName}",
+   "exclamation_not_allowed"
+  ],
+  [
+   "firstVisit",
+   "anytime meditation firstVisit plain gen",
+   3,
+   "Hi, {name}! Let's explore {appName} together",
+   "exclamation_not_allowed"
+  ],
+  [
+   "goalReached",
+   "anytime social goalReached short gen",
+   1,
+   "Goal complete, {name}! Show-off. We love it",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime social goalReached short gen",
+   2,
+   "You did it, {name}. Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime social goalReached short gen",
+   3,
+   "You did it, {name}. Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime music goalReached short gen",
+   1,
+   "You did it, {name}. Victory dance approved",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime music goalReached short gen",
+   2,
+   "Goal reached, {name}. Victory dance approved",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime music goalReached short gen",
+   3,
+   "Goal reached, {name}. Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime productivity goalReached short gen",
+   1,
+   "You did it, {name}. Show-off. We love it",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime productivity goalReached short gen",
+   2,
+   "Goal reached, {name}. Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime productivity goalReached short gen",
+   3,
+   "Goal reached, {name}. Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime health goalReached formal gen",
+   2,
+   "You did it, {name}! Take a bow",
+   "exclamation_in_formal"
+  ],
+  [
+   "goalReached",
+   "anytime health goalReached formal gen",
+   3,
+   "You did it, {name}! Take a bow",
+   "exclamation_in_formal"
+  ],
+  [
+   "goalReached",
+   "anytime finance goalReached short gen",
+   1,
+   "You did it, {name}! Show-off. We love it",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime finance goalReached short gen",
+   2,
+   "Goal reached, {name}. Victory dance approved",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime finance goalReached short gen",
+   3,
+   "Goal reached, {name}. Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime meditation goalReached short gen",
+   1,
+   "You did it, {name}! Show-off. We love it",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime meditation goalReached short gen",
+   2,
+   "Goal reached, {name}. Victory dance approved",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime meditation goalReached short gen",
+   3,
+   "Goal reached, {name}. Victory dance approved",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime video goalReached short gen",
+   1,
+   "You did it, {name}! Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime video goalReached short gen",
+   2,
+   "Goal complete, {name}! Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime video goalReached short gen",
+   3,
+   "Goal complete, {name}! Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime fitness goalReached short gen",
+   1,
+   "You did it, {name}. Show-off. We love it",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime fitness goalReached short gen",
+   2,
+   "Goal reached, {name}. Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime fitness goalReached short gen",
+   3,
+   "Goal reached, {name}. Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime learning goalReached formal gen",
+   3,
+   "Target hit, {name}! Show-off. We love it",
+   "exclamation_in_formal"
+  ],
+  [
+   "goalReached",
+   "anytime travel goalReached short gen",
+   1,
+   "You did it, {name}. Show-off. We love it",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime travel goalReached short gen",
+   2,
+   "Goal reached, {name}. Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime travel goalReached short gen",
+   3,
+   "Goal reached, {name}. Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime notes goalReached formal gen",
+   3,
+   "You did it, {name}! Take a bow",
+   "exclamation_in_formal"
+  ],
+  [
+   "goalReached",
+   "anytime health goalReached short gen",
+   1,
+   "You did it, {name}! Victory dance approved",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime health goalReached short gen",
+   2,
+   "Goal complete, {name}! Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime health goalReached short gen",
+   3,
+   "Goal complete, {name}! Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime notes goalReached short gen",
+   1,
+   "Goal complete, {name}! Show-off. We love it",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime notes goalReached short gen",
+   2,
+   "You did it, {name}. Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime notes goalReached short gen",
+   3,
+   "You did it, {name}. Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime books goalReached short gen",
+   1,
+   "You did it, {name}. Victory dance approved",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime books goalReached short gen",
+   2,
+   "Goal reached, {name}. Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "goalReached",
+   "anytime books goalReached short gen",
+   3,
+   "Goal reached, {name}. Take a bow",
+   "too_long_for_tone"
+  ],
+  [
+   "holiday_christmas",
+   "anytime meditation holiday_christmas plain gen",
+   1,
+   "Merry Christmas, {name}! Warm wishes to you",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_eid",
+   "anytime meditation holiday_eid plain gen",
+   1,
+   "Eid Mubarak, {name}! Enjoy the celebrations",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_eid",
+   "anytime meditation holiday_eid plain gen",
+   2,
+   "Eid Mubarak, {name}! Enjoy the celebrations",
+   "exclamation_not_allowed"
+  ],
+  [
+   "milestone",
+   "anytime meditation milestone plain gen",
+   3,
+   "Big moment, {name}! You reached {milestone}",
+   "exclamation_not_allowed"
+  ],
+  [
+   "resume",
+   "anytime meditation resume plain gen",
+   1,
+   "Hey, {name}! Pick up \"{resumeTitle}\", {percent} complete",
+   "exclamation_not_allowed"
+  ],
+  [
+   "resume",
+   "anytime meditation resume plain gen",
+   3,
+   "Ready, {name}! Continue \"{resumeTitle}\"? You are {percent} through",
+   "exclamation_not_allowed"
+  ],
+  [
+   "returning",
+   "anytime finance returning formal gen",
+   2,
+   "Nice to see you again, {name}! Did you miss us?",
+   "exclamation_in_formal"
+  ],
+  [
+   "returning",
+   "anytime finance returning formal gen",
+   3,
+   "Let's go again, {name}! The streak took a nap",
+   "exclamation_in_formal"
+  ],
+  [
+   "returning",
+   "anytime books returning short gen",
+   1,
+   "Hey, {name}. We kept your seat warm",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime books returning short gen",
+   2,
+   "Welcome back this evening, {name}. Did you miss us?",
+   "wrong_slot"
+  ],
+  [
+   "returning",
+   "anytime books returning short gen",
+   3,
+   "Welcome back this evening, {name}. Did you miss us?",
+   "wrong_slot"
+  ],
+  [
+   "returning",
+   "anytime music returning short gen",
+   1,
+   "Hey, {name}. We kept your seat warm",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime music returning short gen",
+   2,
+   "Welcome back this evening, {name}. Did you miss us?",
+   "wrong_slot"
+  ],
+  [
+   "returning",
+   "anytime music returning short gen",
+   3,
+   "Welcome back this evening, {name}. Did you miss us?",
+   "wrong_slot"
+  ],
+  [
+   "returning",
+   "anytime meditation returning plain gen",
+   1,
+   "Hey, you're back, {name}! Glad you're back",
+   "exclamation_not_allowed"
+  ],
+  [
+   "returning",
+   "anytime meditation returning plain gen",
+   3,
+   "Nice to see you again, {name}! Your space is ready",
+   "exclamation_not_allowed"
+  ],
+  [
+   "returning",
+   "anytime news returning formal gen",
+   2,
+   "Nice to see you again, {name}! Did you miss us?",
+   "exclamation_in_formal"
+  ],
+  [
+   "returning",
+   "anytime news returning formal gen",
+   3,
+   "Good to see you again, {name}! Did you miss us?",
+   "exclamation_in_formal"
+  ],
+  [
+   "returning",
+   "anytime notes returning short gen",
+   1,
+   "Hey, {name}. We kept your seat warm",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime notes returning short gen",
+   2,
+   "Welcome back, {name}! We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime notes returning short gen",
+   3,
+   "Nice to see you again, {name}! We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime finance returning short gen",
+   1,
+   "Hey, {name}. We kept your seat warm",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime finance returning short gen",
+   2,
+   "Welcome back, {name}! We kept your seat warm",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime finance returning short gen",
+   3,
+   "Welcome back, {name}! We kept your seat warm",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime ride returning short gen",
+   1,
+   "Nice to see you again, {name}. Did you miss us?",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime ride returning short gen",
+   2,
+   "Hey, {name}. We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime ride returning short gen",
+   3,
+   "Welcome back, {name}! We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime learning returning formal gen",
+   2,
+   "Nice to see you again, {name}! Did you miss us?",
+   "exclamation_in_formal"
+  ],
+  [
+   "returning",
+   "anytime learning returning formal gen",
+   3,
+   "Good to see you again, {name}! Did you miss us?",
+   "exclamation_in_formal"
+  ],
+  [
+   "returning",
+   "anytime travel returning short gen",
+   1,
+   "Welcome back this evening, {name}! We only cried a little",
+   "wrong_slot"
+  ],
+  [
+   "returning",
+   "anytime travel returning short gen",
+   2,
+   "Hey, {name}. We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime travel returning short gen",
+   3,
+   "Hey, {name}. We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime productivity returning formal gen",
+   2,
+   "Nice to see you again, {name}! Did you miss us?",
+   "exclamation_in_formal"
+  ],
+  [
+   "returning",
+   "anytime productivity returning formal gen",
+   3,
+   "Let's go again, {name}! Begin again today",
+   "exclamation_in_formal"
+  ],
+  [
+   "returning",
+   "anytime video returning short gen",
+   1,
+   "Nice to see you again, {name}. Did you miss us?",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime video returning short gen",
+   2,
+   "Nice to see you again, {name}! We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime video returning short gen",
+   3,
+   "Hey, {name}. Did you miss us?",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime productivity returning short gen",
+   1,
+   "Welcome back this evening, {name}! We only cried a little",
+   "wrong_slot"
+  ],
+  [
+   "returning",
+   "anytime productivity returning short gen",
+   2,
+   "Hey, {name}. We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime productivity returning short gen",
+   3,
+   "Hey, {name}. Did you miss us?",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime fitness returning short gen",
+   1,
+   "Welcome back this evening, {name}! We only cried a little",
+   "wrong_slot"
+  ],
+  [
+   "returning",
+   "anytime fitness returning short gen",
+   2,
+   "Hey, {name}. We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime fitness returning short gen",
+   3,
+   "Hey, {name}. We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime notes returning formal gen",
+   2,
+   "Nice to see you again, {name}! Did you miss us?",
+   "exclamation_in_formal"
+  ],
+  [
+   "returning",
+   "anytime notes returning formal gen",
+   3,
+   "Nice to see you again, {name}! Did you miss us?",
+   "exclamation_in_formal"
+  ],
+  [
+   "returning",
+   "anytime food returning short gen",
+   1,
+   "Welcome back this evening, {name}! We only cried a little",
+   "wrong_slot"
+  ],
+  [
+   "returning",
+   "anytime food returning short gen",
+   2,
+   "Hey, {name}. We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime food returning short gen",
+   3,
+   "Hey, {name}. We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime generic returning formal gen",
+   2,
+   "Let's go again, {name}! The streak took a nap",
+   "exclamation_in_formal"
+  ],
+  [
+   "returning",
+   "anytime generic returning formal gen",
+   3,
+   "Welcome back, {name}! Did you miss us?",
+   "exclamation_in_formal"
+  ],
+  [
+   "returning",
+   "anytime games returning short gen",
+   1,
+   "Welcome back this evening, {name}! We only cried a little",
+   "wrong_slot"
+  ],
+  [
+   "returning",
+   "anytime games returning short gen",
+   2,
+   "Hey, {name}. We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime games returning short gen",
+   3,
+   "Hey, {name}. We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime social returning short gen",
+   1,
+   "Hey, {name}. We kept your seat warm",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime social returning short gen",
+   2,
+   "Hey, {name}. We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "returning",
+   "anytime social returning short gen",
+   3,
+   "Welcome back, {name}! We only cried a little",
+   "too_long_for_tone"
+  ],
+  [
+   "streak",
+   "anytime news streak formal gen",
+   1,
+   "Wet weather, {name}. Rain again? Snacks approved",
+   "missing_required_placeholder"
+  ],
+  [
+   "streak",
+   "anytime news streak formal gen",
+   2,
+   "Rain outside, {name}! Rain again? Snacks approved",
+   "missing_required_placeholder"
+  ],
+  [
+   "streak",
+   "anytime news streak formal gen",
+   3,
+   "Rain outside, {name}! Rain again? Snacks approved",
+   "missing_required_placeholder"
+  ],
+  [
+   "streak",
+   "anytime productivity streak formal gen",
+   1,
+   "Wet weather, {name}. Puddles await",
+   "missing_required_placeholder"
+  ],
+  [
+   "streak",
+   "anytime productivity streak formal gen",
+   2,
+   "Rain outside, {name}! Rain again? Snacks approved",
+   "missing_required_placeholder"
+  ],
+  [
+   "streak",
+   "anytime productivity streak formal gen",
+   3,
+   "Rain outside, {name}! Rain again? Snacks approved",
+   "missing_required_placeholder"
+  ],
+  [
+   "streak",
+   "anytime finance streak formal gen",
+   2,
+   "Keep it up, {name}! {days} days. Who are you?",
+   "exclamation_in_formal"
+  ],
+  [
+   "streak",
+   "anytime finance streak formal gen",
+   3,
+   "Streak alive, {name}! {days} days. Who are you?",
+   "exclamation_in_formal"
+  ],
+  [
+   "streak",
+   "anytime learning streak formal gen",
+   1,
+   "Wet weather, {name}. Rain again? Snacks approved",
+   "missing_required_placeholder"
+  ],
+  [
+   "streak",
+   "anytime learning streak formal gen",
+   2,
+   "Wet, {name}. Take an umbrella",
+   "missing_required_placeholder"
+  ],
+  [
+   "streak",
+   "anytime learning streak formal gen",
+   3,
+   "Rain outside, {name}! Rain again? Snacks approved",
+   "missing_required_placeholder"
+  ],
+  [
+   "streak",
+   "anytime productivity streak motivational gen",
+   1,
+   "Overcast out there, {name}! The sun is on a break",
+   "missing_required_placeholder"
+  ],
+  [
+   "streak",
+   "anytime fitness streak motivational gen",
+   1,
+   "Overcast out there, {name}! The sun is on a break",
+   "missing_required_placeholder"
+  ],
+  [
+   "streak",
+   "anytime fitness streak motivational gen",
+   3,
+   "Streak alive, {name}. {days} days and no excuses",
+   "guilt_phrase"
+  ],
+  [
+   "streak",
+   "anytime generic streak formal gen",
+   1,
+   "Wet weather, {name}. Puddles await",
+   "missing_required_placeholder"
+  ],
+  [
+   "streak",
+   "anytime generic streak formal gen",
+   2,
+   "Rain outside, {name}! Rain again? Snacks approved",
+   "missing_required_placeholder"
+  ],
+  [
+   "streak",
+   "anytime generic streak formal gen",
+   3,
+   "On a roll, {name}! {days} days. Who are you?",
+   "exclamation_in_formal"
+  ],
+  [
+   "streak",
+   "anytime health streak formal gen",
+   2,
+   "On a roll, {name}! {days} days and no excuses",
+   "exclamation_in_formal"
+  ],
+  [
+   "streak",
+   "anytime health streak formal gen",
+   3,
+   "Wet, {name}. Take an umbrella",
+   "missing_required_placeholder"
+  ],
+  [
+   "streak",
+   "anytime notes streak formal gen",
+   2,
+   "On a roll, {name}! {days} days and no excuses",
+   "exclamation_in_formal"
+  ],
+  [
+   "streak",
+   "anytime notes streak formal gen",
+   3,
+   "Streak alive, {name}! {days} days and no excuses",
+   "exclamation_in_formal"
+  ],
+  [
+   "streak",
+   "anytime learning streak motivational gen",
+   1,
+   "Overcast out there, {name}! The sun is on a break",
+   "missing_required_placeholder"
+  ],
+  [
+   "streakBroken",
+   "anytime meditation streakBroken plain gen",
+   2,
+   "Fresh start, {name}! Let's build it back",
+   "exclamation_not_allowed"
+  ],
+  [
+   "streakBroken",
+   "anytime meditation streakBroken plain gen",
+   3,
+   "Let's go again, {name}! Begin again today",
+   "exclamation_not_allowed"
+  ],
+  [
+   "timeOfDay",
+   "afternoon travel timeOfDay short gen",
+   1,
+   "Hi, {name}. Keep the momentum going",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "afternoon travel timeOfDay short gen",
+   3,
+   "Welcome, {name}. Take it easy",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "lateNight social timeOfDay short gen",
+   1,
+   "Burning the midnight oil, {name}. Your cart misses you",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "lateNight social timeOfDay short gen",
+   2,
+   "Welcome, {name}! Midnight snack energy",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "lateNight social timeOfDay short gen",
+   3,
+   "Hey there, {name}. Your brain called",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "lateNight fitness timeOfDay short gen",
+   1,
+   "Night owl! Your pillow is waiting, {name}",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "lateNight fitness timeOfDay short gen",
+   2,
+   "Hey there, {name}. Pace yourself",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "lateNight fitness timeOfDay short gen",
+   3,
+   "Burning the midnight oil, {name}! Rest is important too",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "morning video timeOfDay plain gen",
+   1,
+   "Hi, {name}! You have {count} new items",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "morning video timeOfDay plain gen",
+   2,
+   "Welcome, {name}! \"{justCompleted}\" is complete",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "morning video timeOfDay plain gen",
+   3,
+   "Night owl, {name}. Stay on track",
+   "wrong_slot"
+  ],
+  [
+   "timeOfDay",
+   "lateNight meditation timeOfDay plain gen",
+   1,
+   "Welcome, {name}! Quiet hours, soft glow",
+   "exclamation_not_allowed"
+  ],
+  [
+   "timeOfDay",
+   "lateNight meditation timeOfDay plain gen",
+   2,
+   "Hi, {name}! Pick up where you left off",
+   "exclamation_not_allowed"
+  ],
+  [
+   "timeOfDay",
+   "evening music timeOfDay short gen",
+   1,
+   "Hello this evening, {name}! Press play and settle in",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "evening music timeOfDay short gen",
+   2,
+   "Welcome, {name}! Passport not required yet",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "evening music timeOfDay short gen",
+   3,
+   "Good evening, {name}! Your playlist is ready",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "afternoon notes timeOfDay short gen",
+   1,
+   "Hi, {name}! Glad you're here",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "afternoon notes timeOfDay short gen",
+   2,
+   "Welcome, {name}! Bass is loading",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "afternoon notes timeOfDay short gen",
+   3,
+   "Hey there, {name}. Stay on track",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "night meditation timeOfDay plain gen",
+   1,
+   "Hi, {name}! Great finds are waiting",
+   "exclamation_not_allowed"
+  ],
+  [
+   "timeOfDay",
+   "night meditation timeOfDay plain gen",
+   2,
+   "Hello, {name}! Nearly done for the day",
+   "exclamation_not_allowed"
+  ],
+  [
+   "timeOfDay",
+   "evening books timeOfDay short gen",
+   1,
+   "Hello this evening, {name}! Press play and settle in",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "evening books timeOfDay short gen",
+   2,
+   "Welcome, {name}! The couch can wait",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "evening books timeOfDay short gen",
+   3,
+   "Hi, {name}! Boss fights wait for no one",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "evening social timeOfDay plain gen",
+   3,
+   "Night owl, {name}. Your briefing is ready",
+   "wrong_slot"
+  ],
+  [
+   "timeOfDay",
+   "night games timeOfDay short gen",
+   1,
+   "Hi, {name}. Nearly time to rest",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "night games timeOfDay short gen",
+   2,
+   "Hello, {name}! One more, then rest",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "night games timeOfDay short gen",
+   3,
+   "Welcome, {name}. Time to unwind",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "evening video timeOfDay short gen",
+   1,
+   "Hello, {name}! \"{justCompleted}\" never stood a chance",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "evening video timeOfDay short gen",
+   2,
+   "Hey there, {name}. Your high score awaits",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "evening video timeOfDay short gen",
+   3,
+   "Big moment, {name}! That's {milestone}, well earned",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "afternoon health timeOfDay short gen",
+   1,
+   "Hi, {name}! Let's pretend we're organised",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "afternoon health timeOfDay short gen",
+   2,
+   "Hello, {name}! Keep the momentum going",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "afternoon health timeOfDay short gen",
+   3,
+   "Welcome, {name}! Warm drinks recommended",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "evening finance timeOfDay short gen",
+   1,
+   "Hello this evening, {name}! Dinner or snacks first?",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "evening finance timeOfDay short gen",
+   2,
+   "Welcome, {name}. Dinner or snacks first?",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "evening finance timeOfDay short gen",
+   3,
+   "Hey there, {name}! Your spending summary is in",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "afternoon fitness timeOfDay short gen",
+   1,
+   "Hi, {name}. Ready when you are",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "afternoon fitness timeOfDay short gen",
+   2,
+   "Hello, {name}. Stay on track",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "afternoon fitness timeOfDay short gen",
+   3,
+   "Welcome, {name}. Take it easy",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "afternoon news timeOfDay short gen",
+   1,
+   "Hi, {name}. Keep the momentum going",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "afternoon news timeOfDay short gen",
+   2,
+   "Hello, {name}. Stay in the loop",
+   "too_long_for_tone"
+  ],
+  [
+   "timeOfDay",
+   "afternoon news timeOfDay short gen",
+   3,
+   "Good afternoon, {name}. Your news is fresh",
+   "too_long_for_tone"
+  ],
+  [
+   "weather_clear",
+   "anytime meditation weather_clear plain gen",
+   3,
+   "Sunny out there, {name}! Step outside for a bit",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_cloudy",
+   "anytime meditation weather_cloudy plain gen",
+   1,
+   "Overcast out there, {name}! A calm backdrop",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_cloudy",
+   "anytime meditation weather_cloudy plain gen",
+   3,
+   "Grey skies outside, {name}! Good for focus",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_cold",
+   "anytime meditation weather_cold plain gen",
+   2,
+   "Cold outside, {name}! Warm drinks recommended",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_cold",
+   "anytime meditation weather_cold plain gen",
+   3,
+   "It's freezing, {name}! Stay cosy",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_fog",
+   "anytime meditation weather_fog plain gen",
+   1,
+   "Misty outside, {name}! Go slow",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_fog",
+   "anytime meditation weather_fog plain gen",
+   3,
+   "Low visibility, {name}! Take care",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_hot",
+   "anytime meditation weather_hot plain gen",
+   3,
+   "It's a scorcher, {name}! Find some shade",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_humid",
+   "anytime meditation weather_humid plain gen",
+   1,
+   "Muggy outside, {name}! Keep cool",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_rain",
+   "anytime meditation weather_rain plain gen",
+   1,
+   "Rainy out there, {name}! Take an umbrella",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_rain",
+   "anytime meditation weather_rain plain gen",
+   2,
+   "Rain outside, {name}! Take an umbrella",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_rain",
+   "anytime meditation weather_rain plain gen",
+   3,
+   "Wet weather, {name}! Take an umbrella",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_snow",
+   "anytime meditation weather_snow plain gen",
+   2,
+   "Snow outside, {name}! Take care outside",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_snow",
+   "anytime meditation weather_snow plain gen",
+   3,
+   "It's snowing, {name}! Take care outside",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime ride weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime ride weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime games weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime games weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime notes weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime notes weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime travel weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime travel weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime fitness weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime fitness weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime news weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime news weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime generic weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime generic weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime health weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime health weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime productivity weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime productivity weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime books weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime books weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime music weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime music weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime video weather_storm plain gen",
+   1,
+   "Stormy out there, {name}! Take care",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime video weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime video weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay indoors",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime shopping weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime shopping weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime social weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime social weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime food weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime food weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime meditation weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime meditation weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime learning weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime learning weather_storm plain gen",
+   3,
+   "Wild weather, {name}! Stay safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_storm",
+   "anytime finance weather_storm plain gen",
+   2,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ],
+  [
+   "weather_storm",
+   "anytime finance weather_storm plain gen",
+   3,
+   "Stormy out there, {name}. Stay indoors",
+   "severe_advice"
+  ]
+ ]
+}

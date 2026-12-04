@@ -1,0 +1,16 @@
+{
+  "weather": [
+    {
+      "id": 301,
+      "main": "drizzle",
+      "description": "drizzle"
+    }
+  ],
+  "main": {
+    "temp": 20,
+    "humidity": 85
+  },
+  "wind": {
+    "speed": 2.2
+  }
+}

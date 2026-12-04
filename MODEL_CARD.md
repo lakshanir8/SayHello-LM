@@ -92,3 +92,12 @@ An earlier build reported 99.2 percent pass, 13 percent new lines and 11 ms per 
 
 ## Credits
 Built on llama2.c by Andrej Karpathy (MIT). Owner: Lakshan I R.
+
+
+## v5 experiment (tags_version 2, not the default)
+Not shipped. `model/model.bin` is still v3. The v5 model is in `model/experiments/v5/`.
+- Data: `data/v5` (train 82,456, val 10,128, unseen 34,076; regions gen, ta, hi, in). All `ta`, `hi`, `in` and festival lines are `pending` native-speaker review (`review/REVIEW_new_tags.csv`, 6,319 rows).
+- Training: same architecture as v3 (dim 64, 5 layers, vocab 1024), 3,000 iterations, oversample 3. Final val loss 0.533.
+- Results, float32, strict validator (grammar membership): see `reports/REPORT_tags_weather.md`. 10 of 32 old and 24 of 36 new situations reach raw pass 0.90. Targets not met. Without the membership check (llm mode), 28 of 32 old and 35 of 36 new reach 0.90.
+- Limits: strict failures are mostly lines outside the grammar; one validator false positive ("Treat yourself" flagged by the word "treat"); v5 was only compared with v4 on region gen; phone speed not measured.
+- Weather module (`weather/`, `docs/WEATHER.md`): server-side proxy maps live weather to one `weather_*` tag. The model never sees raw weather. Greetings are not weather alerts.

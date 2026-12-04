@@ -1,0 +1,30 @@
+{
+  "type": "Feature",
+  "properties": {
+    "meta": {
+      "units": {
+        "air_temperature": "celsius",
+        "wind_speed": "m/s"
+      }
+    },
+    "timeseries": [
+      {
+        "time": "2026-12-04T10:00:00Z",
+        "data": {
+          "instant": {
+            "details": {
+              "air_temperature": 14,
+              "relative_humidity": 98,
+              "wind_speed": 1.1
+            }
+          },
+          "next_1_hours": {
+            "summary": {
+              "symbol_code": "fog"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  parity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.10" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: python3 scripts/build_grammar.py --check
+      - run: python3 scripts/gen_tag_docs.py --check
+      - run: python3 scripts/make_vectors.py --check
+      - run: python3 tests/test_vectors.py
+      - run: node tests/test_vectors.mjs
+      - run: python3 tests/test_weather_mapping.py
+      - run: node tests/test_weather.mjs
+      - name: legacy data is byte-identical
+        run: |
+          python3 scripts/gen_corpus.py --legacy --out /tmp/leg
+          for f in train val test_unseen; do cmp /tmp/leg/$f.txt data/$f.txt; done
+  kotlin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - run: |
+          curl -sL -o k.zip https://github.com/JetBrains/kotlin/releases/download/v2.0.21/kotlin-compiler-2.0.21.zip && unzip -q k.zip
+          ./kotlinc/bin/kotlinc validators/kotlin/Validator.kt tests/ParityMain.kt -include-runtime -d parity.jar
+          java -cp parity.jar sayhello.ParityMainKt .

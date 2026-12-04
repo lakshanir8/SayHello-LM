@@ -1,0 +1,14 @@
+{
+  "location": {
+    "name": "Fixture"
+  },
+  "current": {
+    "temp_c": -2,
+    "humidity": 80,
+    "wind_kph": 10,
+    "condition": {
+      "text": "Moderate snow",
+      "code": 1219
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "location": {
+    "name": "Fixture"
+  },
+  "current": {
+    "temp_c": 22,
+    "humidity": 60,
+    "wind_kph": 10,
+    "condition": {
+      "text": "Overcast",
+      "code": 1009
+    }
+  }
+}

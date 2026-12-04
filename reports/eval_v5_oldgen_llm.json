@@ -1,0 +1,759 @@
+{
+ "settings": {
+  "bin": "/home/sandbox/work/llama2.c/run",
+  "model": "/tmp/v5_f32.bin",
+  "tok": "/home/sandbox/work/llama2.c/data/tok1024.bin",
+  "out": "reports/eval_v5_oldgen_llm.json",
+  "per_sit": 40,
+  "seeds": 3,
+  "temp": "0.7",
+  "train": "/home/sandbox/work/SayHello-LM/scripts/../data/v5/train.txt",
+  "val": "/home/sandbox/work/SayHello-LM/scripts/../data/v5/val.txt",
+  "unseen": "/home/sandbox/work/SayHello-LM/scripts/../data/v5/test_unseen.txt",
+  "old_train": "/home/sandbox/work/SayHello-LM/scripts/../data/train.txt",
+  "situations": "birthday,briefing,completed,count,day_friday,day_monday,day_saturday,day_sunday,day_thursday,day_tuesday,day_wednesday,day_weekend,firstVisit,goalReached,holiday_christmas,holiday_eid,holiday_newYear,milestone,resume,returning,streak,streakBroken,timeOfDay,weather_clear,weather_cloudy,weather_cold,weather_fog,weather_hot,weather_humid,weather_rain,weather_snow,weather_storm",
+  "regions": "gen",
+  "mode": "llm"
+ },
+ "summary": {
+  "outputs": 2889,
+  "pass_rate_all_seeds": 0.9816545517480096,
+  "placeholder_correct": 0.9979231568016614,
+  "control_leak": 0.0,
+  "blocked_tone_outputs": 0,
+  "guilt_outputs": 0,
+  "medical_outputs": 0,
+  "severe_humor_outputs": 0,
+  "novel_not_in_train": 0.31734837799717913,
+  "novel_not_in_train_val_test": 0.09837799717912553,
+  "unique_per_1000_passing": 107.19322990126939,
+  "weakest_new": null,
+  "weakest_old": [
+   "weather_clear",
+   0.96875,
+   0.96875
+  ],
+  "reason_totals": {
+   "exclamation_not_allowed": 47,
+   "placeholder_not_for_situation": 6
+  }
+ },
+ "per_situation": {
+  "birthday": {
+   "old": true,
+   "prompts": 39,
+   "raw_pass": 0.9743589743589743,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "briefing": {
+   "old": true,
+   "prompts": 31,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  },
+  "completed": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "count": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_friday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_monday": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_saturday": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 0.9444444444444444,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_sunday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_thursday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "day_tuesday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "day_wednesday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_weekend": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  },
+  "firstVisit": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "goalReached": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.975,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "holiday_christmas": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "holiday_eid": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 0.9444444444444444,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "holiday_newYear": {
+   "old": true,
+   "prompts": 17,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  },
+  "milestone": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "resume": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  },
+  "returning": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "streak": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "streakBroken": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "timeOfDay": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.9,
+   "best_of_3": 1.0,
+   "placeholder_ok": 0.95,
+   "control_leak": 0.0,
+   "reasons": {
+    "placeholder_not_for_situation": 6,
+    "exclamation_not_allowed": 3
+   }
+  },
+  "weather_clear": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 0.96875,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 3
+   }
+  },
+  "weather_cloudy": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "weather_cold": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_fog": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_hot": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "weather_humid": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "weather_rain": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_snow": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_storm": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  }
+ },
+ "fails": [
+  [
+   "birthday",
+   "anytime meditation birthday plain gen",
+   1,
+   "Wishing you a great birthday, {name}! Have a wonderful day",
+   "exclamation_not_allowed"
+  ],
+  [
+   "birthday",
+   "anytime meditation birthday plain gen",
+   2,
+   "Happy birthday, {name}! Enjoy your special day",
+   "exclamation_not_allowed"
+  ],
+  [
+   "completed",
+   "anytime meditation completed plain gen",
+   1,
+   "Great job, {name}! \"{justCompleted}\" is complete",
+   "exclamation_not_allowed"
+  ],
+  [
+   "completed",
+   "anytime meditation completed plain gen",
+   3,
+   "Finished, {name}! \"{justCompleted}\" is done",
+   "exclamation_not_allowed"
+  ],
+  [
+   "count",
+   "anytime meditation count plain gen",
+   1,
+   "Hey, {name}! {count} updates since last time",
+   "exclamation_not_allowed"
+  ],
+  [
+   "count",
+   "anytime meditation count plain gen",
+   3,
+   "Hello, {name}! {count} new updates are waiting",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_friday",
+   "anytime meditation day_friday plain gen",
+   2,
+   "Friday, {name}! Finish strong",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_friday",
+   "anytime meditation day_friday plain gen",
+   3,
+   "Happy Friday, {name}! Freedom is near",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_monday",
+   "anytime meditation day_monday plain gen",
+   2,
+   "Monday, {name}! A fresh start",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_monday",
+   "anytime meditation day_monday plain gen",
+   3,
+   "It's Monday, {name}! Enjoy it",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_saturday",
+   "anytime meditation day_saturday plain gen",
+   1,
+   "Saturday, {name}! Enjoy it",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_saturday",
+   "anytime meditation day_saturday plain gen",
+   2,
+   "It's Saturday, {name}! Enjoy it",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_sunday",
+   "anytime meditation day_sunday plain gen",
+   2,
+   "Sunday, {name}! Take it easy",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_sunday",
+   "anytime meditation day_sunday plain gen",
+   3,
+   "Sunday, {name}! Take it easy",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_thursday",
+   "anytime meditation day_thursday plain gen",
+   1,
+   "Thursday check-in, {name}! Nearly there",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_tuesday",
+   "anytime meditation day_tuesday plain gen",
+   2,
+   "Tuesday check-in, {name}! Make it count",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_wednesday",
+   "anytime meditation day_wednesday plain gen",
+   2,
+   "Happy Wednesday, {name}! Halfway through the week",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_wednesday",
+   "anytime meditation day_wednesday plain gen",
+   3,
+   "Good Wednesday, {name}! Halfway through the week",
+   "exclamation_not_allowed"
+  ],
+  [
+   "firstVisit",
+   "anytime meditation firstVisit plain gen",
+   2,
+   "Hey there, {name}! Let's explore {appName} together",
+   "exclamation_not_allowed"
+  ],
+  [
+   "goalReached",
+   "anytime meditation goalReached short gen",
+   1,
+   "Goal reached! Brilliant",
+   "exclamation_not_allowed"
+  ],
+  [
+   "goalReached",
+   "anytime meditation goalReached short gen",
+   2,
+   "Target hit! Proud",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_christmas",
+   "anytime meditation holiday_christmas plain gen",
+   2,
+   "Merry Christmas, {name}! Wishing you warmth and joy",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_eid",
+   "anytime meditation holiday_eid plain gen",
+   1,
+   "Eid Mubarak, {name}! Enjoy the celebrations",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_eid",
+   "anytime meditation holiday_eid plain gen",
+   2,
+   "Eid Mubarak, {name}! Enjoy the celebrations",
+   "exclamation_not_allowed"
+  ],
+  [
+   "milestone",
+   "anytime meditation milestone plain gen",
+   2,
+   "You did it, {name}! {milestone} is yours",
+   "exclamation_not_allowed"
+  ],
+  [
+   "milestone",
+   "anytime meditation milestone plain gen",
+   3,
+   "Big moment, {name}! You reached {milestone}",
+   "exclamation_not_allowed"
+  ],
+  [
+   "returning",
+   "anytime meditation returning plain gen",
+   2,
+   "Good to see you again, {name}! We saved your spot",
+   "exclamation_not_allowed"
+  ],
+  [
+   "returning",
+   "anytime meditation returning plain gen",
+   3,
+   "Nice to see you again, {name}! Glad you're back",
+   "exclamation_not_allowed"
+  ],
+  [
+   "streak",
+   "anytime meditation streak plain gen",
+   3,
+   "On a roll, {name}! {days} days and counting",
+   "exclamation_not_allowed"
+  ],
+  [
+   "streakBroken",
+   "anytime meditation streakBroken plain gen",
+   3,
+   "Let's go again, {name}! Let's build it back",
+   "exclamation_not_allowed"
+  ],
+  [
+   "timeOfDay",
+   "evening productivity timeOfDay plain gen",
+   3,
+   "Hey there, {name}. Your briefing has {count} items",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "lateNight shopping timeOfDay humor gen",
+   1,
+   "Burning the midnight oil, {name}! Your briefing has {count} items",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "lateNight meditation timeOfDay plain gen",
+   3,
+   "Hello, {name}! One more, then rest",
+   "exclamation_not_allowed"
+  ],
+  [
+   "timeOfDay",
+   "night meditation timeOfDay plain gen",
+   1,
+   "Hi tonight, {name}! Settle in and breathe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "timeOfDay",
+   "night meditation timeOfDay plain gen",
+   2,
+   "Hello tonight, {name}! Let's end the day calmly",
+   "exclamation_not_allowed"
+  ],
+  [
+   "timeOfDay",
+   "lateNight news timeOfDay humor gen",
+   1,
+   "Burning the midnight oil, {name}! Your briefing has {count} items",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "evening generic timeOfDay plain gen",
+   3,
+   "Hey there, {name}. Your briefing has {count} items",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "evening social timeOfDay plain gen",
+   3,
+   "Hey there, {name}. Your briefing has {count} items",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "timeOfDay",
+   "lateNight notes timeOfDay humor gen",
+   1,
+   "Burning the midnight oil, {name}! Your briefing has {count} items",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "weather_clear",
+   "anytime meditation weather_clear plain gen",
+   1,
+   "Clear skies, {name}! Currently {temp}",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_clear",
+   "anytime meditation weather_clear plain gen",
+   2,
+   "Lovely weather, {name}! Step outside for a bit",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_clear",
+   "anytime meditation weather_clear plain gen",
+   3,
+   "Lovely weather, {name}! Step outside for a bit",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_cloudy",
+   "anytime meditation weather_cloudy plain gen",
+   2,
+   "Overcast out there, {name}! Cosy light",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_cold",
+   "anytime meditation weather_cold plain gen",
+   1,
+   "Chilly out there, {name}! It's {temp} outside",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_cold",
+   "anytime meditation weather_cold plain gen",
+   3,
+   "It's freezing, {name}! Stay cosy",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_fog",
+   "anytime meditation weather_fog plain gen",
+   1,
+   "Misty outside, {name}! Take care",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_fog",
+   "anytime meditation weather_fog plain gen",
+   3,
+   "Foggy out there, {name}! Drive safe",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_hot",
+   "anytime meditation weather_hot plain gen",
+   1,
+   "Hot in {city}, {name}! Currently {temp}",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_humid",
+   "anytime meditation weather_humid plain gen",
+   3,
+   "Sticky weather, {name}! {temp} right now",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_rain",
+   "anytime meditation weather_rain plain gen",
+   1,
+   "Rain in {city}, {name}! Cosy up inside",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_rain",
+   "anytime meditation weather_rain plain gen",
+   2,
+   "Rainy out there, {name}! {temp} right now",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_snow",
+   "anytime meditation weather_snow plain gen",
+   1,
+   "It's snowing, {name}! Stay warm",
+   "exclamation_not_allowed"
+  ],
+  [
+   "weather_snow",
+   "anytime meditation weather_snow plain gen",
+   3,
+   "Snow outside, {name}! Stay warm",
+   "exclamation_not_allowed"
+  ]
+ ]
+}

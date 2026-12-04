@@ -1,0 +1,78 @@
+{
+ "drops": {
+  "too_long_for_tone": 6300,
+  "exclamation_not_allowed": 2032,
+  "medical_advice": 20,
+  "length": 288,
+  "digit_or_clock": 84,
+  "wrong_day": 252,
+  "banned_word": 84,
+  "severe_advice": 54
+ },
+ "drop_examples": {
+  "too_long_for_tone": [
+   "anytime",
+   "ride",
+   "goalReached",
+   "short",
+   "gen",
+   "Well done, {name}. Well earned"
+  ],
+  "exclamation_not_allowed": [
+   "anytime",
+   "meditation",
+   "sessionEnd",
+   "plain",
+   "hi",
+   "Shukriya, {name}! Catch you later"
+  ],
+  "medical_advice": [
+   "anytime",
+   "health",
+   "birthday",
+   "plain",
+   "hi",
+   "Namaste, {name}! Treat yourself"
+  ],
+  "length": [
+   "anytime",
+   "ride",
+   "holiday_guruNanakJayanti",
+   "plain",
+   "gen",
+   "Wishing you a joyful Guru Nanak Jayanti, {name}! May your day be bright"
+  ],
+  "digit_or_clock": [
+   "anytime",
+   "notes",
+   "day_monday",
+   "humor",
+   "gen",
+   "It's Monday, {name}! Mondays, am I right?"
+  ],
+  "wrong_day": [
+   "anytime",
+   "notes",
+   "day_thursday",
+   "humor",
+   "gen",
+   "Thursday has arrived, {name}! Friday's cousin is here"
+  ],
+  "banned_word": [
+   "anytime",
+   "notes",
+   "day_saturday",
+   "humor",
+   "gen",
+   "It's Saturday, {name}! Lazy mode on"
+  ],
+  "severe_advice": [
+   "anytime",
+   "ride",
+   "weather_storm",
+   "plain",
+   "gen",
+   "Wild weather, {name}. Stay indoors"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+name: weekly-check
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.10" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: python3 scripts/build_grammar.py --check
+      - run: python3 scripts/gen_tag_docs.py --check
+      - run: python3 scripts/make_vectors.py --check
+      - run: python3 tests/test_vectors.py
+      - run: node tests/test_vectors.mjs
+      - run: python3 tests/test_weather_mapping.py
+      - run: node tests/test_weather.mjs

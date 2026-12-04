@@ -1,0 +1,16 @@
+{
+  "weather": [
+    {
+      "id": 804,
+      "main": "overcast clouds",
+      "description": "overcast clouds"
+    }
+  ],
+  "main": {
+    "temp": 6,
+    "humidity": 60
+  },
+  "wind": {
+    "speed": 2.2
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "weather": [
+    {
+      "id": 601,
+      "main": "snow",
+      "description": "snow"
+    }
+  ],
+  "main": {
+    "temp": -2,
+    "humidity": 80
+  },
+  "wind": {
+    "speed": 2.8
+  }
+}

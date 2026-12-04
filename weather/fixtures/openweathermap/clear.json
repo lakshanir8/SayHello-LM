@@ -1,0 +1,16 @@
+{
+  "weather": [
+    {
+      "id": 800,
+      "main": "clear sky",
+      "description": "clear sky"
+    }
+  ],
+  "main": {
+    "temp": 31,
+    "humidity": 50
+  },
+  "wind": {
+    "speed": 2.8
+  }
+}

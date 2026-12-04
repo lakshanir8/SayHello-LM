@@ -1,0 +1,16 @@
+{
+  "weather": [
+    {
+      "id": 501,
+      "main": "moderate rain",
+      "description": "moderate rain"
+    }
+  ],
+  "main": {
+    "temp": 24,
+    "humidity": 90
+  },
+  "wind": {
+    "speed": 3.3
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "latitude": 13.08,
+  "longitude": 80.27,
+  "current_units": {
+    "temperature_2m": "°C",
+    "wind_speed_10m": "km/h"
+  },
+  "current": {
+    "time": "2026-12-04T10:00",
+    "temperature_2m": 23,
+    "relative_humidity_2m": 55,
+    "weather_code": 1,
+    "wind_speed_10m": 10
+  }
+}

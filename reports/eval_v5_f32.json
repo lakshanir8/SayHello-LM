@@ -1,0 +1,5029 @@
+{
+ "settings": {
+  "bin": "/home/sandbox/work/llama2.c/run",
+  "model": "/tmp/v5_f32.bin",
+  "tok": "/home/sandbox/work/llama2.c/data/tok1024.bin",
+  "out": "reports/eval_v5_f32.json",
+  "per_sit": 40,
+  "seeds": 3,
+  "temp": "0.7",
+  "train": "/home/sandbox/work/SayHello-LM/scripts/../data/v5/train.txt",
+  "val": "/home/sandbox/work/SayHello-LM/scripts/../data/v5/val.txt",
+  "unseen": "/home/sandbox/work/SayHello-LM/scripts/../data/v5/test_unseen.txt",
+  "old_train": "/home/sandbox/work/SayHello-LM/scripts/../data/train.txt",
+  "situations": "",
+  "regions": "",
+  "mode": "strict"
+ },
+ "summary": {
+  "outputs": 5229,
+  "pass_rate_all_seeds": 0.7144769554408109,
+  "placeholder_correct": 0.9858481545228533,
+  "control_leak": 0.0007649646203863071,
+  "blocked_tone_outputs": 0,
+  "guilt_outputs": 0,
+  "medical_outputs": 1,
+  "severe_humor_outputs": 0,
+  "novel_not_in_train": 0.22296573875802997,
+  "novel_not_in_train_val_test": 0.0,
+  "unique_per_1000_passing": 115.09635974304068,
+  "weakest_new": [
+   "day_payday",
+   0.0,
+   0.0
+  ],
+  "weakest_old": [
+   "holiday_newYear",
+   0.11764705882352941,
+   0.11764705882352941
+  ],
+  "reason_totals": {
+   "exclamation_not_allowed": 57,
+   "template_not_in_grammar": 1259,
+   "medical_advice": 1,
+   "placeholder_not_for_situation": 39,
+   "wrong_day": 7,
+   "repeated_placeholder": 22,
+   "missing_required_placeholder": 13,
+   "length": 10,
+   "tail_not_for_slot": 76,
+   "opener_not_for_slot": 5,
+   "control_tag_leak": 4
+  }
+ },
+ "per_situation": {
+  "appUpdated": {
+   "old": false,
+   "prompts": 39,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "birthday": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.725,
+   "best_of_3": 0.75,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 36,
+    "medical_advice": 1
+   }
+  },
+  "briefing": {
+   "old": true,
+   "prompts": 31,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  },
+  "completed": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "count": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.7,
+   "best_of_3": 0.725,
+   "placeholder_ok": 0.7916666666666666,
+   "control_leak": 0.0,
+   "reasons": {
+    "placeholder_not_for_situation": 25,
+    "template_not_in_grammar": 8,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_friday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.21875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 31,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_monday": {
+   "old": true,
+   "prompts": 30,
+   "raw_pass": 0.6,
+   "best_of_3": 0.6,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 38,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_monthEnd": {
+   "old": false,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 0.96875,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 3
+   }
+  },
+  "day_monthStart": {
+   "old": false,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "day_payday": {
+   "old": false,
+   "prompts": 3,
+   "raw_pass": 0.0,
+   "best_of_3": 0.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "wrong_day": 7,
+    "template_not_in_grammar": 2
+   }
+  },
+  "day_saturday": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 0.9444444444444444,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_sunday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "day_thursday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "day_tuesday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "day_wednesday": {
+   "old": true,
+   "prompts": 32,
+   "raw_pass": 0.9375,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2,
+    "template_not_in_grammar": 11
+   }
+  },
+  "day_weekend": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.5,
+   "best_of_3": 0.5,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 60
+   }
+  },
+  "firstVisit": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.7,
+   "best_of_3": 0.7,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 48
+   }
+  },
+  "goalProgress": {
+   "old": false,
+   "prompts": 40,
+   "raw_pass": 0.925,
+   "best_of_3": 0.925,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 15,
+    "exclamation_not_allowed": 1
+   }
+  },
+  "goalReached": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.7,
+   "best_of_3": 0.75,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 34
+   }
+  },
+  "holiday_baisakhi": {
+   "old": false,
+   "prompts": 8,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  },
+  "holiday_bakrid": {
+   "old": false,
+   "prompts": 18,
+   "raw_pass": 0.9444444444444444,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "holiday_bihu": {
+   "old": false,
+   "prompts": 18,
+   "raw_pass": 0.1111111111111111,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 22,
+    "exclamation_not_allowed": 1
+   }
+  },
+  "holiday_christmas": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "holiday_diwali": {
+   "old": false,
+   "prompts": 12,
+   "raw_pass": 0.0,
+   "best_of_3": 0.16666666666666666,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 34
+   }
+  },
+  "holiday_durgaPuja": {
+   "old": false,
+   "prompts": 12,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 23
+   }
+  },
+  "holiday_dussehra": {
+   "old": false,
+   "prompts": 12,
+   "raw_pass": 0.16666666666666666,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 22
+   }
+  },
+  "holiday_eid": {
+   "old": true,
+   "prompts": 18,
+   "raw_pass": 0.9444444444444444,
+   "best_of_3": 0.9444444444444444,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 18,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "holiday_ganeshChaturthi": {
+   "old": false,
+   "prompts": 12,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 24
+   }
+  },
+  "holiday_gurpurab": {
+   "old": false,
+   "prompts": 8,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 9
+   }
+  },
+  "holiday_guruNanakJayanti": {
+   "old": false,
+   "prompts": 18,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "holiday_holi": {
+   "old": false,
+   "prompts": 12,
+   "raw_pass": 0.0,
+   "best_of_3": 0.08333333333333333,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 35
+   }
+  },
+  "holiday_independenceDay": {
+   "old": false,
+   "prompts": 12,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 23
+   }
+  },
+  "holiday_karthigaiDeepam": {
+   "old": false,
+   "prompts": 18,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "holiday_lohri": {
+   "old": false,
+   "prompts": 18,
+   "raw_pass": 0.9444444444444444,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 1
+   }
+  },
+  "holiday_makarSankranti": {
+   "old": false,
+   "prompts": 12,
+   "raw_pass": 0.08333333333333333,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 23
+   }
+  },
+  "holiday_navratri": {
+   "old": false,
+   "prompts": 12,
+   "raw_pass": 0.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 24
+   }
+  },
+  "holiday_newYear": {
+   "old": true,
+   "prompts": 17,
+   "raw_pass": 0.11764705882352941,
+   "best_of_3": 0.11764705882352941,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 49
+   }
+  },
+  "holiday_onam": {
+   "old": false,
+   "prompts": 9,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 4
+   }
+  },
+  "holiday_pongal": {
+   "old": false,
+   "prompts": 12,
+   "raw_pass": 0.0,
+   "best_of_3": 0.75,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 27
+   }
+  },
+  "holiday_puthandu": {
+   "old": false,
+   "prompts": 12,
+   "raw_pass": 0.0,
+   "best_of_3": 0.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 36
+   }
+  },
+  "holiday_rakshaBandhan": {
+   "old": false,
+   "prompts": 6,
+   "raw_pass": 0.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 6
+   }
+  },
+  "holiday_republicDay": {
+   "old": false,
+   "prompts": 12,
+   "raw_pass": 0.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 12
+   }
+  },
+  "holiday_ugadi": {
+   "old": false,
+   "prompts": 12,
+   "raw_pass": 0.0,
+   "best_of_3": 0.08333333333333333,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 35
+   }
+  },
+  "holiday_vishu": {
+   "old": false,
+   "prompts": 8,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  },
+  "milestone": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.7,
+   "best_of_3": 0.7,
+   "placeholder_ok": 0.85,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 18,
+    "repeated_placeholder": 12,
+    "placeholder_not_for_situation": 5,
+    "missing_required_placeholder": 1,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "offline": {
+   "old": false,
+   "prompts": 18,
+   "raw_pass": 0.9444444444444444,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "resume": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.3,
+   "best_of_3": 0.7,
+   "placeholder_ok": 0.95,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 45,
+    "length": 10,
+    "missing_required_placeholder": 6
+   }
+  },
+  "returning": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.65,
+   "best_of_3": 0.725,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 34,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "rewardReady": {
+   "old": false,
+   "prompts": 8,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 0.9166666666666666,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 10,
+    "placeholder_not_for_situation": 2
+   }
+  },
+  "sessionEnd": {
+   "old": false,
+   "prompts": 40,
+   "raw_pass": 0.975,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 4,
+    "template_not_in_grammar": 1
+   }
+  },
+  "streak": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.225,
+   "best_of_3": 0.475,
+   "placeholder_ok": 0.8666666666666667,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 57,
+    "repeated_placeholder": 10,
+    "missing_required_placeholder": 6,
+    "exclamation_not_allowed": 1
+   }
+  },
+  "streakAtRisk": {
+   "old": false,
+   "prompts": 32,
+   "raw_pass": 0.96875,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "streakBroken": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.325,
+   "best_of_3": 0.7,
+   "placeholder_ok": 0.9583333333333334,
+   "control_leak": 0.0,
+   "reasons": {
+    "placeholder_not_for_situation": 5,
+    "template_not_in_grammar": 46,
+    "exclamation_not_allowed": 1
+   }
+  },
+  "timeOfDay": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.175,
+   "best_of_3": 0.575,
+   "placeholder_ok": 0.9833333333333333,
+   "control_leak": 0.0,
+   "reasons": {
+    "tail_not_for_slot": 76,
+    "opener_not_for_slot": 5,
+    "placeholder_not_for_situation": 2
+   }
+  },
+  "weather_clear": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.775,
+   "best_of_3": 0.775,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 24,
+    "exclamation_not_allowed": 3
+   }
+  },
+  "weather_cloudy": {
+   "old": true,
+   "prompts": 35,
+   "raw_pass": 0.9142857142857143,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 6,
+    "exclamation_not_allowed": 1
+   }
+  },
+  "weather_cold": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.6,
+   "best_of_3": 0.6,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 48
+   }
+  },
+  "weather_drizzle": {
+   "old": false,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_fog": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.6,
+   "best_of_3": 0.6,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 78
+   }
+  },
+  "weather_heatwave": {
+   "old": false,
+   "prompts": 18,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  },
+  "weather_hot": {
+   "old": true,
+   "prompts": 39,
+   "raw_pass": 0.5128205128205128,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 40,
+    "exclamation_not_allowed": 1
+   }
+  },
+  "weather_humid": {
+   "old": true,
+   "prompts": 26,
+   "raw_pass": 0.6923076923076923,
+   "best_of_3": 0.6923076923076923,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 24,
+    "exclamation_not_allowed": 1
+   }
+  },
+  "weather_pleasant": {
+   "old": false,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 1
+   }
+  },
+  "weather_rain": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.725,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 22,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_smoggy": {
+   "old": false,
+   "prompts": 18,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {}
+  },
+  "weather_snow": {
+   "old": true,
+   "prompts": 40,
+   "raw_pass": 0.35,
+   "best_of_3": 0.7,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 62,
+    "exclamation_not_allowed": 2
+   }
+  },
+  "weather_storm": {
+   "old": true,
+   "prompts": 30,
+   "raw_pass": 0.6,
+   "best_of_3": 0.6,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.044444444444444446,
+   "reasons": {
+    "template_not_in_grammar": 32,
+    "control_tag_leak": 4
+   }
+  },
+  "weather_windy": {
+   "old": false,
+   "prompts": 32,
+   "raw_pass": 1.0,
+   "best_of_3": 1.0,
+   "placeholder_ok": 1.0,
+   "control_leak": 0.0,
+   "reasons": {
+    "template_not_in_grammar": 2
+   }
+  }
+ },
+ "fails": [
+  [
+   "appUpdated",
+   "anytime meditation appUpdated plain gen",
+   2,
+   "Nice and new, {name}! {appName} just got better",
+   "exclamation_not_allowed"
+  ],
+  [
+   "appUpdated",
+   "anytime meditation appUpdated plain gen",
+   3,
+   "Update complete, {name}! {appName} just got better",
+   "exclamation_not_allowed"
+  ],
+  [
+   "birthday",
+   "anytime productivity birthday humor in",
+   1,
+   "Happy birthday, {name}! Enjoy your special day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime productivity birthday humor in",
+   2,
+   "Janamdin ki hardik badhai, {name}! Enjoy your day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime productivity birthday humor in",
+   3,
+   "Wishing you a great birthday, {name}. Another lap around the sun",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime books birthday humor in",
+   1,
+   "Happy birthday, {name}! Enjoy your special day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime books birthday humor in",
+   2,
+   "Janamdin ki hardik badhai, {name}! Enjoy your day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime books birthday humor in",
+   3,
+   "Wishing you a great birthday, {name}. Many happy returns",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime fitness birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime music birthday humor in",
+   1,
+   "Happy birthday, {name}! Enjoy your special day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime music birthday humor in",
+   2,
+   "Janamdin ki hardik badhai, {name}! Enjoy your day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime music birthday humor in",
+   3,
+   "Wishing you a great birthday, {name}. Many happy returns",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime learning birthday humor in",
+   1,
+   "Happy birthday, {name}! Enjoy your special day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime learning birthday humor in",
+   2,
+   "Janamdin ki hardik badhai, {name}! Enjoy your day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime learning birthday humor in",
+   3,
+   "Wishing you a great birthday, {name}. Another lap around the sun",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime generic birthday humor in",
+   1,
+   "Happy birthday, {name}! Enjoy your special day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime generic birthday humor in",
+   2,
+   "Janamdin ki hardik badhai, {name}! Enjoy your day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime generic birthday humor in",
+   3,
+   "Wishing you a great birthday, {name}. Another lap around the sun",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime books birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime health birthday plain hi",
+   1,
+   "Janamdin ki hardik badhai, {name}. Treat yourself",
+   "medical_advice"
+  ],
+  [
+   "birthday",
+   "anytime games birthday humor in",
+   1,
+   "Happy birthday, {name}! Enjoy your special day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime games birthday humor in",
+   2,
+   "Janamdin ki hardik badhai, {name}! Enjoy your day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime games birthday humor in",
+   3,
+   "Wishing you a great birthday, {name}. Many happy returns",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime shopping birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime food birthday humor in",
+   1,
+   "Happy birthday, {name}! Enjoy your special day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime food birthday humor in",
+   2,
+   "Janamdin ki hardik badhai, {name}! Enjoy your day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime food birthday humor in",
+   3,
+   "Wishing you a great birthday, {name}. Many happy returns",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime notes birthday formal gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime fitness birthday plain in",
+   1,
+   "Janamdin ki hardik badhai, {name}. Treat yourself",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime fitness birthday plain in",
+   2,
+   "Janamdin ki shubhkamnayein, {name}! Enjoy your day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime fitness birthday plain in",
+   3,
+   "Happy birthday, {name}. Enjoy your special day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime learning birthday humor gen",
+   3,
+   "Many happy returns, {name}. We'll be right here",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime news birthday plain in",
+   1,
+   "Janamdin ki hardik badhai, {name}. Treat yourself",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime news birthday plain in",
+   2,
+   "Janamdin ki shubhkamnayein, {name}! Enjoy your day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime news birthday plain in",
+   3,
+   "Janamdin mubarak, {name}! Enjoy your special day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime generic birthday humor gen",
+   3,
+   "Many happy returns, {name}. Have a wonderful day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime productivity birthday plain in",
+   1,
+   "Janamdin ki hardik badhai, {name}. Treat yourself",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime productivity birthday plain in",
+   2,
+   "Janamdin ki shubhkamnayein, {name}! Enjoy your day",
+   "template_not_in_grammar"
+  ],
+  [
+   "birthday",
+   "anytime productivity birthday plain in",
+   3,
+   "Happy birthday, {name}. Enjoy your special day",
+   "template_not_in_grammar"
+  ],
+  [
+   "completed",
+   "anytime meditation completed plain gen",
+   1,
+   "Great job, {name}! \"{justCompleted}\" is complete",
+   "exclamation_not_allowed"
+  ],
+  [
+   "completed",
+   "anytime meditation completed plain gen",
+   3,
+   "Finished, {name}! \"{justCompleted}\" is done",
+   "exclamation_not_allowed"
+  ],
+  [
+   "count",
+   "anytime food count humor in",
+   1,
+   "{count} new thrip, {name}. {days} days, one tap to continue",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime food count humor in",
+   2,
+   "{count} new thriesh {appName} together",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime food count humor in",
+   3,
+   "{count} stories, {name}. {appName} got a glow-up",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime generic count humor in",
+   1,
+   "{count} new thrip, {name}. {days} days, one tap to continue",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime generic count humor in",
+   2,
+   "{count} new thriesh {appName} together",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime generic count humor in",
+   3,
+   "{count} stories, {name}. {appName} got a glow-up",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime shopping count plain in",
+   1,
+   "{count} new throuph, {name}. {days} days in a row",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime shopping count plain in",
+   2,
+   "{count} new things walked in",
+   "template_not_in_grammar"
+  ],
+  [
+   "count",
+   "anytime shopping count plain in",
+   3,
+   "{count} stories, {name}! {appName} has been updated",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime meditation count plain gen",
+   1,
+   "Hey, {name}! {count} updates since last time",
+   "exclamation_not_allowed"
+  ],
+  [
+   "count",
+   "anytime meditation count plain gen",
+   3,
+   "Hello, {name}! {count} new updates are waiting",
+   "exclamation_not_allowed"
+  ],
+  [
+   "count",
+   "anytime food count plain in",
+   1,
+   "{count} new throuph, {name}. {days} days in a row",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime food count plain in",
+   2,
+   "{count} new things walked in",
+   "template_not_in_grammar"
+  ],
+  [
+   "count",
+   "anytime food count plain in",
+   3,
+   "{count} stories, {name}! {appName} has been updated",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime fitness count plain in",
+   1,
+   "{count} new things, {name}! {days} days so far, nice and steady",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime fitness count plain in",
+   2,
+   "{count} new things walked in",
+   "template_not_in_grammar"
+  ],
+  [
+   "count",
+   "anytime fitness count plain in",
+   3,
+   "{count} headah, {name}! {appName} is feeling brand new",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime finance count plain in",
+   1,
+   "{count} new things, {name}! {days} days so far, nice and steady",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime finance count plain in",
+   2,
+   "{count} new things walked in",
+   "template_not_in_grammar"
+  ],
+  [
+   "count",
+   "anytime finance count plain in",
+   3,
+   "{count} headah, {name}! {appName} is feeling brand new",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime productivity count plain in",
+   1,
+   "{count} new things, {name}! {days} days so far, nice and steady",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime productivity count plain in",
+   2,
+   "{count} new things walked in",
+   "template_not_in_grammar"
+  ],
+  [
+   "count",
+   "anytime productivity count plain in",
+   3,
+   "{count} headah, {name}! {appName} is feeling brand new",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime books count plain in",
+   1,
+   "{count} new things, {name}! {days} days so far, nice and steady",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime books count plain in",
+   2,
+   "{count} new things walked in",
+   "template_not_in_grammar"
+  ],
+  [
+   "count",
+   "anytime books count plain in",
+   3,
+   "{count} headah, {name}! {appName} is feeling brand new",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime news count plain in",
+   1,
+   "{count} new things, {name}! {days} days so far, nice and steady",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime news count plain in",
+   2,
+   "{count} new things walked in",
+   "template_not_in_grammar"
+  ],
+  [
+   "count",
+   "anytime news count plain in",
+   3,
+   "{count} stories, {name}! {appName} has been updated",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime music count plain in",
+   1,
+   "{count} new throuph, {name}. {days} days in a row",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime music count plain in",
+   2,
+   "{count} new things walked in",
+   "template_not_in_grammar"
+  ],
+  [
+   "count",
+   "anytime music count plain in",
+   3,
+   "{count} stories, {name}! {appName} has been updated",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime fitness count humor in",
+   1,
+   "{count} new thriks, {name}. {days} days, one tap to continue",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime fitness count humor in",
+   2,
+   "{count} new thriesh {appName} together",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "count",
+   "anytime fitness count humor in",
+   3,
+   "{count} stories, {name}. {appName} got a glow-up",
+   "placeholder_not_for_situation"
+  ],
+  [
+   "day_friday",
+   "anytime notes day_friday humor gen",
+   2,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime learning day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime ride day_friday plain gen",
+   3,
+   "Happy Friday, {name}! Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime learning day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime social day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime notes day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime finance day_friday plain gen",
+   3,
+   "Happy Friday, {name}! Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime books day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime video day_friday plain gen",
+   3,
+   "Happy Friday, {name}! Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime food day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime generic day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime food day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime games day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime travel day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime meditation day_friday plain gen",
+   2,
+   "Friday, {name}! Finish strong",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_friday",
+   "anytime meditation day_friday plain gen",
+   3,
+   "Happy Friday, {name}! Freedom is near",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_friday",
+   "anytime video day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime travel day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime shopping day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime productivity day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime health day_friday plain gen",
+   3,
+   "Happy Friday, {name}! Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime generic day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime music day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime news day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime shopping day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime news day_friday plain gen",
+   3,
+   "Happy Friday, {name}! Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime music day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime games day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime books day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime fitness day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime social day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime fitness day_friday plain gen",
+   1,
+   "Friday, {name}. Freedom is near",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_friday",
+   "anytime productivity day_friday humor gen",
+   1,
+   "It's Friday, {name}. Wrap it up nicely",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime music day_monday plain in",
+   1,
+   "Happy Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime music day_monday plain in",
+   2,
+   "Happy Monday, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime music day_monday plain in",
+   3,
+   "Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime news day_monday plain in",
+   1,
+   "Happy Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime news day_monday plain in",
+   2,
+   "Happy Monday, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime news day_monday plain in",
+   3,
+   "Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime books day_monday plain in",
+   1,
+   "Happy Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime books day_monday plain in",
+   2,
+   "Happy Monday, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime books day_monday plain in",
+   3,
+   "Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime meditation day_monday plain gen",
+   2,
+   "Monday, {name}! A fresh start",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_monday",
+   "anytime meditation day_monday plain gen",
+   3,
+   "It's Monday, {name}! Enjoy it",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_monday",
+   "anytime games day_monday plain in",
+   1,
+   "Happy Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime games day_monday plain in",
+   2,
+   "Happy Monday, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime games day_monday plain in",
+   3,
+   "Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime learning day_monday plain in",
+   1,
+   "Happy Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime learning day_monday plain in",
+   2,
+   "Happy Monday, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime learning day_monday plain in",
+   3,
+   "Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime shopping day_monday plain in",
+   1,
+   "Happy Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime shopping day_monday plain in",
+   2,
+   "Happy Monday, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime shopping day_monday plain in",
+   3,
+   "Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime travel day_monday plain in",
+   1,
+   "Happy Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime travel day_monday plain in",
+   2,
+   "Happy Monday, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime travel day_monday plain in",
+   3,
+   "Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime productivity day_monday plain in",
+   1,
+   "Happy Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime productivity day_monday plain in",
+   2,
+   "Happy Monday, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime productivity day_monday plain in",
+   3,
+   "Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime fitness day_monday plain in",
+   1,
+   "Happy Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime fitness day_monday plain in",
+   2,
+   "Happy Monday, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime fitness day_monday plain in",
+   3,
+   "Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime finance day_monday plain in",
+   1,
+   "Happy Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime finance day_monday plain in",
+   2,
+   "Happy Monday, {name}. Ease into the week",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime finance day_monday plain in",
+   3,
+   "Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime food day_monday plain in",
+   1,
+   "Happy Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime food day_monday plain in",
+   2,
+   "Happy Monday, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime food day_monday plain in",
+   3,
+   "Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime notes day_monday plain gen",
+   2,
+   "Happy Monday, {name}! Weekend is knocking",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime generic day_monday plain in",
+   1,
+   "Happy Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime generic day_monday plain in",
+   2,
+   "Happy Monday, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime generic day_monday plain in",
+   3,
+   "Monday, {name}! A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monday",
+   "anytime productivity day_monday plain gen",
+   2,
+   "Happy Monday, {name}! Weekend is knocking",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_monthEnd",
+   "anytime meditation day_monthEnd plain gen",
+   1,
+   "Month's almost done, {name}! Tie up loose ends",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_monthEnd",
+   "anytime meditation day_monthEnd plain gen",
+   2,
+   "Last day of the month, {name}! Finish what matters",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_monthEnd",
+   "anytime meditation day_monthEnd plain gen",
+   3,
+   "Final stretch, {name}! Time to review",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_monthStart",
+   "anytime meditation day_monthStart plain gen",
+   2,
+   "A fresh month, {name}! Make it a good one",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_payday",
+   "anytime finance day_payday plain gen",
+   1,
+   "It's Sunday, {name}. Enjoy the pause",
+   "wrong_day"
+  ],
+  [
+   "day_payday",
+   "anytime finance day_payday plain gen",
+   2,
+   "Sunday, {name}! Time to relax",
+   "wrong_day"
+  ],
+  [
+   "day_payday",
+   "anytime finance day_payday plain gen",
+   3,
+   "Payday, {name}! Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_payday",
+   "anytime shopping day_payday humor gen",
+   1,
+   "Payday, {name}. Sunday scaries not allowed",
+   "wrong_day"
+  ],
+  [
+   "day_payday",
+   "anytime shopping day_payday humor gen",
+   2,
+   "Sunday, {name}! Sunday scaries not allowed",
+   "wrong_day"
+  ],
+  [
+   "day_payday",
+   "anytime shopping day_payday humor gen",
+   3,
+   "It's Monday, {name}! Coffee is not optional",
+   "wrong_day"
+  ],
+  [
+   "day_payday",
+   "anytime shopping day_payday plain gen",
+   1,
+   "It's Sunday, {name}. Enjoy the pause",
+   "wrong_day"
+  ],
+  [
+   "day_payday",
+   "anytime shopping day_payday plain gen",
+   2,
+   "Sunday, {name}! Time to relax",
+   "wrong_day"
+  ],
+  [
+   "day_payday",
+   "anytime shopping day_payday plain gen",
+   3,
+   "Payday, {name}! Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_saturday",
+   "anytime meditation day_saturday plain gen",
+   1,
+   "Saturday, {name}! Enjoy it",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_saturday",
+   "anytime meditation day_saturday plain gen",
+   2,
+   "It's Saturday, {name}! Enjoy it",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_sunday",
+   "anytime meditation day_sunday plain gen",
+   2,
+   "Sunday, {name}! Take it easy",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_sunday",
+   "anytime meditation day_sunday plain gen",
+   3,
+   "Sunday, {name}! Take it easy",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_thursday",
+   "anytime meditation day_thursday plain gen",
+   1,
+   "Thursday check-in, {name}! Nearly there",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_tuesday",
+   "anytime meditation day_tuesday plain gen",
+   2,
+   "Tuesday check-in, {name}! Make it count",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_wednesday",
+   "anytime meditation day_wednesday plain gen",
+   2,
+   "Happy Wednesday, {name}! Halfway through the week",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_wednesday",
+   "anytime meditation day_wednesday plain gen",
+   3,
+   "Good Wednesday, {name}! Halfway through the week",
+   "exclamation_not_allowed"
+  ],
+  [
+   "day_wednesday",
+   "anytime books day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime notes day_wednesday humor gen",
+   1,
+   "Wednesday has arrived, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime travel day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime learning day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime generic day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime music day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime productivity day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime fitness day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime games day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime news day_wednesday humor gen",
+   1,
+   "Wednesday has arrived, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_wednesday",
+   "anytime news day_wednesday humor gen",
+   3,
+   "Hello, Wednesday, {name}. Midweek momentum",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime productivity day_weekend plain in",
+   1,
+   "Weekend, {name}. Pants are optional",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime productivity day_weekend plain in",
+   2,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime productivity day_weekend plain in",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime music day_weekend humor in",
+   1,
+   "Weekend plan: nothing, {name}. Chai a small umbrella",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime music day_weekend humor in",
+   2,
+   "Weekend aa gaya, {name}. Chai is on you",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime music day_weekend humor in",
+   3,
+   "Happy weekend, {name}! Chai solges every hot",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime learning day_weekend humor in",
+   1,
+   "Weekend plan: nothing, {name}. Chai a small umbrella",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime learning day_weekend humor in",
+   2,
+   "Weekend aa gaya, {name}. Chai is on you",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime learning day_weekend humor in",
+   3,
+   "Happy weekend, {name}! Chai solges every hot",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime news day_weekend humor in",
+   1,
+   "Weekend plan: nothing, {name}. Chai a small umbrella",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime news day_weekend humor in",
+   2,
+   "Weekend aa gaya, {name}. Chai is on you",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime news day_weekend humor in",
+   3,
+   "Happy weekend, {name}! Chai solges every hot",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime finance day_weekend plain in",
+   1,
+   "Happy weekend, {name}. Make it a good one",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime finance day_weekend plain in",
+   2,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime finance day_weekend plain in",
+   3,
+   "Weekend aaBandhan wishes, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime food day_weekend plain in",
+   1,
+   "Weekend, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime food day_weekend plain in",
+   2,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime food day_weekend plain in",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime learning day_weekend plain in",
+   1,
+   "Weekend, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime learning day_weekend plain in",
+   2,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime learning day_weekend plain in",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime travel day_weekend humor in",
+   1,
+   "Weekend plan: nothing, {name}. Chai a small umbrella",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime travel day_weekend humor in",
+   2,
+   "Weekend aa gaya, {name}. Chai is on you",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime travel day_weekend humor in",
+   3,
+   "Happy weekend, {name}! Chai solges every hot",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime books day_weekend humor in",
+   1,
+   "Weekend plan: nothing, {name}. Chai a small umbrella",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime books day_weekend humor in",
+   2,
+   "Weekend aa gaya, {name}. Chai is on you",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime books day_weekend humor in",
+   3,
+   "Happy weekend, {name}! Chai solges every hot",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime travel day_weekend plain in",
+   1,
+   "Weekend, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime travel day_weekend plain in",
+   2,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime travel day_weekend plain in",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime fitness day_weekend plain in",
+   1,
+   "Weekend aa gaya, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime fitness day_weekend plain in",
+   2,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime fitness day_weekend plain in",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime games day_weekend humor in",
+   1,
+   "Weekend plan: nothing, {name}. Chai a small umbrella",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime games day_weekend humor in",
+   2,
+   "Weekend aa gaya, {name}. Chai is on you",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime games day_weekend humor in",
+   3,
+   "Happy weekend, {name}! Chai solges every hot",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime productivity day_weekend humor in",
+   1,
+   "Weekend plan: nothing, {name}. Chai a small umbrella",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime productivity day_weekend humor in",
+   2,
+   "Weekend aa gaya, {name}. Chai is on you",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime productivity day_weekend humor in",
+   3,
+   "Happy weekend, {name}! Chai solges every hot",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime shopping day_weekend plain in",
+   1,
+   "Weekend, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime shopping day_weekend plain in",
+   2,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime shopping day_weekend plain in",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime news day_weekend plain in",
+   1,
+   "Happy weekend, {name}. Make it a good one",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime news day_weekend plain in",
+   2,
+   "Weekend aa gaya, {name}. Enjoy",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime news day_weekend plain in",
+   3,
+   "Weekend aa gaya, {name}. Midweek mood: loading",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime books day_weekend plain in",
+   1,
+   "Weekend, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime books day_weekend plain in",
+   2,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime books day_weekend plain in",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime music day_weekend plain in",
+   1,
+   "Weekend, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime music day_weekend plain in",
+   2,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime music day_weekend plain in",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime fitness day_weekend humor in",
+   1,
+   "Weekend plan: nothing, {name}. Chai a small umbrella",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime fitness day_weekend humor in",
+   2,
+   "Weekend aa gaya, {name}. Chai is on you",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime fitness day_weekend humor in",
+   3,
+   "Happy weekend, {name}! Chai solges every hot",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime games day_weekend plain in",
+   1,
+   "Weekend, {name}. A fresh start",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime games day_weekend plain in",
+   2,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime games day_weekend plain in",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime generic day_weekend plain in",
+   1,
+   "Happy weekend, {name}. Make it a good one",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime generic day_weekend plain in",
+   2,
+   "Weekend aa gaya, {name}. Enjoy",
+   "template_not_in_grammar"
+  ],
+  [
+   "day_weekend",
+   "anytime generic day_weekend plain in",
+   3,
+   "Weekend aaBandhan wishes, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime music firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime books firstVisit plain in",
+   1,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime books firstVisit plain in",
+   2,
+   "Welcome, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime books firstVisit plain in",
+   3,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime music firstVisit plain in",
+   1,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime music firstVisit plain in",
+   2,
+   "Welcome, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime music firstVisit plain in",
+   3,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime travel firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime travel firstVisit plain in",
+   1,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime travel firstVisit plain in",
+   2,
+   "Welcome, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime travel firstVisit plain in",
+   3,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime finance firstVisit plain in",
+   1,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime finance firstVisit plain in",
+   2,
+   "Welcome, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime finance firstVisit plain in",
+   3,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime learning firstVisit plain in",
+   1,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime learning firstVisit plain in",
+   2,
+   "Welcome, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime learning firstVisit plain in",
+   3,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime food firstVisit plain in",
+   1,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime food firstVisit plain in",
+   2,
+   "Welcome, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime food firstVisit plain in",
+   3,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime shopping firstVisit plain in",
+   1,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime shopping firstVisit plain in",
+   2,
+   "Welcome, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime shopping firstVisit plain in",
+   3,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime productivity firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime news firstVisit plain in",
+   1,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime news firstVisit plain in",
+   2,
+   "Welcome, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime news firstVisit plain in",
+   3,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime productivity firstVisit plain in",
+   1,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime productivity firstVisit plain in",
+   2,
+   "Welcome, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime productivity firstVisit plain in",
+   3,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime games firstVisit plain in",
+   1,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime games firstVisit plain in",
+   2,
+   "Welcome, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime games firstVisit plain in",
+   3,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime generic firstVisit plain in",
+   1,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime generic firstVisit plain in",
+   2,
+   "Welcome, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime generic firstVisit plain in",
+   3,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime shopping firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime fitness firstVisit plain in",
+   1,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime fitness firstVisit plain in",
+   2,
+   "Welcome, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime fitness firstVisit plain in",
+   3,
+   "Welcome, {name}. Let's explore {appName} together",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime games firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime news firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime generic firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime video firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime fitness firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime learning firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime notes firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "firstVisit",
+   "anytime books firstVisit humor gen",
+   2,
+   "Hello, {name}. {appName} is ready for you",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime generic goalProgress formal gen",
+   3,
+   "Good going, {name}. {percent} done so far",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime books goalProgress motivational gen",
+   1,
+   "Steady steps, {name}. {percent} done, progress is progress",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime books goalProgress motivational gen",
+   2,
+   "Progress update, {name}! {percent} done in {minutes} minutes",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime books goalProgress motivational gen",
+   3,
+   "You're getting there, {name}! {percent} done and still smiling",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime news goalProgress formal gen",
+   3,
+   "Good going, {name}. {percent} done so far",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime finance goalProgress formal gen",
+   3,
+   "Good going, {name}. {percent} done so far",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime meditation goalProgress plain gen",
+   2,
+   "Progress update, {name}! {percent} done in {minutes} minutes",
+   "exclamation_not_allowed"
+  ],
+  [
+   "goalProgress",
+   "anytime notes goalProgress formal gen",
+   3,
+   "Good going, {name}. {percent} done so far",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime productivity goalProgress motivational gen",
+   1,
+   "Steady steps, {name}. {percent} done, progress is progress",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime productivity goalProgress motivational gen",
+   2,
+   "Progress update, {name}! {percent} done in {minutes} minutes",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime productivity goalProgress motivational gen",
+   3,
+   "You're getting there, {name}! {percent} done, your future self cheers",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime health goalProgress formal gen",
+   3,
+   "Good going, {name}. {percent} done so far",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime fitness goalProgress motivational gen",
+   1,
+   "Steady steps, {name}. {percent} done, progress is progress",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime fitness goalProgress motivational gen",
+   2,
+   "Progress update, {name}! {percent} done in {minutes} minutes",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime fitness goalProgress motivational gen",
+   3,
+   "You're getting there, {name}! {percent} done and still smiling",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalProgress",
+   "anytime learning goalProgress formal gen",
+   3,
+   "Good going, {name}. {percent} done so far",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime finance goalReached plain in",
+   1,
+   "Goal complete, {name}! Target hit",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime finance goalReached plain in",
+   2,
+   "Shabash, {name}! You did it",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime finance goalReached plain in",
+   3,
+   "Bahut badhai, {name}! Target hit",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime games goalReached plain in",
+   1,
+   "Shabash, {name}. Well earned",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime games goalReached plain in",
+   2,
+   "Goal reached, {name}! Well earned",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime games goalReached plain in",
+   3,
+   "Bahut badhai, {name}! Target hit",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime travel goalReached plain in",
+   1,
+   "Shabash, {name}. Well earned",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime travel goalReached plain in",
+   2,
+   "Goal reached, {name}! Well earned",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime travel goalReached plain in",
+   3,
+   "Bahut badhai, {name}! Target hit",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime food goalReached plain in",
+   1,
+   "Shabash, {name}. Well earned",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime food goalReached plain in",
+   2,
+   "Goal reached, {name}! Well earned",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime food goalReached plain in",
+   3,
+   "Bahut badhai, {name}! Target hit",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime music goalReached plain in",
+   1,
+   "Shabash, {name}. Well earned",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime music goalReached plain in",
+   2,
+   "Goal reached, {name}! Well earned",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime music goalReached plain in",
+   3,
+   "Bahut badhai, {name}! Target hit",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime shopping goalReached plain in",
+   1,
+   "Shabash, {name}. Target hit",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime shopping goalReached plain in",
+   2,
+   "Goal reached, {name}! Well earned",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime shopping goalReached plain in",
+   3,
+   "Bahut badhai, {name}! Target hit",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime news goalReached plain in",
+   1,
+   "Goal complete, {name}! Target hit",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime news goalReached plain in",
+   2,
+   "Shabash, {name}! You did it",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime news goalReached plain in",
+   3,
+   "Bahut badhai, {name}! Target hit",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime books goalReached plain in",
+   1,
+   "Shabash, {name}. Well earned",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime books goalReached plain in",
+   2,
+   "Goal reached, {name}! Well earned",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime books goalReached plain in",
+   3,
+   "Bahut badhai, {name}! Target hit",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime books goalReached motivational gen",
+   1,
+   "Goal reached, {name}! Proud of you",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime books goalReached motivational gen",
+   2,
+   "Goal complete, {name}! Show-off. We love it",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime productivity goalReached plain in",
+   1,
+   "Goal reached, {name}. Proud of you",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime productivity goalReached plain in",
+   2,
+   "Shabash, {name}! You did it",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime productivity goalReached plain in",
+   3,
+   "Bahut badhai, {name}! Target hit",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime learning goalReached motivational gen",
+   1,
+   "Goal reached, {name}! Proud of you",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime learning goalReached motivational gen",
+   2,
+   "Goal complete, {name}! Show-off. We love it",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime fitness goalReached plain in",
+   1,
+   "Shabash, {name}. Well earned",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime fitness goalReached plain in",
+   2,
+   "Goal reached, {name}! Well earned",
+   "template_not_in_grammar"
+  ],
+  [
+   "goalReached",
+   "anytime fitness goalReached plain in",
+   3,
+   "Bahut badhai, {name}! Target hit",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bakrid",
+   "anytime meditation holiday_bakrid plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_bihu",
+   "anytime books holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime shopping holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime travel holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime travel holiday_bihu plain gen",
+   3,
+   "Wishing you a joyful Bakrid, {name}. May your day be bright",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime video holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime video holiday_bihu plain gen",
+   3,
+   "Wishing you a joyful Bakrid, {name}. May your day be bright",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime food holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime food holiday_bihu plain gen",
+   3,
+   "Wishing you a joyful Bakrid, {name}. May your day be bright",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime games holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime games holiday_bihu plain gen",
+   3,
+   "Wishing you a joyful Bakrid, {name}. May your day be bright",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime news holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime productivity holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime meditation holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_bihu",
+   "anytime fitness holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime fitness holiday_bihu plain gen",
+   3,
+   "Wishing you a joyful Bakrid, {name}. May your day be bright",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime ride holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime generic holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime social holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime social holiday_bihu plain gen",
+   3,
+   "Wishing you a joyful Bakrid, {name}. May your day be bright",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime learning holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime notes holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime music holiday_bihu plain gen",
+   1,
+   "Bakrid wishes, {name}! Hope it's a lovely one",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_bihu",
+   "anytime music holiday_bihu plain gen",
+   3,
+   "Wishing you a joyful Bakrid, {name}. May your day be bright",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_christmas",
+   "anytime meditation holiday_christmas plain gen",
+   2,
+   "Merry Christmas, {name}! Wishing you warmth and joy",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_diwali",
+   "anytime travel holiday_diwali plain in",
+   1,
+   "Warm Diwali greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime travel holiday_diwali plain in",
+   2,
+   "Wishing you a joyful Dussehra, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime travel holiday_diwali plain in",
+   3,
+   "Happy Diwali, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime games holiday_diwali plain in",
+   1,
+   "Warm Diwali greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime games holiday_diwali plain in",
+   2,
+   "Wishing you a joyful Dussehra, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime games holiday_diwali plain in",
+   3,
+   "Happy Diwali, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime generic holiday_diwali plain in",
+   1,
+   "Warm Diwali greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime generic holiday_diwali plain in",
+   2,
+   "Wishing you a joyful Dussehra, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime shopping holiday_diwali plain in",
+   1,
+   "Warm Diwali greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime shopping holiday_diwali plain in",
+   2,
+   "Wishing you a joyful Dussehra, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime shopping holiday_diwali plain in",
+   3,
+   "Happy Diwali, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime food holiday_diwali plain in",
+   1,
+   "Warm Diwali greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime food holiday_diwali plain in",
+   2,
+   "Wishing you a joyful Dussehra, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime food holiday_diwali plain in",
+   3,
+   "Happy Diwali, {name}. Plan some time off?",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime news holiday_diwali plain in",
+   1,
+   "Warm Diwali greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime news holiday_diwali plain in",
+   2,
+   "Wishing you a joyful Dussehra, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime news holiday_diwali plain in",
+   3,
+   "Happy Diwali, {name}. Plan some time off?",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime books holiday_diwali plain in",
+   1,
+   "Warm Diwali greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime books holiday_diwali plain in",
+   2,
+   "Wishing you a joyful Dussehra, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime books holiday_diwali plain in",
+   3,
+   "Happy Diwali, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime productivity holiday_diwali plain in",
+   1,
+   "Warm Diwali greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime productivity holiday_diwali plain in",
+   2,
+   "Wishing you a joyful Dussehra, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime learning holiday_diwali plain in",
+   1,
+   "Warm Diwali greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime learning holiday_diwali plain in",
+   2,
+   "Wishing you a joyful Dussehra, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime learning holiday_diwali plain in",
+   3,
+   "Happy Diwali, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime finance holiday_diwali plain in",
+   1,
+   "Warm Diwali greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime finance holiday_diwali plain in",
+   2,
+   "Wishing you a joyful Dussehra, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime finance holiday_diwali plain in",
+   3,
+   "Happy Diwali, {name}. Plan some time off?",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime fitness holiday_diwali plain in",
+   1,
+   "Warm Diwali greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime fitness holiday_diwali plain in",
+   2,
+   "Wishing you a joyful Dussehra, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime fitness holiday_diwali plain in",
+   3,
+   "Happy Diwali, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime music holiday_diwali plain in",
+   1,
+   "Warm Diwali greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime music holiday_diwali plain in",
+   2,
+   "Wishing you a joyful Dussehra, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_diwali",
+   "anytime music holiday_diwali plain in",
+   3,
+   "Happy Diwali, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime news holiday_durgaPuja plain in",
+   2,
+   "Happy Durga Puja, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime news holiday_durgaPuja plain in",
+   3,
+   "Wishing you a joyful Pugadi, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime generic holiday_durgaPuja plain in",
+   2,
+   "Happy Durga Puja, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime generic holiday_durgaPuja plain in",
+   3,
+   "Wishing you a joyful Pugadi, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime finance holiday_durgaPuja plain in",
+   2,
+   "Happy Durga Puja, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime finance holiday_durgaPuja plain in",
+   3,
+   "Wishing you a joyful Pugadi, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime travel holiday_durgaPuja plain in",
+   2,
+   "Happy Durga Puja, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime travel holiday_durgaPuja plain in",
+   3,
+   "Wishing you a joyful Pugadi, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime food holiday_durgaPuja plain in",
+   3,
+   "Wishing you a joyful Pugadi, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime learning holiday_durgaPuja plain in",
+   2,
+   "Happy Durga Puja, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime learning holiday_durgaPuja plain in",
+   3,
+   "Wishing you a joyful Pugadi, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime productivity holiday_durgaPuja plain in",
+   2,
+   "Happy Durga Puja, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime productivity holiday_durgaPuja plain in",
+   3,
+   "Wishing you a joyful Pugadi, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime books holiday_durgaPuja plain in",
+   2,
+   "Happy Durga Puja, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime books holiday_durgaPuja plain in",
+   3,
+   "Wishing you a joyful Pugadi, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime music holiday_durgaPuja plain in",
+   2,
+   "Happy Durga Puja, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime music holiday_durgaPuja plain in",
+   3,
+   "Wishing you a joyful Pugadi, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime shopping holiday_durgaPuja plain in",
+   2,
+   "Happy Durga Puja, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime shopping holiday_durgaPuja plain in",
+   3,
+   "Wishing you a joyful Pugadi, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime fitness holiday_durgaPuja plain in",
+   2,
+   "Happy Durga Puja, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime fitness holiday_durgaPuja plain in",
+   3,
+   "Wishing you a joyful Pugadi, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime games holiday_durgaPuja plain in",
+   2,
+   "Happy Durga Puja, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_durgaPuja",
+   "anytime games holiday_durgaPuja plain in",
+   3,
+   "Wishing you a joyful Pugadi, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime news holiday_dussehra plain in",
+   2,
+   "Warm Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime fitness holiday_dussehra plain in",
+   1,
+   "Happy Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime fitness holiday_dussehra plain in",
+   2,
+   "Warm Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime productivity holiday_dussehra plain in",
+   1,
+   "Happy Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime productivity holiday_dussehra plain in",
+   2,
+   "Warm Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime travel holiday_dussehra plain in",
+   1,
+   "Happy Dussehra, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime travel holiday_dussehra plain in",
+   2,
+   "Warm Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime food holiday_dussehra plain in",
+   1,
+   "Happy Dussehra, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime food holiday_dussehra plain in",
+   2,
+   "Warm Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime games holiday_dussehra plain in",
+   2,
+   "Warm Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime books holiday_dussehra plain in",
+   1,
+   "Happy Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime books holiday_dussehra plain in",
+   2,
+   "Warm Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime music holiday_dussehra plain in",
+   1,
+   "Happy Dussehra, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime music holiday_dussehra plain in",
+   2,
+   "Warm Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime learning holiday_dussehra plain in",
+   1,
+   "Happy Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime learning holiday_dussehra plain in",
+   2,
+   "Warm Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime shopping holiday_dussehra plain in",
+   1,
+   "Happy Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime shopping holiday_dussehra plain in",
+   2,
+   "Warm Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime finance holiday_dussehra plain in",
+   1,
+   "Happy Dussehra, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime finance holiday_dussehra plain in",
+   2,
+   "Warm Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime generic holiday_dussehra plain in",
+   1,
+   "Happy Dussehra, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_dussehra",
+   "anytime generic holiday_dussehra plain in",
+   2,
+   "Warm Dussehra, {name}. Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime music holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime shopping holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime notes holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime video holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime news holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime fitness holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime productivity holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime finance holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime ride holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime health holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime meditation holiday_eid plain gen",
+   1,
+   "Eid Mubarak, {name}! Enjoy the celebrations",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_eid",
+   "anytime meditation holiday_eid plain gen",
+   2,
+   "Eid Mubarak, {name}! Enjoy the celebrations",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_eid",
+   "anytime meditation holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime games holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime food holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime travel holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime social holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime learning holiday_eid plain gen",
+   3,
+   "Happy New Year, {name}! Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime generic holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_eid",
+   "anytime books holiday_eid plain gen",
+   3,
+   "Happy weekend, {name}. Time to relax",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime travel holiday_ganeshChaturthi plain in",
+   2,
+   "Wishing you a joyful Ganesh Christmas, {name}! Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime travel holiday_ganeshChaturthi plain in",
+   3,
+   "Happy Ganesh Chaturthi greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime learning holiday_ganeshChaturthi plain in",
+   2,
+   "Wishing you a joyful Ganesh Christmas, {name}! Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime learning holiday_ganeshChaturthi plain in",
+   3,
+   "Happy Ganesh Chaturthi greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime food holiday_ganeshChaturthi plain in",
+   2,
+   "Wishing you a joyful Ganesh Christmas, {name}! Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime food holiday_ganeshChaturthi plain in",
+   3,
+   "Happy Ganesh Chaturthi greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime music holiday_ganeshChaturthi plain in",
+   2,
+   "Wishing you a joyful Ganesh Christmas, {name}! Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime music holiday_ganeshChaturthi plain in",
+   3,
+   "Happy Ganesh Chaturthi greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime news holiday_ganeshChaturthi plain in",
+   2,
+   "Wishing you a joyful Ganesh Christmas, {name}! Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime news holiday_ganeshChaturthi plain in",
+   3,
+   "Happy Ganesh Chaturthi greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime generic holiday_ganeshChaturthi plain in",
+   2,
+   "Wishing you a joyful Ganesh Christmas, {name}! Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime generic holiday_ganeshChaturthi plain in",
+   3,
+   "Happy Ganesh Chaturthi greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime games holiday_ganeshChaturthi plain in",
+   2,
+   "Wishing you a joyful Ganesh Christmas, {name}! Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime games holiday_ganeshChaturthi plain in",
+   3,
+   "Happy Ganesh Chaturthi greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime fitness holiday_ganeshChaturthi plain in",
+   2,
+   "Wishing you a joyful Ganesh Christmas, {name}! Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime fitness holiday_ganeshChaturthi plain in",
+   3,
+   "Happy Ganesh Chaturthi greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime productivity holiday_ganeshChaturthi plain in",
+   2,
+   "Wishing you a joyful Ganesh Christmas, {name}! Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime productivity holiday_ganeshChaturthi plain in",
+   3,
+   "Happy Ganesh Chaturthi greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime shopping holiday_ganeshChaturthi plain in",
+   2,
+   "Wishing you a joyful Ganesh Christmas, {name}! Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime shopping holiday_ganeshChaturthi plain in",
+   3,
+   "Happy Ganesh Chaturthi greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime books holiday_ganeshChaturthi plain in",
+   2,
+   "Wishing you a joyful Ganesh Christmas, {name}! Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime books holiday_ganeshChaturthi plain in",
+   3,
+   "Happy Ganesh Chaturthi greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime finance holiday_ganeshChaturthi plain in",
+   2,
+   "Wishing you a joyful Ganesh Christmas, {name}! Festive rewards inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_ganeshChaturthi",
+   "anytime finance holiday_ganeshChaturthi plain in",
+   3,
+   "Happy Ganesh Chaturthi greetings, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_gurpurab",
+   "anytime travel holiday_gurpurab plain in",
+   2,
+   "Happy Gurpurab, {name}.",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_gurpurab",
+   "anytime generic holiday_gurpurab plain in",
+   3,
+   "Happy Gurpurab, {name}. Midweek mood: loading",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_gurpurab",
+   "anytime games holiday_gurpurab plain in",
+   2,
+   "Wishing you a joyful Gurpurab, {name}. Plan a festive getaway?",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_gurpurab",
+   "anytime learning holiday_gurpurab plain in",
+   3,
+   "Happy Gurpurab, {name}. Midweek mood: loading",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_gurpurab",
+   "anytime books holiday_gurpurab plain in",
+   3,
+   "Happy Gurpurab, {name}. Midweek mood: loading",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_gurpurab",
+   "anytime shopping holiday_gurpurab plain in",
+   3,
+   "Happy Gurpurab, {name}. Midweek mood: loading",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_gurpurab",
+   "anytime music holiday_gurpurab plain in",
+   2,
+   "Happy Gurpurab, {name}.",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_gurpurab",
+   "anytime news holiday_gurpurab plain in",
+   2,
+   "Wishing you a joyful Gurpurab, {name}.",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_gurpurab",
+   "anytime news holiday_gurpurab plain in",
+   3,
+   "Happy Gurpurab, {name}. Wishing you joy and peace",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_guruNanakJayanti",
+   "anytime meditation holiday_guruNanakJayanti plain gen",
+   3,
+   "Happy Guru Nanak Jayanti, {name}! Enjoy the celebrations",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_holi",
+   "anytime travel holiday_holi plain in",
+   1,
+   "Holi hai, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime travel holiday_holi plain in",
+   2,
+   "Happy Holi, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime travel holiday_holi plain in",
+   3,
+   "Warm Holi wishes, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime food holiday_holi plain in",
+   1,
+   "Holi hai, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime food holiday_holi plain in",
+   3,
+   "Warm Holi wishes, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime fitness holiday_holi plain in",
+   1,
+   "Holi hai, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime fitness holiday_holi plain in",
+   2,
+   "Happy Holi, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime fitness holiday_holi plain in",
+   3,
+   "Warm Holi wishes, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime games holiday_holi plain in",
+   1,
+   "Holi hai, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime games holiday_holi plain in",
+   2,
+   "Happy Holi, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime games holiday_holi plain in",
+   3,
+   "Warm Holi wishes, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime shopping holiday_holi plain in",
+   1,
+   "Holi hai, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime shopping holiday_holi plain in",
+   2,
+   "Happy Holi, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime shopping holiday_holi plain in",
+   3,
+   "Warm Holi wishes, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime books holiday_holi plain in",
+   1,
+   "Holi hai, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime books holiday_holi plain in",
+   2,
+   "Happy Holi, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime books holiday_holi plain in",
+   3,
+   "Warm Holi wishes, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime music holiday_holi plain in",
+   1,
+   "Holi hai, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime music holiday_holi plain in",
+   2,
+   "Happy Holi, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime music holiday_holi plain in",
+   3,
+   "Warm Holi wishes, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime generic holiday_holi plain in",
+   1,
+   "Holi hai, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime generic holiday_holi plain in",
+   2,
+   "Happy Holi, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime generic holiday_holi plain in",
+   3,
+   "Happy Holi, {name}. Festive deals inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime productivity holiday_holi plain in",
+   1,
+   "Holi hai, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime productivity holiday_holi plain in",
+   2,
+   "Happy Holi, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime productivity holiday_holi plain in",
+   3,
+   "Happy Holi, {name}. Festive deals inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime finance holiday_holi plain in",
+   1,
+   "Holi hai, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime finance holiday_holi plain in",
+   2,
+   "Happy Holi, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime finance holiday_holi plain in",
+   3,
+   "Happy Holi, {name}. Festive deals inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime learning holiday_holi plain in",
+   1,
+   "Holi hai, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime learning holiday_holi plain in",
+   2,
+   "Happy Holi, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime learning holiday_holi plain in",
+   3,
+   "Warm Holi wishes, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime news holiday_holi plain in",
+   1,
+   "Holi hai, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime news holiday_holi plain in",
+   2,
+   "Happy Holi, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_holi",
+   "anytime news holiday_holi plain in",
+   3,
+   "Warm Holi wishes, {name}. Enjoy the celebrations",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime generic holiday_independenceDay plain in",
+   2,
+   "Warm Republic Day wishes, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime generic holiday_independenceDay plain in",
+   3,
+   "Happy Independence Day, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime learning holiday_independenceDay plain in",
+   2,
+   "Warm Republic Day wishes, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime learning holiday_independenceDay plain in",
+   3,
+   "Happy Independence Day, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime shopping holiday_independenceDay plain in",
+   2,
+   "Warm Republic Day wishes, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime shopping holiday_independenceDay plain in",
+   3,
+   "Happy Independence Day, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime fitness holiday_independenceDay plain in",
+   2,
+   "Warm Independence Day wishes, {name}. Plan your month",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime fitness holiday_independenceDay plain in",
+   3,
+   "Happy Independence Day, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime music holiday_independenceDay plain in",
+   2,
+   "Warm Republic Day wishes, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime music holiday_independenceDay plain in",
+   3,
+   "Happy Independence Day, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime travel holiday_independenceDay plain in",
+   2,
+   "Warm Republic Day wishes, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime travel holiday_independenceDay plain in",
+   3,
+   "Happy Independence Day, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime finance holiday_independenceDay plain in",
+   2,
+   "Warm Republic Day wishes, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime finance holiday_independenceDay plain in",
+   3,
+   "Happy Independence Day, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime games holiday_independenceDay plain in",
+   2,
+   "Warm Republic Day wishes, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime games holiday_independenceDay plain in",
+   3,
+   "Happy Independence Day, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime news holiday_independenceDay plain in",
+   2,
+   "Warm Republic Day wishes, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime news holiday_independenceDay plain in",
+   3,
+   "Happy Independence Day, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime books holiday_independenceDay plain in",
+   2,
+   "Warm Republic Day wishes, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime books holiday_independenceDay plain in",
+   3,
+   "Happy Independence Day, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime food holiday_independenceDay plain in",
+   2,
+   "Warm Republic Day wishes, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime productivity holiday_independenceDay plain in",
+   2,
+   "Warm Republic Day wishes, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_independenceDay",
+   "anytime productivity holiday_independenceDay plain in",
+   3,
+   "Happy Independence Day, {name}. Festive treats await",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_karthigaiDeepam",
+   "anytime meditation holiday_karthigaiDeepam plain gen",
+   2,
+   "Karthigai Deepam wishes, {name}! Wishing you joy and peace",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_lohri",
+   "anytime meditation holiday_lohri plain gen",
+   1,
+   "Lohri greetings, {name}! Wishing you joy and peace",
+   "exclamation_not_allowed"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime books holiday_makarSankranti plain in",
+   1,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime books holiday_makarSankranti plain in",
+   2,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime shopping holiday_makarSankranti plain in",
+   1,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime shopping holiday_makarSankranti plain in",
+   2,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime news holiday_makarSankranti plain in",
+   2,
+   "Wishing you a joyful Pongal, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime productivity holiday_makarSankranti plain in",
+   1,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime productivity holiday_makarSankranti plain in",
+   2,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime learning holiday_makarSankranti plain in",
+   1,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime learning holiday_makarSankranti plain in",
+   2,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime games holiday_makarSankranti plain in",
+   1,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime games holiday_makarSankranti plain in",
+   2,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime food holiday_makarSankranti plain in",
+   1,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime food holiday_makarSankranti plain in",
+   2,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime generic holiday_makarSankranti plain in",
+   1,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime generic holiday_makarSankranti plain in",
+   2,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime fitness holiday_makarSankranti plain in",
+   1,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime fitness holiday_makarSankranti plain in",
+   2,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime music holiday_makarSankranti plain in",
+   1,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime music holiday_makarSankranti plain in",
+   2,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime finance holiday_makarSankranti plain in",
+   1,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime finance holiday_makarSankranti plain in",
+   2,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime travel holiday_makarSankranti plain in",
+   1,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_makarSankranti",
+   "anytime travel holiday_makarSankranti plain in",
+   2,
+   "Happy Makar Sankranti, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime food holiday_navratri plain in",
+   1,
+   "Happy Gurpurab, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime food holiday_navratri plain in",
+   3,
+   "Wishing you a joyful Gurpurab, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime generic holiday_navratri plain in",
+   1,
+   "Happy Raksha Bandhan, {name}. Plan a festive getaway?",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime generic holiday_navratri plain in",
+   3,
+   "Wishing you a joyful Gurpurab, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime games holiday_navratri plain in",
+   1,
+   "Happy Raksha Bandhan, {name}. Plan a festive getaway?",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime games holiday_navratri plain in",
+   3,
+   "Wishing you a joyful Gurpurab, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime books holiday_navratri plain in",
+   1,
+   "Happy Raksha Bandhan, {name}. Plan a festive getaway?",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime books holiday_navratri plain in",
+   3,
+   "Wishing you a joyful Gurpurab, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime news holiday_navratri plain in",
+   1,
+   "Happy Gurpurab, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime news holiday_navratri plain in",
+   3,
+   "Wishing you a joyful Gurpurab, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime music holiday_navratri plain in",
+   1,
+   "Happy Raksha Bandhan, {name}. Plan a festive getaway?",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime music holiday_navratri plain in",
+   3,
+   "Wishing you a joyful Gurpurab, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime finance holiday_navratri plain in",
+   1,
+   "Happy Raksha Bandhan, {name}.",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime finance holiday_navratri plain in",
+   3,
+   "Wishing you a joyful Gurpurab, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime fitness holiday_navratri plain in",
+   1,
+   "Happy Raksha Bandhan, {name}. Plan a festive getaway?",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime fitness holiday_navratri plain in",
+   3,
+   "Wishing you a joyful Gurpurab, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime learning holiday_navratri plain in",
+   1,
+   "Happy Raksha Bandhan, {name}. Plan a festive getaway?",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime learning holiday_navratri plain in",
+   3,
+   "Wishing you a joyful Gurpurab, {name}",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime shopping holiday_navratri plain in",
+   1,
+   "Happy Gurpurab, {name}. Festive stories inside",
+   "template_not_in_grammar"
+  ],
+  [
+   "holiday_navratri",
+   "anytime shopping holiday_navratri plain in",
+   3,
+   "Wishing you a joyful Gurpurab, {name}",
+   "template_not_in_grammar"
+  ]
+ ]
+}
