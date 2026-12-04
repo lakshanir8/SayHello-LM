@@ -1,0 +1,751 @@
+{
+ "legacy": {
+  "slots": [
+   "morning",
+   "afternoon",
+   "evening",
+   "night",
+   "lateNight"
+  ],
+  "plain": {
+   "generic": [
+    "Ready when you are",
+    "Good to see you",
+    "Your space is ready",
+    "Let's get going",
+    "Glad you're here",
+    "Pick up where you left off"
+   ],
+   "productivity": [
+    "Your tasks are lined up",
+    "Let's tackle the list",
+    "One task at a time",
+    "Your focus list is ready",
+    "Small steps add up",
+    "Time to check things off"
+   ],
+   "music": [
+    "Your playlist is ready",
+    "Find your sound",
+    "Hit play when you're ready",
+    "Your tunes are waiting",
+    "Fresh tracks are in",
+    "Press play and settle in"
+   ],
+   "fitness": [
+    "Your workout is ready",
+    "Time to move",
+    "Every rep counts",
+    "Let's keep the streak going",
+    "Stretch it out",
+    "Your goals are waiting"
+   ],
+   "books": [
+    "Your next chapter awaits",
+    "Time for a good read",
+    "Your bookmark is waiting",
+    "Pick up your book",
+    "A page or two?",
+    "Your reading list is ready"
+   ],
+   "games": [
+    "Your game is waiting",
+    "Ready for a round?",
+    "New challenges are in",
+    "Controller ready",
+    "Let's play",
+    "Your high score awaits"
+   ],
+   "finance": [
+    "Your budget is ready",
+    "Your spending summary is in",
+    "Check in on your goals",
+    "Your accounts are up to date",
+    "Small savings add up",
+    "Let's review your numbers"
+   ],
+   "food": [
+    "Something tasty is waiting",
+    "Fresh recipes are in",
+    "What shall we cook?",
+    "Hungry for ideas?",
+    "Your menu is ready",
+    "Let's find a good meal"
+   ],
+   "shopping": [
+    "New deals are in",
+    "Your cart is waiting",
+    "Fresh picks for you",
+    "Find something you love",
+    "Your wishlist is ready",
+    "Great finds are waiting"
+   ],
+   "travel": [
+    "Your next trip awaits",
+    "Where to next?",
+    "Plan your next escape",
+    "Adventure is calling",
+    "Your itinerary is ready",
+    "New places to explore"
+   ],
+   "news": [
+    "Your briefing is ready",
+    "Top stories are in",
+    "Catch up on the headlines",
+    "Here's what's happening",
+    "Your news is fresh",
+    "Stay in the loop"
+   ],
+   "learning": [
+    "Your lesson is ready",
+    "Time to learn something new",
+    "Keep your streak going",
+    "Let's build your skills",
+    "Curiosity pays off",
+    "Your next lesson awaits"
+   ]
+  },
+  "humor": {
+   "generic": [
+    "Look who showed up",
+    "The app missed you",
+    "Plot twist: you're here",
+    "Ta-da, it's you"
+   ],
+   "productivity": [
+    "Tasks are plotting without you",
+    "The to-do list is staring",
+    "Procrastination is on break",
+    "Let's pretend we're organised"
+   ],
+   "music": [
+    "Your playlist is judging you",
+    "Headphones on, world off",
+    "The speakers are warming up",
+    "Bass is loading"
+   ],
+   "fitness": [
+    "The couch can wait",
+    "Sweat now, snacks later",
+    "Your sneakers miss you",
+    "Gains are loading"
+   ],
+   "books": [
+    "Plot twists await",
+    "Just one more chapter, promise",
+    "Your bookmark is lonely",
+    "Spoilers are not allowed"
+   ],
+   "games": [
+    "Boss fights wait for no one",
+    "Snacks, check. Controller, check",
+    "Level up time",
+    "Respawn complete"
+   ],
+   "food": [
+    "Calories do not count here",
+    "Snack radar is on",
+    "Your stomach called",
+    "Recipe roulette is open"
+   ],
+   "shopping": [
+    "Your cart misses you",
+    "Window shopping is free",
+    "Wallet, brace yourself",
+    "Sales are calling"
+   ],
+   "travel": [
+    "Pack light, dream big",
+    "Passport not required yet",
+    "Your suitcase is restless",
+    "Wanderlust is loading"
+   ],
+   "news": [
+    "Headlines, minus the drama",
+    "Fresh news, no spoilers",
+    "Plot twists are in",
+    "Read all about it"
+   ],
+   "learning": [
+    "Brain gym is open",
+    "Smarter in five minutes",
+    "Your brain called",
+    "Knowledge loading"
+   ]
+  },
+  "open_neutral": [
+   "Hey there",
+   "Hello",
+   "Hi",
+   "Welcome"
+  ],
+  "open": {
+   "morning": [
+    "Good morning",
+    "Morning",
+    "Rise and shine",
+    "Fresh morning",
+    "Hello this morning"
+   ],
+   "afternoon": [
+    "Good afternoon",
+    "Afternoon",
+    "Hi this afternoon",
+    "Fresh afternoon"
+   ],
+   "evening": [
+    "Good evening",
+    "Evening",
+    "Welcome back this evening",
+    "Hello this evening"
+   ],
+   "night": [
+    "Late evening",
+    "Quiet night",
+    "Hi tonight",
+    "Hello tonight"
+   ],
+   "lateNight": [
+    "Night owl",
+    "Late night",
+    "Burning the midnight oil",
+    "Still up",
+    "Midnight hours"
+   ]
+  },
+  "slot_bodies": {
+   "plain": {
+    "morning": [
+     "Let's plan your day",
+     "Fresh start ahead",
+     "A new day, a clear list",
+     "Make today count",
+     "Start small, finish strong"
+    ],
+    "afternoon": [
+     "Keep the momentum going",
+     "Halfway there",
+     "Time for a quick break",
+     "Let's keep moving",
+     "Stay on track"
+    ],
+    "evening": [
+     "Time to wind down",
+     "Let's wrap up the day",
+     "Relax and enjoy",
+     "How did the day go?",
+     "Nearly done for the day"
+    ],
+    "night": [
+     "Time to unwind",
+     "Let's end the day calmly",
+     "Take it easy",
+     "Nearly time to rest",
+     "One more, then rest"
+    ],
+    "lateNight": [
+     "Don't stay up too late",
+     "Rest is important too",
+     "Quiet hours, soft glow",
+     "Pace yourself",
+     "Still going strong"
+    ]
+   },
+   "humor": {
+    "morning": [
+     "Coffee first, then greatness",
+     "Alarm survived",
+     "Brain still booting",
+     "Breakfast counts as progress"
+    ],
+    "afternoon": [
+     "Post-lunch slump incoming",
+     "Snack o'clock approaches",
+     "Inbox won't clear itself",
+     "Second coffee o'clock"
+    ],
+    "evening": [
+     "Couch mode: unlocked",
+     "Dinner or snacks first?",
+     "Day survived, nice work",
+     "Pyjamas are calling"
+    ],
+    "night": [
+     "Sleep is calling",
+     "Pillow is getting jealous",
+     "Blanket mode: loading",
+     "The couch says hello"
+    ],
+    "lateNight": [
+     "Sleep is overrated, apparently",
+     "Midnight snack energy",
+     "The moon says go to bed",
+     "Your pillow is waiting"
+    ]
+   }
+  },
+  "simple": {
+   "returning": {
+    "leads": [
+     "Welcome back",
+     "Good to see you again",
+     "Hey, you're back",
+     "Nice to see you again"
+    ],
+    "plain": [
+     "Ready to continue?",
+     "Let's pick up where you left off",
+     "Your space is ready",
+     "We saved your spot",
+     "Glad you're back"
+    ],
+    "humor": [
+     "We kept your seat warm",
+     "Did you miss us?",
+     "The app did not blink",
+     "We only cried a little"
+    ]
+   },
+   "streak": {
+    "leads": [
+     "Nice streak",
+     "Keep it up",
+     "Streak alive",
+     "On a roll"
+    ],
+    "plain": [
+     "{days} days in a row",
+     "{days} days and counting",
+     "That's {days} days strong",
+     "{days} days of showing up"
+    ],
+    "humor": [
+     "{days} days and no excuses",
+     "{days} days. Show-off",
+     "{days} days. Who are you?"
+    ]
+   },
+   "streakBroken": {
+    "leads": [
+     "No worries",
+     "It happens",
+     "Fresh start",
+     "Let's go again"
+    ],
+    "plain": [
+     "Begin again today",
+     "Every streak starts at one",
+     "A new start awaits",
+     "Let's build it back"
+    ],
+    "humor": [
+     "The streak took a nap",
+     "Streaks reboot, so do we",
+     "Oops. Round two?"
+    ]
+   },
+   "birthday": {
+    "leads": [
+     "Happy birthday",
+     "Many happy returns",
+     "Wishing you a great birthday"
+    ],
+    "plain": [
+     "Have a wonderful day",
+     "Hope it's a great one",
+     "Treat yourself",
+     "Enjoy your special day"
+    ],
+    "humor": [
+     "Cake first, tasks later",
+     "Another lap around the sun",
+     "Age is just a number"
+    ]
+   },
+   "goalReached": {
+    "leads": [
+     "Goal reached",
+     "You did it",
+     "Target hit",
+     "Goal complete"
+    ],
+    "plain": [
+     "Great work",
+     "Proud of you",
+     "Well earned",
+     "Time to celebrate"
+    ],
+    "humor": [
+     "Take a bow",
+     "Victory dance approved",
+     "Show-off. We love it"
+    ]
+   }
+  },
+  "fmt": [
+   {
+    "sit": "completed",
+    "plain": [
+     "\"{justCompleted}\" is complete",
+     "You finished \"{justCompleted}\"",
+     "\"{justCompleted}\" is done",
+     "\"{justCompleted}\" checked off"
+    ],
+    "humor": [
+     "\"{justCompleted}\" never stood a chance",
+     "\"{justCompleted}\" is history"
+    ],
+    "leads": [
+     "Well done",
+     "Nice work",
+     "Great job",
+     "Finished"
+    ]
+   },
+   {
+    "sit": "milestone",
+    "plain": [
+     "You reached {milestone}",
+     "{milestone} unlocked",
+     "That's {milestone}, well earned",
+     "{milestone} is yours"
+    ],
+    "humor": [
+     "{milestone}. Tell your friends",
+     "{milestone}, no big deal. Okay, big deal"
+    ],
+    "leads": [
+     "Milestone",
+     "You did it",
+     "Look at you",
+     "Big moment"
+    ]
+   },
+   {
+    "sit": "resume",
+    "plain": [
+     "Continue \"{resumeTitle}\"? You are {percent} through",
+     "Back to \"{resumeTitle}\", {percent} done",
+     "Pick up \"{resumeTitle}\", {percent} complete"
+    ],
+    "humor": [
+     "\"{resumeTitle}\" is waiting, {percent} done",
+     "\"{resumeTitle}\" misses you, {percent} in"
+    ],
+    "leads": [
+     "Welcome back",
+     "Hey",
+     "Ready"
+    ]
+   },
+   {
+    "sit": "count",
+    "plain": [
+     "{count} new updates are waiting",
+     "You have {count} new items",
+     "{count} things are new",
+     "{count} updates since last time"
+    ],
+    "humor": [
+     "{count} new things walked in",
+     "{count} updates, zero drama"
+    ],
+    "leads": [
+     "Hello",
+     "Hey",
+     "Update"
+    ]
+   },
+   {
+    "sit": "briefing",
+    "plain": [
+     "Your briefing has {count} items",
+     "{count} stories are ready",
+     "{count} headlines to catch up on"
+    ],
+    "humor": [
+     "{count} stories, no drama",
+     "{count} headlines, one coffee-free read"
+    ],
+    "leads": [
+     "Hello",
+     "Hey",
+     "Briefing ready"
+    ]
+   },
+   {
+    "sit": "firstVisit",
+    "plain": [
+     "Welcome to {appName}",
+     "Glad you found {appName}",
+     "Let's explore {appName} together",
+     "{appName} is ready for you"
+    ],
+    "humor": [
+     "{appName} was getting lonely",
+     "{appName} has been waiting for you"
+    ],
+    "leads": [
+     "Hello",
+     "Hi",
+     "Welcome",
+     "Hey there"
+    ]
+   }
+  ],
+  "days": {
+   "monday": {
+    "plain": [
+     "A fresh start",
+     "Let's make it count",
+     "Ease into the week"
+    ],
+    "humor": [
+     "Coffee is not optional",
+     "Mondays, am I right?"
+    ]
+   },
+   "tuesday": {
+    "plain": [
+     "Keep it rolling",
+     "Make it count",
+     "Steady progress"
+    ],
+    "humor": [
+     "Still Tuesday, still you"
+    ]
+   },
+   "wednesday": {
+    "plain": [
+     "Halfway through the week",
+     "Keep it going",
+     "Stay on track"
+    ],
+    "humor": [
+     "Hump day energy"
+    ]
+   },
+   "thursday": {
+    "plain": [
+     "Nearly there",
+     "Keep going",
+     "Almost the weekend"
+    ],
+    "humor": [
+     "Friday's cousin is here"
+    ]
+   },
+   "friday": {
+    "plain": [
+     "Finish strong",
+     "Almost the weekend",
+     "Wrap it up nicely"
+    ],
+    "humor": [
+     "Weekend is knocking",
+     "Freedom is near"
+    ]
+   },
+   "weekend": {
+    "plain": [
+     "Enjoy it",
+     "Time to relax",
+     "Make it a good one"
+    ],
+    "humor": [
+     "Pants are optional",
+     "Couch mode on"
+    ]
+   },
+   "saturday": {
+    "plain": [
+     "Enjoy it",
+     "Time to relax",
+     "Make it a good one"
+    ],
+    "humor": [
+     "Lazy mode on"
+    ]
+   },
+   "sunday": {
+    "plain": [
+     "Take it easy",
+     "Time to relax",
+     "Enjoy the pause"
+    ],
+    "humor": [
+     "Sunday scaries not allowed"
+    ]
+   }
+  },
+  "weather": {
+   "rain": {
+    "leads": [
+     "Rainy out there",
+     "Rain outside",
+     "Wet weather"
+    ],
+    "plain": [
+     "Stay dry",
+     "Cosy up inside",
+     "Take an umbrella"
+    ],
+    "humor": [
+     "Rain again? Snacks approved",
+     "Puddles await"
+    ]
+   },
+   "hot": {
+    "leads": [
+     "Hot out there",
+     "It's a scorcher",
+     "Heat is on"
+    ],
+    "plain": [
+     "Stay hydrated",
+     "Keep cool",
+     "Find some shade"
+    ],
+    "humor": [
+     "Melting, but make it fashion",
+     "Ice cream is a survival tool"
+    ]
+   },
+   "cold": {
+    "leads": [
+     "Chilly out there",
+     "Cold outside",
+     "It's freezing"
+    ],
+    "plain": [
+     "Wrap up warm",
+     "Stay cosy",
+     "Warm drinks recommended"
+    ],
+    "humor": [
+     "Blanket burrito time",
+     "Brrr, we meant it"
+    ]
+   },
+   "fog": {
+    "leads": [
+     "Foggy out there",
+     "Misty outside",
+     "Low visibility"
+    ],
+    "plain": [
+     "Take care",
+     "Drive safe",
+     "Go slow"
+    ],
+    "humor": [
+     "Fog mode: squint harder"
+    ]
+   },
+   "cloudy": {
+    "leads": [
+     "Cloudy skies",
+     "Grey skies outside",
+     "Overcast out there"
+    ],
+    "plain": [
+     "A calm backdrop",
+     "Cosy light",
+     "Good for focus"
+    ],
+    "humor": [
+     "The sun is on a break"
+    ]
+   },
+   "clear": {
+    "leads": [
+     "Clear skies",
+     "Sunny out there",
+     "Lovely weather"
+    ],
+    "plain": [
+     "Enjoy the light",
+     "Step outside for a bit",
+     "Great for a walk"
+    ],
+    "humor": [
+     "Sun's out, snacks out"
+    ]
+   },
+   "snow": {
+    "leads": [
+     "Snow outside",
+     "Snowy out there",
+     "It's snowing"
+    ],
+    "plain": [
+     "Stay warm",
+     "Wrap up warm",
+     "Take care outside"
+    ],
+    "humor": [
+     "Snow day energy"
+    ]
+   },
+   "humid": {
+    "leads": [
+     "Sticky weather",
+     "Humid out there",
+     "Muggy outside"
+    ],
+    "plain": [
+     "Stay hydrated",
+     "Keep cool",
+     "Take it slow"
+    ],
+    "humor": [
+     "Your hair says hello"
+    ]
+   },
+   "storm": {
+    "leads": [
+     "Storm outside",
+     "Stormy out there",
+     "Wild weather"
+    ],
+    "plain": [
+     "Stay safe",
+     "Stay indoors",
+     "Take care"
+    ],
+    "humor": [
+     "Thunder is just loud clouds"
+    ]
+   }
+  },
+  "holidays": {
+   "newYear": {
+    "lead": "Happy New Year",
+    "plain": [
+     "Wishing you a bright year ahead",
+     "Here's to a great year",
+     "May it be a good one",
+     "Wishing you joy"
+    ]
+   },
+   "eid": {
+    "lead": "Eid Mubarak",
+    "plain": [
+     "Wishing you joy and peace",
+     "Enjoy the celebrations",
+     "Wishing you a blessed day",
+     "Warm wishes to you"
+    ]
+   },
+   "christmas": {
+    "lead": "Merry Christmas",
+    "plain": [
+     "Wishing you warmth and joy",
+     "Enjoy the celebrations",
+     "Hope it's a lovely one",
+     "Warm wishes to you"
+    ]
+   }
+  }
+ }
+}

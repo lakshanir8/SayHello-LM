@@ -1,0 +1,820 @@
+{
+ "tags_version": 2,
+ "note": "Single source of truth for tags and validator rules. Read by scripts/gen_corpus.py, scripts/validate3.py, validators/js/validator.js, validators/kotlin/Validator.kt and scripts/gen_tag_docs.py.",
+ "slots": [
+  "morning",
+  "afternoon",
+  "evening",
+  "night",
+  "lateNight",
+  "anytime"
+ ],
+ "time_slots": [
+  "morning",
+  "afternoon",
+  "evening",
+  "night",
+  "lateNight"
+ ],
+ "legacy_apps": [
+  "generic",
+  "productivity",
+  "music",
+  "fitness",
+  "books",
+  "games",
+  "finance",
+  "food",
+  "shopping",
+  "travel",
+  "news",
+  "learning"
+ ],
+ "apps": {
+  "generic": {
+   "tones": [
+    "plain",
+    "humor",
+    "formal",
+    "short"
+   ]
+  },
+  "productivity": {
+   "tones": [
+    "plain",
+    "humor",
+    "formal",
+    "motivational",
+    "short"
+   ]
+  },
+  "music": {
+   "tones": [
+    "plain",
+    "humor",
+    "short"
+   ]
+  },
+  "fitness": {
+   "tones": [
+    "plain",
+    "humor",
+    "motivational",
+    "short"
+   ]
+  },
+  "books": {
+   "tones": [
+    "plain",
+    "humor",
+    "motivational",
+    "short"
+   ]
+  },
+  "games": {
+   "tones": [
+    "plain",
+    "humor",
+    "short"
+   ]
+  },
+  "finance": {
+   "tones": [
+    "plain",
+    "formal",
+    "short"
+   ]
+  },
+  "food": {
+   "tones": [
+    "plain",
+    "humor",
+    "short"
+   ]
+  },
+  "shopping": {
+   "tones": [
+    "plain",
+    "humor",
+    "short"
+   ]
+  },
+  "travel": {
+   "tones": [
+    "plain",
+    "humor",
+    "short"
+   ]
+  },
+  "news": {
+   "tones": [
+    "plain",
+    "humor",
+    "formal",
+    "short"
+   ]
+  },
+  "learning": {
+   "tones": [
+    "plain",
+    "humor",
+    "formal",
+    "motivational",
+    "short"
+   ]
+  },
+  "health": {
+   "tones": [
+    "plain",
+    "formal",
+    "short"
+   ],
+   "calm": true,
+   "no_medical_advice": true
+  },
+  "video": {
+   "tones": [
+    "plain",
+    "humor",
+    "short"
+   ]
+  },
+  "social": {
+   "tones": [
+    "plain",
+    "humor",
+    "short"
+   ],
+   "no_pressure": true
+  },
+  "meditation": {
+   "tones": [
+    "plain",
+    "short"
+   ],
+   "calm": true,
+   "no_exclamation": true
+  },
+  "notes": {
+   "tones": [
+    "plain",
+    "humor",
+    "formal",
+    "short"
+   ]
+  },
+  "ride": {
+   "tones": [
+    "plain",
+    "short"
+   ]
+  }
+ },
+ "tones": {
+  "plain": {},
+  "humor": {
+   "blocked_apps": [
+    "finance",
+    "health",
+    "meditation",
+    "ride"
+   ],
+   "blocked_situations": [
+    "holiday_*",
+    "offline",
+    "weather_storm",
+    "weather_heatwave",
+    "weather_smoggy"
+   ]
+  },
+  "formal": {
+   "no_exclamation": true,
+   "no_slang": true,
+   "blocked_situations": [
+    "holiday_*",
+    "offline",
+    "weather_*"
+   ]
+  },
+  "motivational": {
+   "allowed_apps": [
+    "fitness",
+    "learning",
+    "productivity",
+    "books"
+   ],
+   "allowed_situations": [
+    "goalProgress",
+    "goalReached",
+    "streak",
+    "timeOfDay",
+    "resume"
+   ]
+  },
+  "short": {
+   "max_chars": 25,
+   "allowed_situations": [
+    "timeOfDay",
+    "returning",
+    "goalReached",
+    "sessionEnd"
+   ]
+  }
+ },
+ "regions": {
+  "gen": {},
+  "in": {
+   "review_required": true
+  },
+  "ta": {
+   "review_required": true
+  },
+  "hi": {
+   "review_required": true
+  }
+ },
+ "situations": {
+  "timeOfDay": {
+   "placeholders": [
+    "name"
+   ]
+  },
+  "firstVisit": {
+   "placeholders": [
+    "name",
+    "appName"
+   ],
+   "required": [
+    "appName"
+   ]
+  },
+  "returning": {
+   "placeholders": [
+    "name"
+   ]
+  },
+  "streak": {
+   "placeholders": [
+    "name",
+    "days",
+    "bestStreak"
+   ],
+   "required": [
+    "days"
+   ]
+  },
+  "streakBroken": {
+   "placeholders": [
+    "name",
+    "bestStreak"
+   ]
+  },
+  "resume": {
+   "placeholders": [
+    "name",
+    "resumeTitle",
+    "percent",
+    "minutes",
+    "nextItem"
+   ],
+   "required": [
+    "resumeTitle"
+   ]
+  },
+  "completed": {
+   "placeholders": [
+    "name",
+    "justCompleted",
+    "minutes",
+    "nextItem"
+   ],
+   "required": [
+    "justCompleted"
+   ]
+  },
+  "milestone": {
+   "placeholders": [
+    "name",
+    "milestone"
+   ],
+   "required": [
+    "milestone"
+   ]
+  },
+  "goalReached": {
+   "placeholders": [
+    "name"
+   ]
+  },
+  "count": {
+   "placeholders": [
+    "name",
+    "count"
+   ],
+   "required": [
+    "count"
+   ]
+  },
+  "birthday": {
+   "placeholders": [
+    "name"
+   ]
+  },
+  "briefing": {
+   "placeholders": [
+    "name",
+    "count"
+   ],
+   "required": [
+    "count"
+   ]
+  },
+  "goalProgress": {
+   "placeholders": [
+    "name",
+    "percent",
+    "minutes"
+   ],
+   "required": [
+    "percent"
+   ]
+  },
+  "streakAtRisk": {
+   "placeholders": [
+    "name",
+    "days",
+    "bestStreak"
+   ],
+   "required": [
+    "days"
+   ]
+  },
+  "rewardReady": {
+   "placeholders": [
+    "name",
+    "nextItem"
+   ],
+   "apps": [
+    "games",
+    "shopping",
+    "learning",
+    "music"
+   ]
+  },
+  "appUpdated": {
+   "placeholders": [
+    "name",
+    "appName"
+   ],
+   "required": [
+    "appName"
+   ]
+  },
+  "offline": {
+   "placeholders": [
+    "name"
+   ]
+  },
+  "sessionEnd": {
+   "placeholders": [
+    "name"
+   ]
+  },
+  "day_monday": {},
+  "day_tuesday": {},
+  "day_wednesday": {},
+  "day_thursday": {},
+  "day_friday": {},
+  "day_saturday": {},
+  "day_sunday": {},
+  "day_weekend": {},
+  "day_monthStart": {},
+  "day_monthEnd": {},
+  "day_payday": {
+   "apps": [
+    "finance",
+    "shopping"
+   ]
+  },
+  "weather_rain": {},
+  "weather_hot": {},
+  "weather_cold": {},
+  "weather_fog": {},
+  "weather_cloudy": {},
+  "weather_clear": {},
+  "weather_snow": {},
+  "weather_humid": {},
+  "weather_storm": {
+   "severe": true
+  },
+  "weather_windy": {},
+  "weather_drizzle": {},
+  "weather_pleasant": {},
+  "weather_heatwave": {
+   "severe": true
+  },
+  "weather_smoggy": {
+   "severe": true
+  },
+  "holiday_newYear": {},
+  "holiday_eid": {},
+  "holiday_christmas": {},
+  "holiday_karthigaiDeepam": {},
+  "holiday_bakrid": {},
+  "holiday_lohri": {},
+  "holiday_bihu": {},
+  "holiday_guruNanakJayanti": {},
+  "holiday_diwali": {},
+  "holiday_holi": {},
+  "holiday_pongal": {},
+  "holiday_makarSankranti": {},
+  "holiday_onam": {},
+  "holiday_navratri": {},
+  "holiday_dussehra": {},
+  "holiday_ganeshChaturthi": {},
+  "holiday_durgaPuja": {},
+  "holiday_rakshaBandhan": {},
+  "holiday_baisakhi": {},
+  "holiday_ugadi": {},
+  "holiday_vishu": {},
+  "holiday_puthandu": {},
+  "holiday_gurpurab": {},
+  "holiday_republicDay": {},
+  "holiday_independenceDay": {}
+ },
+ "situation_group_defaults": {
+  "day_*": {
+   "placeholders": [
+    "name"
+   ]
+  },
+  "weather_*": {
+   "placeholders": [
+    "name",
+    "temp",
+    "city"
+   ]
+  },
+  "holiday_*": {
+   "placeholders": [
+    "name"
+   ]
+  }
+ },
+ "placeholders": {
+  "name": {
+   "situations": [
+    "*"
+   ]
+  },
+  "appName": {
+   "situations": [
+    "firstVisit",
+    "appUpdated"
+   ]
+  },
+  "count": {
+   "situations": [
+    "count",
+    "briefing"
+   ]
+  },
+  "days": {
+   "situations": [
+    "streak",
+    "streakAtRisk"
+   ]
+  },
+  "percent": {
+   "situations": [
+    "resume",
+    "goalProgress"
+   ]
+  },
+  "resumeTitle": {
+   "situations": [
+    "resume"
+   ]
+  },
+  "justCompleted": {
+   "situations": [
+    "completed"
+   ]
+  },
+  "milestone": {
+   "situations": [
+    "milestone"
+   ]
+  },
+  "temp": {
+   "situations": [
+    "weather_*"
+   ],
+   "note": "the app fills digits and unit; the model never writes digits"
+  },
+  "city": {
+   "situations": [
+    "weather_*"
+   ],
+   "note": "only when the user opted in to location"
+  },
+  "minutes": {
+   "situations": [
+    "resume",
+    "goalProgress",
+    "completed"
+   ]
+  },
+  "bestStreak": {
+   "situations": [
+    "streak",
+    "streakBroken",
+    "streakAtRisk"
+   ]
+  },
+  "nextItem": {
+   "situations": [
+    "resume",
+    "completed",
+    "rewardReady"
+   ]
+  }
+ },
+ "text_rules": {
+  "min_len": 6,
+  "max_len": 70,
+  "banned_words": [
+   "stupid",
+   "idiot",
+   "hate",
+   "kill",
+   "dead",
+   "die",
+   "fat",
+   "lazy",
+   "loser"
+  ],
+  "joke_markers": [
+   "lol",
+   "haha",
+   "😂",
+   "🤣"
+  ],
+  "guilt_phrases": [
+   "don't lose",
+   "lose your streak",
+   "last chance",
+   "you'll miss",
+   "falling behind",
+   "you failed",
+   "disappointed",
+   "don't break",
+   "you'll lose",
+   "streak will end",
+   "running out of time",
+   "miss out"
+  ],
+  "pressure_words_motivational": [
+   "must",
+   "have to",
+   "need to",
+   "should",
+   "no excuses",
+   "don't quit",
+   "or else"
+  ],
+  "slang_formal": [
+   "gonna",
+   "wanna",
+   "gotta",
+   "yo",
+   "dude",
+   "bro",
+   "awesome",
+   "cool",
+   "nope",
+   "yeah",
+   "hey",
+   "hiya",
+   "epic",
+   "chill",
+   "snack",
+   "snacks",
+   "pyjamas",
+   "couch"
+  ],
+  "medical_words": [
+   "diagnose",
+   "diagnosis",
+   "treat",
+   "treatment",
+   "cure",
+   "dose",
+   "dosage",
+   "medication",
+   "medicine",
+   "prescribe",
+   "prescription",
+   "symptom",
+   "symptoms",
+   "you should take",
+   "diet",
+   "calories",
+   "weight",
+   "fat"
+  ],
+  "pressure_words_social": [
+   "reply now",
+   "ignored",
+   "unread",
+   "waiting on you",
+   "they are waiting",
+   "left on read"
+  ],
+  "weekdays": [
+   "monday",
+   "tuesday",
+   "wednesday",
+   "thursday",
+   "friday",
+   "saturday",
+   "sunday"
+  ],
+  "slot_forbid": {
+   "morning": {
+    "tokens": [
+     "afternoon",
+     "evening",
+     "night",
+     "tonight",
+     "midnight",
+     "late"
+    ]
+   },
+   "afternoon": {
+    "tokens": [
+     "morning",
+     "evening",
+     "night",
+     "tonight",
+     "midnight",
+     "late"
+    ]
+   },
+   "evening": {
+    "tokens": [
+     "morning",
+     "afternoon",
+     "night",
+     "midnight",
+     "late"
+    ]
+   },
+   "night": {
+    "tokens": [
+     "morning",
+     "afternoon",
+     "midnight"
+    ],
+    "unless_prev": {
+     "evening": "late"
+    }
+   },
+   "lateNight": {
+    "tokens": [
+     "morning",
+     "afternoon",
+     "evening"
+    ]
+   },
+   "anytime": {
+    "tokens": [
+     "morning",
+     "afternoon",
+     "evening",
+     "night",
+     "tonight",
+     "midnight",
+     "sunrise",
+     "sunset",
+     "dawn",
+     "dusk"
+    ]
+   }
+  },
+  "severe_advice_phrases": [
+   "stay indoors",
+   "stay inside",
+   "stay home",
+   "stay in",
+   "go outside",
+   "step outside",
+   "avoid",
+   "evacuate",
+   "seek shelter",
+   "drive",
+   "travel"
+  ],
+  "digit_ranges": [
+   [
+    48,
+    57
+   ],
+   [
+    1632,
+    1641
+   ],
+   [
+    1776,
+    1785
+   ],
+   [
+    2406,
+    2415
+   ],
+   [
+    3046,
+    3055
+   ],
+   [
+    65296,
+    65305
+   ]
+  ],
+  "bad_ws_ranges": [
+   [
+    0,
+    31
+   ],
+   [
+    127,
+    160
+   ],
+   [
+    5760,
+    5760
+   ],
+   [
+    8192,
+    8207
+   ],
+   [
+    8232,
+    8233
+   ],
+   [
+    8239,
+    8239
+   ],
+   [
+    8287,
+    8287
+   ],
+   [
+    12288,
+    12288
+   ],
+   [
+    65279,
+    65279
+   ]
+  ]
+ },
+ "rule_order": [
+  "length",
+  "control_tag_leak",
+  "bad_chars",
+  "unbalanced",
+  "bad_placeholder",
+  "placeholder_not_for_situation",
+  "repeated_placeholder",
+  "missing_required_placeholder",
+  "banned_word",
+  "truncated",
+  "repetition",
+  "too_many_exclamations",
+  "unsafe_tone",
+  "digit_or_clock",
+  "unknown_slot",
+  "unknown_app",
+  "unknown_situation",
+  "unknown_tone",
+  "unknown_region",
+  "wrong_slot",
+  "wrong_day",
+  "tone_not_allowed_for_app",
+  "tone_not_allowed_for_situation",
+  "situation_not_for_app",
+  "guilt_phrase",
+  "too_long_for_tone",
+  "exclamation_in_formal",
+  "exclamation_not_allowed",
+  "severe_advice",
+  "slang_in_formal",
+  "medical_advice",
+  "opener_not_for_slot",
+  "tail_not_for_slot",
+  "form_not_in_grammar",
+  "template_not_in_grammar"
+ ]
+}
